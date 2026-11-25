@@ -15,7 +15,8 @@ export const siteWrap = "mx-auto w-full max-w-(--shell-width) px-4";
 export const homeWrap = "mx-auto w-full max-w-[1440px] px-4 sm:px-10 min-[1200px]:px-16";
 
 /** 헤더 오른쪽의 글자 링크. 영어가 크고 한국어가 옆에 작게 (첫 화면 규칙, #84) */
-export function SiteNavLink({ href, en, ko, className, current }: { href: string; en: string; ko: string; className?: string; current?: boolean }) {
+/* 헤더 메뉴는 영어만 (#125) */
+export function SiteNavLink({ href, en, className, current }: { href: string; en: string; className?: string; current?: boolean }) {
   return (
     <a
       className={cn("inline-flex min-h-11 items-center rounded-full px-4 font-bold text-ink no-underline hover:bg-surface", current && "bg-surface", focus, className)}
@@ -23,9 +24,6 @@ export function SiteNavLink({ href, en, ko, className, current }: { href: string
       {...(current ? { "aria-current": "page" as const } : {})}
     >
       {en}
-      <span className="ml-1.5 text-[0.8rem] font-semibold text-muted max-[460px]:hidden" lang="ko">
-        {ko}
-      </span>
     </a>
   );
 }
@@ -40,7 +38,7 @@ export function SiteHeader({ wide, children }: { wide?: boolean; children?: Reac
             Korean <WithYoujin />
           </span>
         </a>
-        <nav className="flex shrink-0 items-center gap-1.5" aria-label="Menu / 메뉴">
+        <nav className="flex shrink-0 items-center gap-1.5" aria-label="Menu">
           {children}
           <ThemeToggle />
         </nav>
@@ -62,8 +60,8 @@ export function SitePage({ children, title, nav }: { children: ReactNode; title?
       <SiteHeader>
         {nav ?? (
           <>
-            <SiteNavLink href="/#apps" en="Apps" ko="모든 앱" className="hidden sm:inline-flex" />
-            <SiteNavLink href="/notes/" en={NOTES_NAV.en} ko={NOTES_NAV.ko} />
+            <SiteNavLink href="/#apps" en="Apps" className="hidden sm:inline-flex" />
+            <SiteNavLink href="/notes/" en={NOTES_NAV.en} />
           </>
         )}
       </SiteHeader>
