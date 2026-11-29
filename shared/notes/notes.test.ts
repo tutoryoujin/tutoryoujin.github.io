@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { APPS } from "../apps";
 import { docHtml, headingId, headings } from "../doc";
 import { FEED_PATH, headTags, jsonLd, llmsTxt, pageMeta, prerenderHtml, rssXml, sitemapXml } from "../seo";
-import { CATEGORIES, categoryOf, moreIn, neighbors, noteBySlug, NOTE_UI, TOC_MIN, NOTES, NOTES_PER_PAGE, NOTES_TITLE, notesForApp, pageList, paginate, sameCategory } from "./index";
+import { CATEGORIES, categoryOf, moreIn, neighbors, noteBySlug, NOTE_UI, TOC_MIN, NOTES, NOTES_PER_PAGE, NOTES_TITLE, notesForApp, pageList, paginate, practiceHref, sameCategory } from "./index";
 
 const HANJA = /[一-鿿]/;
 
@@ -80,7 +80,7 @@ describe("글 페이지 — 검색 · 정적 본문", () => {
       expect(html).toMatch(/^<main data-prerender /);
       expect(html).toContain(docHtml(n.blocks, "en")); // 블로그는 영어 먼저 (#94)
       expect(html).toContain(`href="/notes/"`);
-      for (const s of n.apps) expect(html).toContain(`href="/${s}/"`);
+      for (const s of n.apps) expect(html).toContain(`href="${practiceHref(n, s)}"`);
     }
     const list = prerenderHtml("notes");
     for (const n of paginate(NOTES, 1).items) expect(list).toContain(`href="/notes/${n.slug}/"`); // 화면 첫 쪽과 같게
@@ -240,5 +240,25 @@ describe("글 안 퀴즈 (#120)", () => {
     expect(noteBySlug("korean-suneung-exam")!.apps).toEqual([]);
     expect(noteBySlug("korean-zodiac-tti")!.apps).toEqual([]);
     expect(prerenderHtml("notes/korean-zodiac-tti")).not.toContain("Practice in the app");
+  });
+});
+
+describe("Practice in the app 링크 — 글이 가리키는 앱 안 주소로", () => {
+  it("appLinks 가 있으면 그 주소, 없으면 앱 첫 화면", () => {
+    const n = noteBySlug("hyung-oppa-noona-unni")!;
+    expect(practiceHref(n, "korean-cards")).toBe("/korean-cards/#/deck/family");
+    expect(prerenderHtml(`notes/${n.slug}`)).toContain(`href="/korean-cards/#/deck/family"`);
+    expect(prerenderHtml(`notes/${n.slug}`)).toContain("Family Words cards");
+    expect(prerenderHtml(`notes/${n.slug}`)).toContain("가족 카드");
+    expect(practiceHref(noteBySlug("what-time-is-it-in-korean")!, "korean-clock")).toBe("/korean-clock/");
+  });
+  it("appLinks 는 관련 앱(apps)에 있는 앱만, # 로 시작", () => {
+    for (const n of NOTES)
+      for (const [s, l] of Object.entries(n.appLinks ?? {})) {
+        expect(n.apps, n.slug).toContain(s);
+        expect(l.hash, n.slug).toMatch(/^#/);
+        expect(l.label.ko, n.slug).toMatch(/[가-힣]/);
+        expect(l.label.en, n.slug).toMatch(/[A-Za-z]/);
+      }
   });
 });

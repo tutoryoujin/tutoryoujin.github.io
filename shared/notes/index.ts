@@ -48,6 +48,11 @@ export const NOTE_UI = {
   updated: "Updated",
 };
 
+/** 글 끝 「Practice in the app」 링크 — 화면 · 정적 본문이 같은 주소 */
+export const practiceHref = (n: Note, slug: string) => `/${slug}/${n.appLinks?.[slug]?.hash ?? ""}`;
+/** 그 링크 카드의 설명 줄 — 덱 · 탭 이름이 있으면 그것, 없으면 앱 설명 */
+export const practiceAbout = (n: Note, a: { slug: string; about: { ko: string; en: string } }) => n.appLinks?.[a.slug]?.label ?? a.about;
+
 /** 이 앱과 관련된 글 */
 export const notesForApp = (app: string) => NOTES.filter((n) => n.apps.includes(app));
 

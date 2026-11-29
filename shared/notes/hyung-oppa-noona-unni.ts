@@ -19,6 +19,8 @@ export const hyungOppaNoonaUnni: Note = {
   category: "words-expressions",
   thumb: { tone: "pink", mark: "👫" },
   apps: ["korean-cards"],
+  // 카드 앱 첫 화면이 아니라 가족 덱으로 바로. 이름은 덱 제목(가족 · Family Words)에서
+  appLinks: { "korean-cards": { hash: "#/deck/family", label: { en: "Family Words cards", ko: "가족 카드" } } },
   blocks: [
     {
       t: "p",
