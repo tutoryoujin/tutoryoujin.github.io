@@ -16,7 +16,7 @@
    ============================================================ */
 import { APPS, type AppInfo } from "./apps";
 import { docHtml, headings } from "./doc";
-import { categoryOf, neighbors, NOTE_UI, NOTES, NOTES_TITLE, notesForApp, paginate, RELATED_NOTES, TOC_MIN, type Note } from "./notes";
+import { categoryOf, neighbors, NOTE_UI, NOTES, NOTES_TITLE, notesForApp, paginate, practiceAbout, practiceHref, RELATED_NOTES, TOC_MIN, type Note } from "./notes";
 import { NOT_FOUND, pageBySlug, PAGES, type SitePage } from "./pages";
 import { SITE, type SiteConfig } from "./site";
 
@@ -426,7 +426,7 @@ function pageHtml(p: SitePage, c: SiteConfig, apps: AppInfo[]): string {
     const practice = n.apps
       .map((s) => apps.find((a) => a.slug === s))
       .filter((a): a is AppInfo => !!a)
-      .map((a) => `<li class="${li}"><a class="${link}" href="/${a.slug}/">${esc(a.en)} · ${ko(a.ko)}</a> — ${esc(a.about.en)} ${ko(a.about.ko, "text-muted")}</li>`)
+      .map((a) => `<li class="${li}"><a class="${link}" href="${practiceHref(n, a.slug)}">${esc(a.en)} · ${ko(a.ko)}</a> — ${esc(practiceAbout(n, a).en)} ${ko(practiceAbout(n, a).ko, "text-muted")}</li>`)
       .join("");
     return (
       `<main data-prerender class="${wrap}">` +

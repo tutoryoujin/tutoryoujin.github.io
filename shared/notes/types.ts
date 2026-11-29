@@ -24,6 +24,9 @@ export type Note = {
   thumb: { tone: Accent; mark: string };
   /** 관련 앱 slug — 글 끝 「앱에서 연습하기」, 그 앱 아래 링크 카드 */
   apps: string[];
+  /** 앱 안 어디로 갈지 — 글이 가리키는 덱 · 탭으로 바로. hash = 앱 주소 뒤에 붙일 것(#/deck/family),
+   *  label = 앱 설명 줄 대신 보여 줄 그곳 이름(영어 크게 · 한국어 아래). 없으면 앱 첫 화면 · 앱 설명 */
+  appLinks?: Record<string, { hash: string; label: Bi }>;
   /** 본문 (shared/doc.ts). 설명 글은 영어만, 배우는 한국어(ex · cards · ieung)는 한국어 + 영어 (#122) */
   blocks: Block[];
 };

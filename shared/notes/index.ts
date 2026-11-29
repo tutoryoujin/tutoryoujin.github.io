@@ -9,6 +9,7 @@
    - 수업 · 튜터링 · 예약 · 외부 결제 안내 없이 학습 팁만
    - 읽기 규칙(숫자 · 띠 …)을 적으면 shared/korean 의 함수로 만들고 테스트한다
    ============================================================ */
+import { hyungOppaNoonaUnni } from "./hyung-oppa-noona-unni";
 import { koreanSuneungExam } from "./korean-suneung-exam";
 import { koreanZodiacTti } from "./korean-zodiac-tti";
 import type { Note } from "./types";
@@ -19,7 +20,7 @@ export { CATEGORIES, categoryBySlug, type Category, type CategorySlug } from "./
 import { categoryBySlug } from "./categories";
 
 /** 최신순 */
-export const NOTES: Note[] = [koreanZodiacTti, koreanSuneungExam, whatTimeIsItInKorean].sort((a, b) => b.added.localeCompare(a.added));
+export const NOTES: Note[] = [koreanZodiacTti, koreanSuneungExam, whatTimeIsItInKorean, hyungOppaNoonaUnni].sort((a, b) => b.added.localeCompare(a.added));
 
 export const noteBySlug = (slug: string) => NOTES.find((n) => n.slug === slug);
 /** 글의 분류 */
@@ -46,6 +47,11 @@ export const NOTE_UI = {
   newer: { en: "Newer post", ko: "다음 글" },
   updated: "Updated",
 };
+
+/** 글 끝 「Practice in the app」 링크 — 화면 · 정적 본문이 같은 주소 */
+export const practiceHref = (n: Note, slug: string) => `/${slug}/${n.appLinks?.[slug]?.hash ?? ""}`;
+/** 그 링크 카드의 설명 줄 — 덱 · 탭 이름이 있으면 그것, 없으면 앱 설명 */
+export const practiceAbout = (n: Note, a: { slug: string; about: { ko: string; en: string } }) => n.appLinks?.[a.slug]?.label ?? a.about;
 
 /** 이 앱과 관련된 글 */
 export const notesForApp = (app: string) => NOTES.filter((n) => n.apps.includes(app));

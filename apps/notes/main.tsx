@@ -4,7 +4,7 @@
    글 원본은 shared/notes/ */
 import { appBySlug } from "@yj/apps";
 import { docText, headings } from "@yj/doc";
-import { categoryOf, neighbors, NOTE_UI, noteBySlug, NOTES, NOTES_NAV, NOTES_TITLE, pageList, paginate, TOC_MIN, type Note } from "@yj/notes";
+import { categoryOf, neighbors, NOTE_UI, noteBySlug, NOTES, NOTES_NAV, NOTES_TITLE, pageList, paginate, practiceAbout, practiceHref, TOC_MIN, type Note } from "@yj/notes";
 import { pageMeta } from "@yj/seo";
 import { cn, Doc, Ieung, mount, Share, SitePage, SiteNavLink, SiteTitle } from "@yj/ui";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
@@ -274,7 +274,7 @@ function Article({ n }: { n: Note }) {
             {apps.map((a) => (
               <li key={a.slug}>
                 <a
-                  href={`/${a.slug}/`}
+                  href={practiceHref(n, a.slug)}
                   className={cn("flex items-center gap-4 rounded-xl px-5 py-4 no-underline", lift, focus)}
                   style={{ background: `var(--${a.tone}-bg)`, color: `var(--${a.tone}-ink)` }}
                 >
@@ -284,13 +284,13 @@ function Article({ n }: { n: Note }) {
                   <span className="min-w-0 flex-1">
                     <span className="block font-display text-[1.3rem]">
                       {a.en}{" "}
-                      <span className="font-app text-[0.85rem] font-bold" lang="ko">
+                      <span className="font-app text-[0.85rem] font-bold break-keep" lang="ko">
                         {a.ko}
                       </span>
                     </span>
-                    <span className="block text-[0.95rem] font-bold">{a.about.en}</span>
+                    <span className="block text-[0.95rem] font-bold">{practiceAbout(n, a).en}</span>
                     <span className="block text-[0.82rem] font-semibold" lang="ko">
-                      {a.about.ko}
+                      {practiceAbout(n, a).ko}
                     </span>
                   </span>
                   <span aria-hidden="true" className="font-bold">
