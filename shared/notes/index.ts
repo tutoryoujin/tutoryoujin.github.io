@@ -9,6 +9,7 @@
    - 수업 · 튜터링 · 예약 · 외부 결제 안내 없이 학습 팁만
    - 읽기 규칙(숫자 · 띠 …)을 적으면 shared/korean 의 함수로 만들고 테스트한다
    ============================================================ */
+import { hyungOppaNoonaUnni } from "./hyung-oppa-noona-unni";
 import { koreanSuneungExam } from "./korean-suneung-exam";
 import { koreanZodiacTti } from "./korean-zodiac-tti";
 import type { Note } from "./types";
@@ -19,7 +20,7 @@ export { CATEGORIES, categoryBySlug, type Category, type CategorySlug } from "./
 import { categoryBySlug } from "./categories";
 
 /** 최신순 */
-export const NOTES: Note[] = [koreanZodiacTti, koreanSuneungExam, whatTimeIsItInKorean].sort((a, b) => b.added.localeCompare(a.added));
+export const NOTES: Note[] = [koreanZodiacTti, koreanSuneungExam, whatTimeIsItInKorean, hyungOppaNoonaUnni].sort((a, b) => b.added.localeCompare(a.added));
 
 export const noteBySlug = (slug: string) => NOTES.find((n) => n.slug === slug);
 /** 글의 분류 */
