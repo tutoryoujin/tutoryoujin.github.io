@@ -74,6 +74,12 @@ export const todaysDateInKorean: Note = {
     },
     {
       t: "p",
+      en: "Here’s this month’s calendar. Ieung-i reads today’s date out loud. Tap any other day to hear that one too.",
+    },
+    // 오늘 달력 + 이응이 (apps/notes/TodayCalendar.tsx). 화면에서만 — 정적 본문에는 안 나간다
+    { t: "widget", id: "today-calendar" },
+    {
+      t: "p",
       en: "Korean says dates from big to small: year, then month, then day. Years use Sino-Korean numbers too, with 년 after them.",
     },
     {

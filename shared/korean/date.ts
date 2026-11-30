@@ -24,9 +24,9 @@ export const WEEK = [
 /** 0 → 일요일 */
 export const readWeekday = (wd: number) => WEEK[wd][0] + "요일";
 
-/** 오늘을 0 으로 센 날 — 그저께 · 어제 · 오늘 · 내일 · 모레 */
+/** 오늘을 0 으로 센 날 — 그제 · 어제 · 오늘 · 내일 · 모레 */
 export const RELATIVE: Record<number, [string, string]> = {
-  [-2]: ["그저께", "the day before yesterday"],
+  [-2]: ["그제", "the day before yesterday"],
   [-1]: ["어제", "yesterday"],
   0: ["오늘", "today"],
   1: ["내일", "tomorrow"],
