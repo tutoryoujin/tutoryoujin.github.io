@@ -8,10 +8,11 @@ import { categoryOf, neighbors, NOTE_UI, noteBySlug, NOTES, NOTES_NAV, NOTES_TIT
 import { pageMeta } from "@yj/seo";
 import { cn, Doc, Ieung, mount, Share, SitePage, SiteNavLink, SiteTitle } from "@yj/ui";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { TodayCalendar } from "./TodayCalendar";
 import { TtiFinder } from "./TtiFinder";
 
 /** 글 속 움직이는 부품 — 블록 { t: "widget", id } */
-const WIDGETS: Record<string, ReactNode> = { "tti-finder": <TtiFinder /> };
+const WIDGETS: Record<string, ReactNode> = { "tti-finder": <TtiFinder />, "today-calendar": <TodayCalendar /> };
 
 const focus = "focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-primary";
 const lift = "transition-transform duration-150 hover:-translate-y-0.5 motion-reduce:transition-none";
