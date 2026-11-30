@@ -124,11 +124,8 @@ function Nav() {
         className={cn("mx-1.5 hidden min-h-11 items-center rounded-full border-2 border-primary px-4 font-extrabold whitespace-nowrap text-primary no-underline hover:bg-primary hover:text-primary-ink sm:inline-flex", focus)}
       >
         Free apps
-        <span className="ml-1.5 text-[0.8rem] font-semibold max-[460px]:hidden" lang="ko">
-          무료 앱
-        </span>
       </a>
-      <SiteNavLink href="/notes/" en={NOTES_NAV.en} ko={NOTES_NAV.ko} />
+      <SiteNavLink href="/notes/" en={NOTES_NAV.en} />
     </SiteHeader>
   );
 }

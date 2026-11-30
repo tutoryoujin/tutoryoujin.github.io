@@ -19,8 +19,8 @@ const lift = "transition-transform duration-150 hover:-translate-y-0.5 motion-re
 
 const nav = (current: boolean) => (
   <>
-    <SiteNavLink href="/#apps" en="Apps" ko="모든 앱" className="hidden sm:inline-flex" />
-    <SiteNavLink href="/notes/" en={NOTES_NAV.en} ko={NOTES_NAV.ko} current={current} />
+    <SiteNavLink href="/#apps" en="Apps" className="hidden sm:inline-flex" />
+    <SiteNavLink href="/notes/" en={NOTES_NAV.en} current={current} />
   </>
 );
 
