@@ -14,8 +14,7 @@ const focus = "focus-visible:outline-3 focus-visible:outline-offset-4 focus-visi
 export const siteWrap = "mx-auto w-full max-w-(--shell-width) px-4";
 export const homeWrap = "mx-auto w-full max-w-[1440px] px-4 sm:px-10 min-[1200px]:px-16";
 
-/** 헤더 오른쪽의 글자 링크. 영어가 크고 한국어가 옆에 작게 (첫 화면 규칙, #84) */
-/* 헤더 메뉴는 영어만 (#125) */
+/** 헤더 오른쪽의 글자 링크. 영어만 (#125) */
 export function SiteNavLink({ href, en, className, current }: { href: string; en: string; className?: string; current?: boolean }) {
   return (
     <a
