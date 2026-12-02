@@ -2,8 +2,9 @@
    학습 진행 저장 — localStorage.
 
    열쇠와 모양은 예전 앱과 같다 ("kcards:<deckId>", "kcards:last").
-   주소(tutoryoujin.github.io)도 같아서, 이사한 뒤에도 학생들의
-   진행 상황이 그대로 이어진다. 바꾸면 모두의 기록이 날아간다.
+   바꾸면 모두의 기록이 날아간다.
+   localStorage 는 주소마다 따로다 — tutoryoujin.github.io 에 쌓인 기록은
+   koreanwithyoujin.com 으로 넘어오지 않는다 (#82 에서 넘기지 않기로 함).
    ============================================================ */
 import { hasCard } from "./decks";
 import type { Deck } from "./types";

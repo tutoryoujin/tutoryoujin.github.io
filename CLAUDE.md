@@ -1,7 +1,7 @@
 # 한국어 with Youjin — 앱 모음
 
 한국어를 배우는 사람 (한국어가 모국어가 아닌 사람 대상)을 위한 작은 앱들이 **이 저장소 하나**에 모여 있습니다.
-저장소 `tutoryoujin/tutoryoujin.github.io` → https://tutoryoujin.github.io/
+저장소 `tutoryoujin/tutoryoujin.github.io` → https://koreanwithyoujin.com/ (옛 주소 `tutoryoujin.github.io` 는 301 로 넘어온다. 저장소 이름은 바꾸지 않는다 — 넘김이 끊긴다)
 
 | 주소       | 폴더                        |
 | ---------- | --------------------------- |

@@ -50,7 +50,7 @@ describe("글 페이지 — 검색 · 정적 본문", () => {
   it("글마다 주소 · 제목 · 설명", () => {
     for (const n of NOTES) {
       const m = pageMeta(`notes/${n.slug}`);
-      expect(m.url).toBe(`https://tutoryoujin.github.io/notes/${n.slug}/`);
+      expect(m.url).toBe(`https://koreanwithyoujin.com/notes/${n.slug}/`);
       expect(m.title.length, m.title).toBeLessThanOrEqual(65);
       expect(m.description).toMatch(/^[A-Z]/);
       expect(m.description).toMatch(/[가-힣]/);
@@ -58,10 +58,10 @@ describe("글 페이지 — 검색 · 정적 본문", () => {
   });
   it("sitemap · llms.txt 에 목록과 글", () => {
     const xml = sitemapXml();
-    expect(xml).toContain("<loc>https://tutoryoujin.github.io/notes/</loc>");
+    expect(xml).toContain("<loc>https://koreanwithyoujin.com/notes/</loc>");
     for (const n of NOTES) {
-      expect(xml).toContain(`<loc>https://tutoryoujin.github.io/notes/${n.slug}/</loc>`);
-      expect(llmsTxt()).toContain(`(https://tutoryoujin.github.io/notes/${n.slug}/)`);
+      expect(xml).toContain(`<loc>https://koreanwithyoujin.com/notes/${n.slug}/</loc>`);
+      expect(llmsTxt()).toContain(`(https://koreanwithyoujin.com/notes/${n.slug}/)`);
     }
   });
   it("구조화 데이터: 글은 BlogPosting(+ 분류 articleSection) + 경로(첫 화면 → 목록 → 글), 목록은 CollectionPage", () => {
@@ -238,8 +238,8 @@ describe("글 페이지 다듬기 (#119)", () => {
   it("RSS: 모든 글 · 자기 주소 · 날짜는 글 날짜 (빌드마다 바뀌지 않는다)", () => {
     const x = rssXml();
     expect(x.startsWith('<?xml version="1.0" encoding="UTF-8"?>')).toBe(true);
-    expect(x).toContain(`<atom:link href="https://tutoryoujin.github.io${FEED_PATH}" rel="self"`);
-    for (const n of NOTES) expect(x).toContain(`<guid isPermaLink="true">https://tutoryoujin.github.io/notes/${n.slug}/</guid>`);
+    expect(x).toContain(`<atom:link href="https://koreanwithyoujin.com${FEED_PATH}" rel="self"`);
+    for (const n of NOTES) expect(x).toContain(`<guid isPermaLink="true">https://koreanwithyoujin.com/notes/${n.slug}/</guid>`);
     expect(x).toContain("<pubDate>Thu, 19 Nov 2026 15:00:00 GMT</pubDate>"); // 수능 글 2026-11-20 서울 0시
     expect(x).not.toContain("lastBuildDate");
     expect(rssXml()).toBe(x);

@@ -3,7 +3,7 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { shareLink } from "./Share";
 
-const data = { title: "t", text: "x", url: "https://tutoryoujin.github.io/notes/a/" };
+const data = { title: "t", text: "x", url: "https://koreanwithyoujin.com/notes/a/" };
 const nav = (o: Record<string, unknown>) => vi.stubGlobal("navigator", o);
 const abort = Object.assign(new Error("cancel"), { name: "AbortError" });
 
