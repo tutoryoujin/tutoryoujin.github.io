@@ -59,7 +59,7 @@ describe("켜져 있으면", () => {
       src: "https://gc.zgo.at/count.js",
       attrs: { "data-goatcounter": "https://tutoryoujin.goatcounter.com/count", async: true },
     });
-    expect(analyticsScript({ ...ON, analytics: { provider: "plausible", id: "tutoryoujin.github.io" } })?.attrs["data-domain"]).toBe("tutoryoujin.github.io");
+    expect(analyticsScript({ ...ON, analytics: { provider: "plausible", id: "koreanwithyoujin.com" } })?.attrs["data-domain"]).toBe("koreanwithyoujin.com");
     expect(analyticsScript({ ...ON, analytics: { provider: "umami", id: "abc", src: "https://u.example/s.js" } })).toEqual({
       src: "https://u.example/s.js",
       attrs: { "data-website-id": "abc", defer: true },
@@ -119,16 +119,16 @@ describe("SEO", () => {
   it("홈과 카드에는 공유 그림이 있고, public/ 에 파일도 있다", () => {
     for (const slug of ["", "korean-cards"]) {
       const img = headTags(slug).find((t) => t.attrs?.property === "og:image")?.attrs?.content;
-      expect(img, slug || "home").toMatch(/^https:\/\/tutoryoujin\.github\.io\/.+\.png$/);
+      expect(img, slug || "home").toMatch(/^https:\/\/koreanwithyoujin\.com\/.+\.png$/);
       expect(existsSync(fileURLToPath(new URL("../public" + new URL(img!).pathname, import.meta.url))), img).toBe(true);
       expect(headTags(slug).find((t) => t.attrs?.name === "twitter:card")?.attrs?.content).toBe("summary_large_image");
     }
   });
   it("sitemap 은 첫 화면 + 앱 전부, robots 는 sitemap 을 가리킨다", () => {
     const xml = sitemapXml();
-    expect(xml).toContain("<loc>https://tutoryoujin.github.io/</loc>");
-    for (const a of APPS) expect(xml).toContain(`<loc>https://tutoryoujin.github.io/${a.slug}/</loc>`);
-    expect(robotsTxt()).toContain("Sitemap: https://tutoryoujin.github.io/sitemap.xml");
+    expect(xml).toContain("<loc>https://koreanwithyoujin.com/</loc>");
+    for (const a of APPS) expect(xml).toContain(`<loc>https://koreanwithyoujin.com/${a.slug}/</loc>`);
+    expect(robotsTxt()).toContain("Sitemap: https://koreanwithyoujin.com/sitemap.xml");
   });
   it("검색 제목은 영어 검색어 + 브랜드, 잘리지 않는 길이", () => {
     for (const slug of ["", ...APPS.map((a) => a.slug)]) {
@@ -203,7 +203,7 @@ describe("GEO — 자바스크립트 없이 읽히는 것", () => {
     const t = llmsTxt();
     expect(t.startsWith("# ")).toBe(true);
     for (const a of APPS) {
-      expect(t).toContain(`(https://tutoryoujin.github.io/${a.slug}/)`);
+      expect(t).toContain(`(https://koreanwithyoujin.com/${a.slug}/)`);
       for (const l of a.learn) expect(t).toContain(l.en);
     }
   });

@@ -26,7 +26,7 @@ describe("페이지 목록", () => {
   it("메타 · sitemap · 구조화 데이터 · 정적 본문", () => {
     for (const p of PAGES) {
       const m = pageMeta(p.slug);
-      expect(m.url).toBe(`https://tutoryoujin.github.io/${p.slug}/`);
+      expect(m.url).toBe(`https://koreanwithyoujin.com/${p.slug}/`);
       expect(m.title.length).toBeLessThanOrEqual(65);
       expect(m.description).toMatch(/^[A-Z]/);
       expect(m.description).toMatch(/[가-힣]/);
@@ -107,7 +107,7 @@ describe("영어로 검색하는 학습자 (#95)", () => {
     const xml = sitemapXml();
     for (const p of PAGES) expect(xml, p.slug).toContain(`<loc>${pageMeta(p.slug).url}</loc><lastmod>${p.updated}</lastmod>`);
     for (const a of APPS) expect(xml, a.slug).toContain(`<loc>${pageMeta(a.slug).url}</loc></url>`);
-    expect(xml).toContain(`<loc>https://tutoryoujin.github.io/</loc></url>`);
+    expect(xml).toContain(`<loc>https://koreanwithyoujin.com/</loc></url>`);
     for (const m of xml.matchAll(/<lastmod>([^<]*)<\/lastmod>/g)) expect(m[1]).toMatch(/^\d{4}-\d{2}-\d{2}$/);
   });
   it("모든 앱 · 블로그 글에 공유 그림이 있고, public/ 에 파일도 있다", () => {

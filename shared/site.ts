@@ -8,7 +8,7 @@
 
    분석 서비스를 바꿀 때는 provider 와 id 만 바꾼다 (shared/analytics.ts 가 나머지를 한다).
      GoatCounter  id = "tutoryoujin"          → https://tutoryoujin.goatcounter.com
-     Plausible    id = "tutoryoujin.github.io" (data-domain)
+     Plausible    id = "koreanwithyoujin.com" (data-domain)
      Umami        id = "<website id uuid>"
    셋 다 쿠키를 쓰지 않는다. src 를 주면 그 주소의 스크립트를 쓴다 (직접 띄운 서버 등).
    ============================================================ */
@@ -42,7 +42,7 @@ export type SiteConfig = {
 };
 
 export const SITE: SiteConfig = {
-  url: "https://tutoryoujin.github.io",
+  url: "https://koreanwithyoujin.com",
   // 검색 제목 · og:site_name · 구조화 데이터의 이름. 영어만 — 검색 메타에 한글을 넣지 않는다 (#72)
   name: "Korean with Youjin",
   analytics: { provider: "goatcounter", id: "" },

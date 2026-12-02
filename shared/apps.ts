@@ -6,7 +6,7 @@
    - 첫 화면(/)에 카드가 생기고
    - vite 가 apps/<slug>/ 를 빌드한다 (폴더만 있으면 된다)
 
-   slug 는 주소다. https://tutoryoujin.github.io/<slug>/
+   slug 는 주소다. https://koreanwithyoujin.com/<slug>/
    이미 학생들에게 나간 주소라 한번 정하면 바꾸지 않는다.
    ============================================================ */
 /** 앱 분류 — 첫 화면 「모든 앱」 탭. 늘릴 때는 CATEGORIES 에 같이 넣는다 */

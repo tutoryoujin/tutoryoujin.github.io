@@ -11,7 +11,7 @@ import { headTags, jsonLdText, llmsTxt, pageLang, PRERENDER_HIDE, PRERENDER_SHOW
 import { THEME_BOOT } from "./shared/ui/theme";
 
 // 앱 하나 = apps/<slug>/index.html 하나. 폴더만 만들면 빌드에 들어간다.
-// 결과는 dist/<slug>/index.html → https://tutoryoujin.github.io/<slug>/
+// 결과는 dist/<slug>/index.html → https://koreanwithyoujin.com/<slug>/
 const here = fileURLToPath(new URL(".", import.meta.url));
 const apps = resolve(here, "apps");
 const pages: Record<string, string> = { home: resolve(apps, "index.html") };
