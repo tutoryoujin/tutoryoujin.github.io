@@ -179,6 +179,7 @@ Artifact 툴 `read` 로 `project/README.md` 를 먼저. 토큰은 `project/token
   `en` 페이지의 한국어 줄에는 `lang="ko"` 를 붙인다. `og:locale` 은 모든 페이지 `en_US`.
 - 404 는 `apps/404/` → 빌드가 `dist/404.html` 로 옮긴다. 글은 `pages.ts` 의 `NOT_FOUND`. 색인 안 함 · sitemap 에 없음.
 - 검색엔진 소유 확인 코드는 `site.ts` 의 `verify` (Google Search Console · 네이버 서치어드바이저).
+- IndexNow (#104): 배포 뒤 `deploy.yml` 의 `indexnow` 단계가 `scripts/indexnow.mjs` 로 라이브 sitemap 주소를 보낸다. 키는 `public/<32자 hex>.txt` 하나 — 지우거나 바꾸지 않는다.
 - 분석 · 구독 · 상품은 `shared/site.ts` 값만 바꿉니다. 꺼졌을 때 아무것도 안 나오는지는 `shared/site.test.ts` 가 봅니다.
 - 수업 · 튜터링 · 예약 · 외부 결제 안내는 넣지 않습니다. 기능을 `?ref` 나 localStorage 로 숨기지 않습니다.
 
