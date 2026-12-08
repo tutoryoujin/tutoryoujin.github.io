@@ -182,6 +182,25 @@ describe("글: 무슨 띠예요?", () => {
   });
 });
 
+describe("글: 메리 크리스마스 (#134)", () => {
+  const n = noteBySlug("merry-christmas-in-korean")!;
+  const html = docHtml(n.blocks, "en");
+  it("인사는 「즐거운 ○○ 보내세요 / 되세요」 — 「크리스마스 잘 보내세요」는 쓰지 않는다 (유진 님이 정함)", () => {
+    for (const s of ["메리 크리스마스!", "즐거운 크리스마스 보내세요.", "즐거운 크리스마스 되세요.", "즐거운 성탄절 보내세요.", "즐거운 하루 되세요", "즐거운 주말 보내세요"]) expect(html).toContain(s);
+    expect(html).not.toContain("잘 보내세요");
+    expect(html).not.toContain("가족이랑");
+  });
+  it("통행금지 이야기는 넣지 않는다 (유진 님이 정함)", () => {
+    expect(html).not.toMatch(/curfew|통행금지/i);
+  });
+  it("솔크 · 케빈 · 성탄절", () => {
+    for (const s of ["솔크", "솔로 + 크리스마스", "크리스마스는 케빈과 함께", "나 홀로 집에", "성탄절"]) expect(html).toContain(s);
+  });
+  it("글 끝 연습은 외래어 덱으로", () => {
+    expect(practiceHref(n, "korean-cards")).toBe("/korean-cards/#/deck/loanwords");
+  });
+});
+
 describe("분류 (#116)", () => {
   it("분류 slug 는 영어 소문자, 겹치지 않는다. 이름은 영어 + 한국어", () => {
     for (const c of CATEGORIES) {
