@@ -3,20 +3,21 @@
    - 「크리스마스 잘 보내세요」는 쓰지 않는다 — 인사는 「즐거운 크리스마스 보내세요 / 되세요」로 (유진 님이 정함)
    - 통행금지 이야기는 넣지 않는다 (유진 님이 정함)
    - 「즐거운 ○○ 보내세요 / 되세요」는 크리스마스 밖에서도 쓰는 틀이라 따로 칸을 둔다
+   - 제목 · 소제목은 구글 자동완성 검색어로 (3판). 제목이 약속한 것은 본문이 답한다
    설명 글은 영어만, 배우는 한국어(예문 · 카드 · 이응이 · 퀴즈 보기)는 한국어 + 영어 (#122) */
 import type { Note } from "./types";
 
 export const merryChristmasInKorean: Note = {
   slug: "merry-christmas-in-korean",
   added: "2026-12-08",
-  title: { ko: "메리 크리스마스! 한국의 크리스마스", en: "Merry Christmas in Korean: what to say, and why it’s a date night" },
+  title: { ko: "메리 크리스마스! 한국어 인사와 한국의 크리스마스", en: "How to say Merry Christmas in Korean, and how Koreans celebrate" },
   // 검색 제목에는 한글을 넣지 않는다 (#72). 「| Korean with Youjin」까지 65자 안
-  searchTitle: "Merry Christmas in Korean, Polite & Casual",
+  searchTitle: "Merry Christmas in Korean: Formal & Informal",
   description:
-    "How to say Merry Christmas in Korean, polite and casual, how to answer, and why Christmas in Korea is a day for couples. 크리스마스 인사와 대답, 그리고 한국의 크리스마스.",
+    "How to say Merry Christmas in Korean, formal and informal, how to write it in Hangul, and how Koreans celebrate Christmas. 크리스마스 인사와 한국의 크리스마스.",
   summary: {
-    ko: "크리스마스 인사, 대답하는 법, 그리고 연인의 날.",
-    en: "How to say it, how to answer, and why it’s a date night.",
+    ko: "크리스마스 인사, 대답하는 법, 그리고 한국의 크리스마스.",
+    en: "How to say it, how to answer, and how Koreans celebrate.",
   },
   category: "korean-culture",
   thumb: { tone: "mint", mark: "🎄" },
@@ -30,7 +31,7 @@ export const merryChristmasInKorean: Note = {
     },
     { t: "ieung", mood: "yay", ko: "메리 크리스마스!", en: "Merry Christmas!" },
 
-    { t: "h", en: "How to say Merry Christmas" },
+    { t: "h", id: "how-to-say-merry-christmas", en: "How to say Merry Christmas in Korean (formal and informal)" },
     {
       t: "cards",
       items: [
@@ -57,6 +58,11 @@ export const merryChristmasInKorean: Note = {
     },
     {
       t: "p",
+      en: "On cards and end-of-year messages, it often comes together with a New Year greeting.",
+    },
+    { t: "ex", items: [{ ko: "즐거운 크리스마스 보내시고, 새해 복 많이 받으세요.", en: "Have a merry Christmas and a happy New Year." }] },
+    {
+      t: "p",
       en: "Christmas also has another name: 성탄절. It’s the same day, just a more formal word. You’ll see it on calendars, in the news, in holiday messages from companies and shops, and at church. With friends, people usually just say 크리스마스.",
     },
     {
@@ -67,10 +73,10 @@ export const merryChristmasInKorean: Note = {
       ],
     },
 
-    { t: "h", id: "any-day", en: "It works for any day" },
+    { t: "h", id: "happy-holidays", en: "Happy holidays in Korean: 즐거운 ○○ 보내세요" },
     {
       t: "p",
-      en: "This greeting isn’t just for Christmas. Swap 크리스마스 for another day or time, and you can use it for a weekend, a vacation or the end of the year. You’ll hear it all the time, when you leave a shop or at the end of a message.",
+      en: "This greeting isn’t just for Christmas. Swap 크리스마스 for another day or time, and you can use it for a weekend, a vacation or the end of the year. You’ll hear it all the time, when you leave a shop or at the end of a message. For something like “Happy holidays” that covers all of late December, say 즐거운 연말 보내세요.",
     },
     {
       t: "cards",
@@ -111,7 +117,7 @@ export const merryChristmasInKorean: Note = {
       ],
     },
 
-    { t: "h", id: "five-blocks", en: "Why 크리스마스 has five blocks" },
+    { t: "h", id: "write-christmas-in-hangul", en: "How to write Christmas in Hangul" },
     {
       t: "p",
       en: "In English, Christmas sounds like two beats. In Korean it’s five blocks: 크-리-스-마-스.",
@@ -119,6 +125,10 @@ export const merryChristmasInKorean: Note = {
     {
       t: "p",
       en: "A Korean block can start with only one consonant. So when consonants sit together, like the chr in Christmas, Korean adds the vowel ㅡ between them to split them into blocks. The s at the end becomes 스, too. Most words that come from English work this way.",
+    },
+    {
+      t: "p",
+      en: "So 메리 크리스마스 is seven blocks, read me-ri keu-ri-seu-ma-seu. Give every block the same length, nice and even, and it will sound Korean.",
     },
     {
       t: "cards",
@@ -130,14 +140,25 @@ export const merryChristmasInKorean: Note = {
       ],
     },
 
-    { t: "h", en: "A day for couples" },
+    { t: "h", id: "do-koreans-celebrate-christmas", en: "Do Koreans celebrate Christmas?" },
+    {
+      t: "p",
+      en: "Yes. December 25 is a public holiday. But the big night in Korea is the 24th, Christmas Eve, not the 25th. And it’s a night for couples more than for family.",
+    },
     {
       t: "p",
       en: "In many countries, Christmas is family time. In Korea, the big family holidays are 설날 (Lunar New Year) and 추석 (Chuseok).",
     },
     {
       t: "p",
-      en: "Christmas, and especially Christmas Eve, belongs to couples. Popular restaurants are booked weeks ahead, and the streets are full of people on dates.",
+      en: "Christmas, and especially Christmas Eve, belongs to couples. Popular restaurants are booked weeks ahead, and the streets are full of people on dates. On the 25th itself, many people just rest at home or meet friends.",
+    },
+    {
+      t: "cards",
+      items: [
+        { mark: "🌙", ko: "크리스마스이브", en: "Christmas Eve (Dec 24)" },
+        { mark: "🎄", ko: "크리스마스", en: "Christmas Day (Dec 25)" },
+      ],
     },
     {
       t: "ex",
@@ -148,7 +169,7 @@ export const merryChristmasInKorean: Note = {
       ],
     },
 
-    { t: "h", id: "solo-christmas", en: "솔크: a solo Christmas" },
+    { t: "h", id: "solo-christmas", en: "솔크: solo Christmas in Korea" },
     {
       t: "p",
       en: "So what if you don’t have a partner? There’s a word for that: 솔크 (solkeu), short for 솔로 크리스마스, “solo Christmas.” 솔로 comes from the English word solo, and in Korean it means someone who’s single. People use 솔크 as a joke about spending Christmas without a date.",
@@ -174,7 +195,7 @@ export const merryChristmasInKorean: Note = {
     },
     { t: "ieung", mood: "huh", ko: "크리스마스에 뭐 해요?", en: "What are you doing for Christmas?" },
 
-    { t: "h", en: "Cake and Grandpa Santa" },
+    { t: "h", id: "christmas-cake-and-santa", en: "Korean Christmas cake, and Santa Claus in Korean" },
     {
       t: "p",
       en: "One thing you’ll find at almost every Korean Christmas is cake. Every bakery sells Christmas cakes, usually white cream with strawberries on top, and many people order one ahead and pick it up on Christmas Eve.",

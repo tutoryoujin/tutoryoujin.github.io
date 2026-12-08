@@ -186,7 +186,7 @@ describe("글: 메리 크리스마스 (#134)", () => {
   const n = noteBySlug("merry-christmas-in-korean")!;
   const html = docHtml(n.blocks, "en");
   it("인사는 「즐거운 ○○ 보내세요 / 되세요」 — 「크리스마스 잘 보내세요」는 쓰지 않는다 (유진 님이 정함)", () => {
-    for (const s of ["메리 크리스마스!", "즐거운 크리스마스 보내세요.", "즐거운 크리스마스 되세요.", "즐거운 성탄절 보내세요.", "즐거운 하루 되세요", "즐거운 주말 보내세요"]) expect(html).toContain(s);
+    for (const s of ["메리 크리스마스!", "즐거운 크리스마스 보내세요.", "즐거운 크리스마스 되세요.", "즐거운 성탄절 보내세요.", "즐거운 하루 되세요", "즐거운 주말 보내세요", "즐거운 크리스마스 보내시고, 새해 복 많이 받으세요."]) expect(html).toContain(s);
     expect(html).not.toContain("잘 보내세요");
     expect(html).not.toContain("가족이랑");
   });
@@ -198,6 +198,22 @@ describe("글: 메리 크리스마스 (#134)", () => {
   });
   it("글 끝 연습은 외래어 덱으로", () => {
     expect(practiceHref(n, "korean-cards")).toBe("/korean-cards/#/deck/loanwords");
+  });
+  it("제목 · 소제목은 검색어로 — 제목이 약속한 것은 본문이 답한다 (3판)", () => {
+    expect(n.title.en).toBe("How to say Merry Christmas in Korean, and how Koreans celebrate");
+    expect(n.title.en).not.toMatch(/date night/);
+    expect(headings(n.blocks).map((h) => h.en)).toEqual([
+      "How to say Merry Christmas in Korean (formal and informal)",
+      "Happy holidays in Korean: 즐거운 ○○ 보내세요",
+      "How to answer",
+      "How to write Christmas in Hangul",
+      "Do Koreans celebrate Christmas?",
+      "솔크: solo Christmas in Korea",
+      "Korean Christmas cake, and Santa Claus in Korean",
+    ]);
+    const i = n.blocks.findIndex((b) => b.t === "h" && b.en === "Do Koreans celebrate Christmas?");
+    const next = n.blocks[i + 1];
+    expect(next.t === "p" && next.en.startsWith("Yes.")).toBe(true);
   });
 });
 

@@ -78,7 +78,7 @@ def note_page(n):
   .tag {{ display: inline-flex; gap: 10px; align-items: baseline; background: var(--surface); border-radius: 999px; padding: 8px 22px; font-size: 24px; font-weight: 800; border-width: 2.5px; box-shadow: 0 4px 0 var(--ink); }}
   .tag span {{ font-size: 20px; color: var(--muted); }}
   h1 {{ margin-top: 30px; font-size: 62px; line-height: 1.08; text-wrap: balance; }}
-  .ko-title {{ margin-top: 16px; font-size: 36px; color: var(--muted); line-height: 1.25; }}
+  .ko-title {{ margin-top: 16px; font-size: 36px; color: var(--muted); line-height: 1.25; word-break: keep-all; text-wrap: balance; }}
   .brand {{ margin-top: 40px; }}
   .stage {{ position: relative; height: 420px; }}
   .floor {{ position: absolute; inset: 40px 0 10px; border-radius: 50%; background: var(--sky); border: 3px solid var(--ink); }}
