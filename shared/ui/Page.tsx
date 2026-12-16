@@ -1,8 +1,9 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, type ReactNode } from "react";
 import { APPS, appBySlug, CATEGORIES } from "../apps";
 import { notesForApp, NOTES_TITLE, RELATED_NOTES } from "../notes";
 import { markApp } from "../recent";
 import { cn } from "./cn";
+import { currentPage as current, iconBtn, menuLink as navLink, MenuButton, menuPanel, menuSmall as navSmall, useMenu } from "./Menu";
 import { SoundHint } from "./SoundHint";
 import { useTheme } from "./theme";
 
@@ -170,39 +171,9 @@ export function Footer({ children, legal }: { children?: ReactNode; legal?: Lega
 function Header({ slug, h1, links }: { slug: string; h1: boolean; links: NavLink[] }) {
   const inner_ = links.some((l) => l.active);
   const me = appBySlug(slug);
-  const [open, setOpen] = useState(false);
-  const btn = useRef<HTMLButtonElement>(null);
+  const { open, setOpen, btn } = useMenu();
   const Tag = h1 ? "h1" : "span";
 
-  useEffect(() => {
-    if (!open) return;
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        setOpen(false);
-        btn.current?.focus();
-      }
-    };
-    // 메뉴 밖을 누르면 닫는다. 메뉴 안의 링크를 눌러도 닫는다 (해시 이동은 새로고침이 없다)
-    const onClick = (e: MouseEvent) => {
-      if (!btn.current?.contains(e.target as Node)) setOpen(false);
-    };
-    document.addEventListener("keydown", onKey);
-    document.addEventListener("click", onClick);
-    return () => {
-      document.removeEventListener("keydown", onKey);
-      document.removeEventListener("click", onClick);
-    };
-  }, [open]);
-
-  /* 메뉴 항목(앱 하나) — 영어 왼쪽, 한국어 오른쪽 작게 (#100). 분류 제목보다 작다 */
-  const navLink = (active?: boolean) =>
-    cn(
-      "flex min-h-11 items-baseline justify-between gap-3 rounded-sm px-3 py-2.5 text-[0.88rem] font-bold whitespace-nowrap text-ink no-underline hover:bg-bg",
-      active && "bg-bg text-primary",
-    );
-  const navSmall = "text-[0.7rem] font-semibold text-muted";
-  const current = (active?: boolean) => (active ? { "aria-current": "page" as const } : {});
-  const bar = "block h-0.5 w-4.5 rounded-[2px] bg-ink transition-[transform,background] duration-200";
 
   return (
     <header className="sticky top-0 z-10 border-b-2 border-ink bg-bg/90 backdrop-blur-[14px] backdrop-saturate-[1.4]">
@@ -229,27 +200,12 @@ function Header({ slug, h1, links }: { slug: string; h1: boolean; links: NavLink
         </div>
         <div className="relative flex shrink-0 items-center gap-2">
           <ThemeToggle />
-          <button
-            ref={btn}
-            className={cn(iconBtn, "group")}
-            type="button"
-            aria-label={open ? "Close menu / 메뉴 닫기" : "Open menu / 메뉴 열기"}
-            aria-expanded={open}
-            aria-controls="siteNav"
-            onClick={() => setOpen((o) => !o)}
-          >
-            {/* 열리면 그 자리에서 X 가 된다. 아이콘을 두 벌 두지 않는다 */}
-            <span className="relative block w-4.5" aria-hidden="true">
-              <span className={cn(bar, "absolute -top-1.5 left-0 group-aria-expanded:translate-y-1.5 group-aria-expanded:rotate-45")} />
-              <span className={cn(bar, "group-aria-expanded:bg-transparent")} />
-              <span className={cn(bar, "absolute top-1.5 left-0 group-aria-expanded:-translate-y-1.5 group-aria-expanded:-rotate-45")} />
-            </span>
-          </button>
+          <MenuButton open={open} setOpen={setOpen} btn={btn} controls="siteNav" />
           {/* 메뉴 (#100) — 앱은 분류(apps.ts CATEGORIES)로 묶고, 목록만 메뉴 안에서 스크롤한다.
               「All apps」 · 블로그 · 앱 안 링크는 맨 아래에 고정 — 앱이 많아져도 늘 닿는다.
-              높이는 보이는 화면(dvh)에서 헤더(60px)와 위아래 틈(8px씩)을 뺀 만큼 */}
+              여닫기 · 버튼 · 상자 · 줄 모양은 사이트 헤더와 같은 부품 (shared/ui/Menu.tsx, #107) */}
           <nav
-            className="absolute top-[calc(100%+8px)] right-0 z-1 flex max-h-[calc(100dvh-76px)] w-max max-w-[calc(100vw-32px)] min-w-64 flex-col overflow-hidden rounded-md border-2 border-ink bg-surface shadow-[0_4px_0_var(--ink)]"
+            className={menuPanel}
             id="siteNav"
             aria-label="Menu / 메뉴"
             hidden={!open}
@@ -330,8 +286,6 @@ function Header({ slug, h1, links }: { slug: string; h1: boolean; links: NavLink
 }
 
 
-/** 헤더 아이콘 버튼 — 메뉴 버튼과 같은 모양 */
-const iconBtn = "grid size-11 place-items-center rounded-sm border border-line bg-surface p-0";
 
 /* 밝게 ↔ 어둡게. 지금 보이는 화면의 아이콘(해 · 달)을 보여 준다.
    처음엔 기기 설정을 따르고(자동), 한 번 누르면 고른 값이 모든 앱에 남는다 (shared/ui/theme.ts) */
@@ -346,16 +300,23 @@ export function ThemeToggle() {
       title={dark ? "Light mode / 밝게 보기" : "Dark mode / 어둡게 보기"}
       onClick={() => setTheme(dark ? "light" : "dark")}
     >
-      <svg viewBox="0 0 24 24" className="size-5 fill-none stroke-ink stroke-2 [stroke-linecap:round] [stroke-linejoin:round]" aria-hidden="true">
-        {dark ? (
-          <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" />
-        ) : (
-          <>
-            <circle cx="12" cy="12" r="4" />
-            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
-          </>
-        )}
-      </svg>
+      <ThemeIcon dark={dark} />
     </button>
+  );
+}
+
+/** 해 · 달 아이콘 — 지금 보이는 화면. 헤더 버튼과 사이트 메뉴(#107)가 같이 쓴다 */
+export function ThemeIcon({ dark, className }: { dark: boolean; className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={cn("size-5 fill-none stroke-ink stroke-2 [stroke-linecap:round] [stroke-linejoin:round]", className)} aria-hidden="true">
+      {dark ? (
+        <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" />
+      ) : (
+        <>
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+        </>
+      )}
+    </svg>
   );
 }

@@ -21,7 +21,6 @@ import {
   pokeClass,
   Products,
   SiteHeader,
-  SiteNavLink,
   Subscribe,
   WithYoujin,
   type Mood,
@@ -114,20 +113,10 @@ function Home() {
   );
 }
 
-/* 상단 메뉴. 오른쪽 끝은 로그인 · 「내 학습」 자리 (#49) */
+/* 상단 메뉴. 오른쪽 끝은 로그인 · 「내 학습」 자리 (#49).
+   Free apps = 주색 테 버튼 — 홈의 주된 길. 폰에서는 블로그와 함께 햄버거 메뉴 안에 (#107) */
 function Nav() {
-  return (
-    <SiteHeader wide>
-      {/* 주색 테 버튼 — 홈의 주된 길. 폰에서는 숨긴다 — 첫 화면의 「앱 모두 보기」가 같은 곳으로 간다 */}
-      <a
-        href="#apps"
-        className={cn("mx-1.5 hidden min-h-11 items-center rounded-full border-2 border-primary px-4 font-extrabold whitespace-nowrap text-primary no-underline hover:bg-primary hover:text-primary-ink sm:inline-flex", focus)}
-      >
-        Free apps
-      </a>
-      <SiteNavLink href="/notes/" en={NOTES_NAV.en} />
-    </SiteHeader>
-  );
+  return <SiteHeader wide links={[{ href: "#apps", en: "Free apps", primary: true }, { href: "/notes/", en: NOTES_NAV.en }]} />;
 }
 
 /* 첫 화면 — 글 5칸, 이응이 무대 7칸 */

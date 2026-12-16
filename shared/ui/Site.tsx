@@ -1,33 +1,54 @@
 import { useEffect, type ReactNode } from "react";
 import { NOTES_NAV } from "../notes";
 import { cn } from "./cn";
-import { Footer, Mark, ThemeToggle, WithYoujin } from "./Page";
+import { currentPage, menuLink, MenuButton, menuPanel, useMenu } from "./Menu";
+import { Footer, Mark, ThemeIcon, ThemeToggle, WithYoujin } from "./Page";
+import { useTheme } from "./theme";
 
 /* ============================================================
-   앱이 아닌 페이지의 겉 — 첫 화면(/) · 개인정보 처리방침 · 블로그(/notes/).
+   앱이 아닌 페이지의 겉 — 첫 화면(/) · 개인정보 처리방침 · 블로그(/notes/) · 404.
    앱은 <Page> 를 쓴다 (헤더에 앱 이름 · 형제 앱 메뉴).
 
    헤더 = 이응 + 「Korean with Youjin」(첫 화면으로) + 오른쪽 링크 + 테마.
+   폰(600px 아래)에서는 오른쪽이 햄버거 하나 — 링크 · 테마가 모두 메뉴 안에 (#107).
+   여닫기 · 버튼 · 상자는 앱 헤더와 같은 부품 (Menu.tsx)
    ============================================================ */
 const focus = "focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-primary";
 /** 본문 폭 — 앱과 같은 640px. 첫 화면은 wide 로 넓게 */
 export const siteWrap = "mx-auto w-full max-w-(--shell-width) px-4";
 export const homeWrap = "mx-auto w-full max-w-[1440px] px-4 sm:px-10 min-[1200px]:px-16";
 
-/** 헤더 오른쪽의 글자 링크. 영어만 (#125) */
-export function SiteNavLink({ href, en, className, current }: { href: string; en: string; className?: string; current?: boolean }) {
+/** 헤더 링크 하나. 영어만 (#125). primary = 주색 테 버튼(첫 화면의 Free apps) */
+export type SiteLink = { href: string; en: string; current?: boolean; primary?: boolean };
+
+/** 페이지마다 같은 헤더 링크 — 앱 목록 · 블로그 */
+export const siteLinks = (current?: "notes"): SiteLink[] => [
+  { href: "/#apps", en: "Apps" },
+  { href: "/notes/", en: NOTES_NAV.en, current: current === "notes" },
+];
+
+/** 넓은 화면 헤더의 글자 링크 */
+function NavLink({ l }: { l: SiteLink }) {
   return (
     <a
-      className={cn("inline-flex min-h-11 items-center rounded-full px-4 font-bold text-ink no-underline hover:bg-surface", current && "bg-surface", focus, className)}
-      href={href}
-      {...(current ? { "aria-current": "page" as const } : {})}
+      className={cn(
+        "inline-flex min-h-11 items-center rounded-full px-4 font-bold whitespace-nowrap text-ink no-underline",
+        l.primary
+          ? "mx-1.5 border-2 border-primary font-extrabold text-primary hover:bg-primary hover:text-primary-ink"
+          : cn("hover:bg-surface", l.current && "bg-surface"),
+        focus,
+      )}
+      href={l.href}
+      {...currentPage(l.current)}
     >
-      {en}
+      {l.en}
     </a>
   );
 }
 
-export function SiteHeader({ wide, children }: { wide?: boolean; children?: ReactNode }) {
+export function SiteHeader({ wide, links }: { wide?: boolean; links: SiteLink[] }) {
+  const { open, setOpen, btn } = useMenu();
+  const { dark, setTheme } = useTheme();
   return (
     <header className="sticky top-0 z-10 border-b-2 border-ink bg-bg/90 backdrop-blur-[14px]">
       <div className={cn(wide ? homeWrap : siteWrap, "flex min-h-[72px] items-center justify-between gap-3")}>
@@ -37,10 +58,41 @@ export function SiteHeader({ wide, children }: { wide?: boolean; children?: Reac
             Korean <WithYoujin />
           </span>
         </a>
-        <nav className="flex shrink-0 items-center gap-1.5" aria-label="Menu">
-          {children}
+        {/* 넓은 화면 — 지금 모양 그대로 */}
+        <nav className="hidden shrink-0 items-center gap-1.5 sm:flex" aria-label="Menu">
+          {links.map((l) => (
+            <NavLink key={l.href} l={l} />
+          ))}
           <ThemeToggle />
         </nav>
+        {/* 폰 — 햄버거 하나. 넓은 화면의 링크 · 테마가 빠짐없이 메뉴 안에 */}
+        <div className="relative shrink-0 sm:hidden">
+          <MenuButton open={open} setOpen={setOpen} btn={btn} controls="siteMenu" />
+          <nav className={menuPanel} id="siteMenu" aria-label="Menu" hidden={!open}>
+            <div className="flex flex-col gap-0.5 p-1.5">
+              {links.map((l) => (
+                <a key={l.href} href={l.href} className={menuLink(l.current)} {...currentPage(l.current)}>
+                  {l.en}
+                </a>
+              ))}
+            </div>
+            <div className="border-t border-line p-1.5">
+              {/* 테마를 바꿔도 메뉴는 닫지 않는다 — 바뀐 화면을 보고 다시 고를 수 있게 */}
+              <button
+                type="button"
+                className={cn(menuLink(), "items-center")}
+                aria-pressed={dark}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setTheme(dark ? "light" : "dark");
+                }}
+              >
+                <span>Dark mode</span>
+                <ThemeIcon dark={dark} />
+              </button>
+            </div>
+          </nav>
+        </div>
       </div>
     </header>
   );
@@ -50,20 +102,13 @@ export function SiteHeader({ wide, children }: { wide?: boolean; children?: Reac
  * 앱이 아닌 페이지 한 장. 헤더 · 본문 · 꼬리말.
  * title 은 브라우저 탭 제목 — 빌드가 넣은 검색 제목을 화면 안에서 바꿀 때만 (글 목록 ↔ 글)
  */
-export function SitePage({ children, title, nav }: { children: ReactNode; title?: string; nav?: ReactNode }) {
+export function SitePage({ children, title, links = siteLinks() }: { children: ReactNode; title?: string; links?: SiteLink[] }) {
   useEffect(() => {
     if (title) document.title = title;
   }, [title]);
   return (
     <>
-      <SiteHeader>
-        {nav ?? (
-          <>
-            <SiteNavLink href="/#apps" en="Apps" className="hidden sm:inline-flex" />
-            <SiteNavLink href="/notes/" en={NOTES_NAV.en} />
-          </>
-        )}
-      </SiteHeader>
+      <SiteHeader links={links} />
       <main className={cn(siteWrap, "flex-[1_0_auto] pt-8")}>{children}</main>
       <Footer>
         <div className="flex items-start gap-2.5">
