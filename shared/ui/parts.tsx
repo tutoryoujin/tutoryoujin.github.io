@@ -93,13 +93,13 @@ export function ListenBtn({ text, variant, className }: { text: string; variant?
  * 색 알약 — 문장을 쪼개 뜻마다 색을 입힌다.
  * 파스텔 8색은 명도가 거의 같아서 caption 과 en 으로 늘 글자를 같이 둔다.
  */
-export function Seg({ tone, caption, en, children, className }: { tone: Tone; caption: ReactNode; en?: ReactNode; children: ReactNode; className?: string }) {
+export function Seg({ tone, caption, en, children, className, enClass }: { tone: Tone; caption: ReactNode; en?: ReactNode; children: ReactNode; className?: string; enClass?: string }) {
   return (
     <div className={cn("min-w-16 rounded-[16px] px-3 py-2 text-center leading-[1.15]", className)} style={toneStyle(tone)}>
       <small className="block text-[0.72rem] font-extrabold opacity-75">{caption}</small>
       <span className="font-display text-[1.35rem]">{children}</span>
       {/* 파스텔 위라 muted 대신 ink 계열 그대로, 크기로만 누른다 */}
-      {en && <em className="mt-0.5 block text-[0.68rem] font-extrabold not-italic">{en}</em>}
+      {en && <em className={cn("mt-0.5 block text-[0.68rem] font-extrabold not-italic", enClass)}>{en}</em>}
     </div>
   );
 }

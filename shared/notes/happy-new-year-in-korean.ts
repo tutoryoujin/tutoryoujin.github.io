@@ -53,14 +53,16 @@ export const happyNewYearInKorean: Note = {
       t: "p",
       en: "It’s built differently from the English. It doesn’t say “happy new year.” It’s a wish for the other person: “Receive lots of luck in the new year.”",
     },
+    // 낱말 카드 넷 대신 문장 한 줄로 쪼개기 (#139)
     {
-      t: "cards",
+      t: "segs",
       items: [
-        { mark: "🌅", ko: "새해", en: "new year", sub: "새 + 해" },
-        { mark: "🍀", ko: "복", en: "luck, good fortune" },
-        { mark: "➕", ko: "많이", en: "a lot" },
-        { mark: "🤲", ko: "받으세요", en: "please receive", sub: "받다 + -으세요" },
+        { ko: "새해", en: "new year", sub: "새 + 해" },
+        { ko: "복", en: "luck" },
+        { ko: "많이", en: "a lot" },
+        { ko: "받으세요", en: "please receive", sub: "받다 + -으세요" },
       ],
+      en: "Receive lots of luck in the new year.",
     },
     { t: "ex", items: [{ ko: "새해 복 많이 받으세요.", en: "Happy New Year! (lit. “Receive lots of luck in the new year.”)" }] },
     {

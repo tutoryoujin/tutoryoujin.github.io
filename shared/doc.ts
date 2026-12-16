@@ -8,7 +8,7 @@
 
    설명 블록(h · p · tip · list · link)의 ko 는 선택이다. 블로그 글은 설명을 영어로만 적는다 (#122)
    — 같은 말을 두 언어로 적으면 검색에는 번역문이 섞인 페이지로 보인다.
-   배우는 한국어(ex 예문 · cards 낱말 · ieung 말풍선)는 늘 한국어 + 영어.
+   배우는 한국어(ex 예문 · cards 낱말 · segs 쪼개기 · ieung 말풍선)는 늘 한국어 + 영어.
 
    한 블록은 늘 한국어(ko)와 영어(en)를 따로 받는다. 어느 쪽을 크게 둘지는 lead 로.
    - "ko" — 한국어가 크고 영어가 아래 muted (지금 쓰는 페이지 없음 — 모든 페이지 영어 먼저, #102)
@@ -41,6 +41,9 @@ export type Block =
   | ({ t: "tip" } & Prose)
   /** 작은 카드 격자 — mark(그림 글자) · ko · en · sub(한 줄 더) */
   | { t: "cards"; items: (Bi & { mark: string; sub?: string })[] }
+  /** 문장 쪼개기 (#139) — 문장을 뜻마다 색 알약으로(앱의 Seg 와 같은 모양). 알약을 띄어 이으면 문장이 된다.
+   *  sub = 알약 위 작은 줄(새 + 해), en = 아래 직역 한 줄(따옴표는 그릴 때 붙인다). 🔊 는 문장 전체 */
+  | { t: "segs"; items: (Bi & { sub?: string })[]; en: string }
   /** 바깥 링크 (새 탭) — 공식 자료처럼 글이 가리키는 곳. href 는 https */
   | ({ t: "link"; href: string; mark?: string } & Prose)
   /** 화면에서만 움직이는 부품 (예: 내 띠 찾기). 정적 본문에는 안 나간다 */
@@ -49,6 +52,9 @@ export type Block =
   | ({ t: "ieung"; mood?: Mood; scene?: Scene } & Bi)
   /** 보기 넷 퀴즈 (#120) — 화면은 공통 Quiz, 정적 본문에는 문제와 정답만 */
   | { t: "quiz"; label: Bi; items: QuizItem[] };
+
+/** 쪼갠 알약을 이은 문장 — 🔊 · 정적 본문 · 테스트가 같은 말 */
+export const segsKo = (b: { items: { ko: string }[] }) => b.items.map((i) => i.ko).join(" ");
 
 /** 시계 그림을 글자로 — 정적 본문용 (12시간, 3:05) */
 export const clockText = (t: number) => `${Math.floor(t / 60) % 12 || 12}:${String(t % 60).padStart(2, "0")}`;
@@ -80,8 +86,10 @@ export function docText(blocks: Block[]): string {
       for (const i of b.items) out.push(i.q.en, i.q.ko ?? "", i.answer);
       continue;
     }
-    if ("items" in b) for (const i of b.items) out.push(i.ko ?? "", i.en, "sub" in i && i.sub ? i.sub : "", "also" in i && i.also ? i.also : "");
-    else out.push(b.ko ?? "", b.en);
+    if ("items" in b) {
+      for (const i of b.items) out.push(i.ko ?? "", i.en, "sub" in i && i.sub ? i.sub : "", "also" in i && i.also ? i.also : "");
+      if (b.t === "segs") out.push(b.en);
+    } else out.push(b.ko ?? "", b.en);
   }
   return out.filter(Boolean).join(" ");
 }
@@ -117,6 +125,10 @@ export function docHtml(blocks: Block[], lead: Lead): string {
           return `<ul class="mt-3">${b.items
             .map((i) => `<li class="mt-1.5">${esc(i.mark)} ${learn(i)}${i.sub ? ` — ${esc(i.sub)}` : ""}</li>`)
             .join("")}</ul>`;
+        case "segs":
+          return `<ul class="mt-3">${b.items
+            .map((i) => `<li class="mt-1.5">${learn(i)}${i.sub ? ` — ${esc(i.sub)}` : ""}</li>`)
+            .join("")}</ul><p class="mt-1.5">${esc(segsKo(b))} <span class="text-muted">“${esc(b.en)}”</span></p>`;
         case "link":
           return `<p class="mt-4"><a href="${esc(b.href)}" rel="noopener">${b.mark ? `${esc(b.mark)} ` : ""}${two(b)}</a></p>`;
         case "widget":

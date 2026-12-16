@@ -1,7 +1,7 @@
 /* 글 /notes/ (#50) — 글을 더하면 목록 · 주소 · 검색 메타 · 앱 링크에 저절로 들어가는지 */
 import { describe, expect, it } from "vitest";
 import { APPS } from "../apps";
-import { docHtml, headingId, headings } from "../doc";
+import { docHtml, headingId, headings, segsKo } from "../doc";
 import { FEED_PATH, headTags, jsonLd, llmsTxt, pageMeta, prerenderHtml, rssXml, sitemapXml } from "../seo";
 import { readMonth } from "../korean/date";
 import { CATEGORIES, categoryOf, moreIn, neighbors, noteBySlug, NOTE_UI, TOC_MIN, NOTES, NOTES_PER_PAGE, NOTES_TITLE, notesForApp, pageList, paginate, practiceHref, sameCategory } from "./index";
@@ -22,7 +22,7 @@ describe("글 원본", () => {
   });
   it("제목 · 소개 · 배우는 한국어(예문 · 카드 · 이응이)는 한국어 + 영어, 한자 없음", () => {
     for (const n of NOTES) {
-      const learn = n.blocks.flatMap((b) => (b.t === "ex" || b.t === "cards" ? b.items : b.t === "ieung" ? [b] : []));
+      const learn = n.blocks.flatMap((b) => (b.t === "ex" || b.t === "cards" || b.t === "segs" ? b.items : b.t === "ieung" ? [b] : []));
       for (const i of [n.title, n.summary, ...learn]) {
         expect(i.ko, `${n.slug} ${JSON.stringify(i)}`).toMatch(/[가-힣]/);
         expect(i.en, `${n.slug} ${JSON.stringify(i)}`).toMatch(/[A-Za-z]/);
@@ -231,6 +231,11 @@ describe("글: 새해 복 많이 받으세요 (#136)", () => {
     expect(html).toContain("Sunday, February 7");
     expect(html).toContain("February 6 to 9");
     expect(n.description).toContain("February 7, 2027");
+  });
+  it("뜻풀이는 문장 쪼개기 — 알약을 이으면 문장, 정적 본문에도 낱말 · 뜻 · 직역 (#139)", () => {
+    const segs = n.blocks.filter((b) => b.t === "segs");
+    expect(segs.map(segsKo)).toEqual(["새해 복 많이 받으세요"]);
+    for (const s of ["새해 <span class=\"text-muted\">new year</span> — 새 + 해", "받으세요 <span class=\"text-muted\">please receive</span>", "“Receive lots of luck in the new year.”"]) expect(html).toContain(s);
   });
   it("세배 · 떡국 · 세뱃돈은 설날 글(#137)로", () => {
     for (const w of ["세배", "떡국", "세뱃돈"]) expect(html).not.toContain(w);
