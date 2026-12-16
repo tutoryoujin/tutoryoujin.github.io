@@ -194,7 +194,6 @@ export const happyNewYearInKorean: Note = {
         { ko: "올 한 해 수고 많으셨어요. 새해 복 많이 받으세요.", en: "Thank you for this year. Happy New Year." },
         { ko: "새해에도 건강하세요.", en: "Stay healthy in the new year." },
         { ko: "새해에는 좋은 일만 가득하길 바라요.", en: "I hope the new year brings you only good things." },
-        { ko: "새해 소원 꼭 이루세요.", en: "I hope your New Year’s wish comes true." },
         { ko: "새해 복 많이 받아! 올해도 자주 보자.", en: "Happy New Year! Let’s hang out more this year. (to a close friend)" },
       ],
     },
