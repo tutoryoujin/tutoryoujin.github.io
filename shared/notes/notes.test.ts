@@ -217,6 +217,44 @@ describe("글: 메리 크리스마스 (#134)", () => {
   });
 });
 
+describe("글: 새해 복 많이 받으세요 (#136)", () => {
+  const n = noteBySlug("happy-new-year-in-korean")!;
+  const html = docHtml(n.blocks, "en");
+  it("높인 말 · 편한 말 · 대답 · 미리", () => {
+    for (const s of ["새해 복 많이 받으세요", "새해 복 많이 받으십시오", "새해 복 많이 받아!", "해피 뉴 이어!", "올해도 잘 부탁드려요", "미리 새해 복 많이 받으세요.", "즐거운 크리스마스 보내시고, 새해 복 많이 받으세요."]) expect(html).toContain(s);
+  });
+  it("「새복많」 같은 줄임말은 넣지 않는다 (유진 님이 정함)", () => {
+    expect(html).not.toContain("새복많");
+  });
+  it("설날 2027 = 2월 7일 일요일, 연휴 2/6~9 (우주항공청 월력요항) — 춘절 2/6 과 헷갈리지 않게", () => {
+    expect(new Date(2027, 1, 7).getDay()).toBe(0);
+    expect(html).toContain("Sunday, February 7");
+    expect(html).toContain("February 6 to 9");
+    expect(n.description).toContain("February 7, 2027");
+  });
+  it("세배 · 떡국 · 세뱃돈은 설날 글(#137)로", () => {
+    for (const w of ["세배", "떡국", "세뱃돈"]) expect(html).not.toContain(w);
+  });
+  it("제목 · 소제목은 검색어로", () => {
+    expect(headings(n.blocks).map((h) => h.en)).toEqual([
+      "How to say Happy New Year in Korean",
+      "What does 새해 복 많이 받으세요 mean?",
+      "Happy New Year in Korean, formal and informal",
+      "How to respond to 새해 복 많이 받으세요",
+      "How long can you say Happy New Year in Korean?",
+      "Korea says Happy New Year twice: January 1 and Seollal",
+      "Happy New Year messages in Korean",
+    ]);
+  });
+  it("크리스마스 글 · 띠 글로 이어진다 — 있는 글 주소", () => {
+    const links = n.blocks.flatMap((b) => (b.t === "link" ? [b.href] : []));
+    for (const slug of ["merry-christmas-in-korean", "korean-zodiac-tti"]) {
+      expect(noteBySlug(slug), slug).toBeDefined();
+      expect(links).toContain(`https://koreanwithyoujin.com/notes/${slug}/`);
+    }
+  });
+});
+
 describe("분류 (#116)", () => {
   it("분류 slug 는 영어 소문자, 겹치지 않는다. 이름은 영어 + 한국어", () => {
     for (const c of CATEGORIES) {
