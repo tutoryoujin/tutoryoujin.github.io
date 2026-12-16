@@ -1,7 +1,7 @@
 /* 글 /notes/ (#50) — 글을 더하면 목록 · 주소 · 검색 메타 · 앱 링크에 저절로 들어가는지 */
 import { describe, expect, it } from "vitest";
 import { APPS } from "../apps";
-import { docHtml, headingId, headings, segsKo } from "../doc";
+import { cardsAsRows, docHtml, headingId, headings, keepTogether, segsKo } from "../doc";
 import { FEED_PATH, headTags, jsonLd, llmsTxt, pageMeta, prerenderHtml, rssXml, sitemapXml } from "../seo";
 import { readMonth } from "../korean/date";
 import { CATEGORIES, categoryOf, moreIn, neighbors, noteBySlug, NOTE_UI, TOC_MIN, NOTES, NOTES_PER_PAGE, NOTES_TITLE, notesForApp, pageList, paginate, practiceHref, sameCategory } from "./index";
@@ -257,6 +257,20 @@ describe("글: 새해 복 많이 받으세요 (#136)", () => {
       expect(noteBySlug(slug), slug).toBeDefined();
       expect(links).toContain(`https://koreanwithyoujin.com/notes/${slug}/`);
     }
+  });
+});
+
+describe("카드 레이아웃 (#140)", () => {
+  const cardBlocks = (slug: string) => noteBySlug(slug)!.blocks.flatMap((b) => (b.t === "cards" ? [b.items] : []));
+  it("문장이 든 묶음만 한 줄 목록 — 인사말은 목록, 낱말 격자는 그대로", () => {
+    const rows = NOTES.flatMap((n) => n.blocks.flatMap((b) => (b.t === "cards" && cardsAsRows(b.items) ? [b.items[0].ko] : [])));
+    expect(rows).toEqual(["새해 복 많이 받으세요", "새해 복 많이 받으십시오", "메리 크리스마스!", "즐거운 크리스마스 보내세요", "크리스마스이브"]);
+    for (const items of [...cardBlocks("korean-zodiac-tti"), ...cardBlocks("todays-date-in-korean"), ...cardBlocks("hyung-oppa-noona-unni")]) expect(cardsAsRows(items)).toBe(false);
+  });
+  it("작은 줄은 점 앞 · 짧은 괄호 안에서 끊기지 않는다", () => {
+    expect(keepTogether("1972 · 1984 · 2020")).toBe("1972\u00a0· 1984\u00a0· 2020");
+    expect(keepTogether("Christmas Eve (Dec 24)")).toBe("Christmas Eve (Dec\u00a024)");
+    expect(keepTogether("Santa (lit. Grandpa Santa)")).toBe("Santa (lit. Grandpa Santa)");
   });
 });
 

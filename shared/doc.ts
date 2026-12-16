@@ -53,6 +53,18 @@ export type Block =
   /** 보기 넷 퀴즈 (#120) — 화면은 공통 Quiz, 정적 본문에는 문제와 정답만 */
   | { t: "quiz"; label: Bi; items: QuizItem[] };
 
+/** 카드에 문장이 들어오면 격자 대신 한 줄 목록으로 그린다 (#140).
+ *  반 칸(390px 에서 약 170px)에 10자 넘는 한국어는 중간에서 끊기고,
+ *  띄어쓰기 없는 7자 낱말(크리스마스이브)은 320px 반 칸에 안 들어간다 */
+export const CARD_ROW_MIN = 10;
+export const CARD_WORD_MAX = 7;
+export const cardsAsRows = (items: { ko: string }[]) =>
+  items.some((i) => i.ko.length >= CARD_ROW_MIN || i.ko.split(" ").some((w) => w.length >= CARD_WORD_MAX));
+
+/** 카드 작은 줄 — 줄이 바뀌어도 「· 2020」처럼 점으로 시작하지 않게, 짧은 괄호 「(Dec 24)」는 한 덩이로 (#140) */
+export const keepTogether = (t: string) =>
+  t.replace(/ · /g, "\u00a0· ").replace(/\(([^()]{1,12})\)/g, (_, x: string) => `(${x.replace(/ /g, "\u00a0")})`);
+
 /** 쪼갠 알약을 이은 문장 — 🔊 · 정적 본문 · 테스트가 같은 말 */
 export const segsKo = (b: { items: { ko: string }[] }) => b.items.map((i) => i.ko).join(" ");
 
