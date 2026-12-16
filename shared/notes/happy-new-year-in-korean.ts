@@ -64,7 +64,8 @@ export const happyNewYearInKorean: Note = {
       ],
       en: "Receive lots of luck in the new year.",
     },
-    { t: "ex", items: [{ ko: "새해 복 많이 받으세요.", en: "Happy New Year! (lit. “Receive lots of luck in the new year.”)" }] },
+    // 직역은 바로 위 쪼개기 블록에 — 여기는 자연스러운 뜻만 (#139)
+    { t: "ex", items: [{ ko: "새해 복 많이 받으세요.", en: "Happy New Year!" }] },
     {
       t: "tip",
       en: "해 means “year” here, but the same word also means “sun.” 올해 is “this year,” and 해가 떠요 is “the sun is rising.”",
