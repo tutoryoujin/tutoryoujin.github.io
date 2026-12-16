@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { clockText, headingId, ordered, segsKo, type Block, type Lead, type Prose } from "../doc";
+import { cardsAsRows, clockText, headingId, keepTogether, ordered, segsKo, type Block, type Lead, type Prose } from "../doc";
 import { Bubble } from "./Bubble";
 import { ClockFace } from "./ClockFace";
 import { cn } from "./cn";
@@ -121,10 +121,38 @@ function DocBlock({ b, lead, widgets }: { b: Block; lead: Lead; widgets: Record<
         </ul>
       );
     case "cards":
+      // 문장이 든 묶음은 한 줄 목록 — 예문 줄과 같은 틀에 그림 글자 · 「누구에게」 칩 (#140)
+      if (cardsAsRows(b.items))
+        return (
+          <ul className="mt-4 flex flex-col gap-2">
+            {b.items.map((it, i) => (
+              <li key={i} className="flex items-center gap-3 rounded-lg border-2 border-ink bg-surface py-2.5 pr-2 pl-3">
+                <span className="flex-none text-[1.6rem] leading-none" aria-hidden="true">
+                  {it.mark}
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block font-display text-[1.3rem] leading-[1.3]" lang="ko">
+                    {it.ko}
+                  </span>
+                  <span className="block text-[0.9rem] font-semibold text-muted" lang="en">
+                    {keepTogether(it.en)}
+                  </span>
+                  {it.sub && (
+                    <span className="mt-1 inline-block rounded-full bg-yellow-bg px-2 py-0.5 text-[0.75rem] leading-[1.3] font-extrabold text-yellow-ink">
+                      {keepTogether(it.sub)}
+                    </span>
+                  )}
+                </span>
+                <Listen ko={it.ko} />
+              </li>
+            ))}
+          </ul>
+        );
+      // 낱말 격자 — 홀수로 남는 카드는 가운데로 (#140)
       return (
-        <ul className="mt-4 grid grid-cols-2 gap-2 min-[440px]:grid-cols-3">
+        <ul className="mt-4 flex flex-wrap justify-center gap-2">
           {b.items.map((it, i) => (
-            <li key={i} className="rounded-lg border-2 border-ink bg-surface px-3 py-3 text-center">
+            <li key={i} className="basis-[calc((100%-0.5rem)/2)] rounded-lg border-2 border-ink bg-surface px-3 py-3 text-center min-[440px]:basis-[calc((100%-1rem)/3)]">
               <span className="block text-[1.9rem] leading-none" aria-hidden="true">
                 {it.mark}
               </span>
@@ -132,9 +160,9 @@ function DocBlock({ b, lead, widgets }: { b: Block; lead: Lead; widgets: Record<
                 {it.ko}
               </span>
               <span className="block text-[0.85rem] font-bold text-muted" lang="en">
-                {it.en}
+                {keepTogether(it.en)}
               </span>
-              {it.sub && <span className="mt-1 block text-[0.75rem] leading-[1.35] font-semibold text-muted">{it.sub}</span>}
+              {it.sub && <span className="mt-1 block text-[0.75rem] leading-[1.35] font-semibold text-balance text-muted">{keepTogether(it.sub)}</span>}
             </li>
           ))}
         </ul>
