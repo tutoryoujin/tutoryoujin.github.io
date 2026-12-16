@@ -1,9 +1,10 @@
 import type { ReactNode } from "react";
-import { clockText, headingId, ordered, type Block, type Lead, type Prose } from "../doc";
+import { clockText, headingId, ordered, segsKo, type Block, type Lead, type Prose } from "../doc";
 import { Bubble } from "./Bubble";
 import { ClockFace } from "./ClockFace";
 import { cn } from "./cn";
 import { Ieung } from "./Ieung";
+import { Seg } from "./parts";
 import { Quiz } from "./Quiz";
 import { canSpeak, speak } from "./speech";
 
@@ -55,6 +56,9 @@ export function Doc({ blocks, lead, widgets = {} }: { blocks: Block[]; lead: Lea
     </div>
   );
 }
+
+/** 문장 쪼개기 알약 색 — 차례대로 돌려 쓴다. 색만으로 구분하지 않게 알약마다 한국어 + 영어 글자 */
+const SEG_TONES = ["blue", "pink", "mint", "yellow", "lavender", "orange"] as const;
 
 function DocBlock({ b, lead, widgets }: { b: Block; lead: Lead; widgets: Record<string, ReactNode> }) {
   switch (b.t) {
@@ -134,6 +138,25 @@ function DocBlock({ b, lead, widgets }: { b: Block; lead: Lead; widgets: Record<
             </li>
           ))}
         </ul>
+      );
+    case "segs":
+      return (
+        <div className="mt-4 rounded-lg border-2 border-ink bg-surface px-3 py-4">
+          <div className="flex flex-wrap justify-center gap-1.5">
+            {b.items.map((it, i) => (
+              // 블로그는 앱보다 영어 뜻을 크게 (#139)
+              <Seg key={i} tone={SEG_TONES[i % SEG_TONES.length]} caption={it.sub ?? "\u00a0"} en={<span lang="en">{it.en}</span>} className="min-w-0 px-2" enClass="text-[0.8rem]">
+                <span lang="ko">{it.ko}</span>
+              </Seg>
+            ))}
+          </div>
+          <div className="mt-3 flex items-center justify-center gap-3">
+            <span className="text-[0.95rem] font-bold text-muted" lang="en">
+              “{b.en}”
+            </span>
+            <Listen ko={segsKo(b)} />
+          </div>
+        </div>
       );
     case "link":
       return (
