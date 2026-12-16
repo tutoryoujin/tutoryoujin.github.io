@@ -4,9 +4,9 @@
    글 원본은 shared/notes/ */
 import { appBySlug } from "@yj/apps";
 import { docText, headings } from "@yj/doc";
-import { categoryOf, neighbors, NOTE_UI, noteBySlug, NOTES, NOTES_NAV, NOTES_TITLE, pageList, paginate, practiceAbout, practiceHref, TOC_MIN, type Note } from "@yj/notes";
+import { categoryOf, neighbors, NOTE_UI, noteBySlug, NOTES, NOTES_TITLE, pageList, paginate, practiceAbout, practiceHref, TOC_MIN, type Note } from "@yj/notes";
 import { pageMeta } from "@yj/seo";
-import { cn, Doc, Ieung, mount, Share, SitePage, SiteNavLink, SiteTitle } from "@yj/ui";
+import { cn, Doc, Ieung, mount, Share, siteLinks, SitePage, SiteTitle } from "@yj/ui";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { TodayCalendar } from "./TodayCalendar";
 import { TtiFinder } from "./TtiFinder";
@@ -17,12 +17,8 @@ const WIDGETS: Record<string, ReactNode> = { "tti-finder": <TtiFinder />, "today
 const focus = "focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-primary";
 const lift = "transition-transform duration-150 hover:-translate-y-0.5 motion-reduce:transition-none";
 
-const nav = (current: boolean) => (
-  <>
-    <SiteNavLink href="/#apps" en="Apps" className="hidden sm:inline-flex" />
-    <SiteNavLink href="/notes/" en={NOTES_NAV.en} current={current} />
-  </>
-);
+/** 헤더 링크 — 목록 페이지에서만 Blog 가 「지금 페이지」 */
+const nav = (current: boolean) => siteLinks(current ? "notes" : undefined);
 
 /** 목록 썸네일 — 악센트 바탕 네모 + 글의 이모지. 제목이 옆에 있으니 장식 */
 function Thumb({ n }: { n: Note }) {
@@ -160,7 +156,7 @@ function List() {
   };
 
   return (
-    <SitePage nav={nav(true)}>
+    <SitePage links={nav(true)}>
       {/* 노트북 앞 이응이 — 서울에서 여러분 화면으로 (#111) */}
       <div className="flex items-center gap-3">
         <div className="min-w-0 flex-1">
@@ -215,7 +211,7 @@ function Article({ n }: { n: Note }) {
   const toc = headings(n.blocks);
   const { older, newer } = neighbors(n);
   return (
-    <SitePage nav={nav(false)} title={pageMeta(`notes/${n.slug}`).title}>
+    <SitePage links={nav(false)} title={pageMeta(`notes/${n.slug}`).title}>
       <a href="/notes/" className={cn("mb-4 inline-flex min-h-11 items-center gap-1.5 rounded-full font-bold text-muted no-underline hover:text-ink", focus)}>
         <span aria-hidden="true">←</span> {NOTES_TITLE.en}
         <span className="text-[0.85rem] font-semibold" lang="ko">
@@ -339,7 +335,7 @@ function Neighbor({ n, dir }: { n: Note; dir: "older" | "newer" }) {
 
 function NotFound() {
   return (
-    <SitePage nav={nav(false)}>
+    <SitePage links={nav(false)}>
       <SiteTitle big="We couldn’t find that post." small="글을 찾을 수 없어요" lead="en" />
       <a href="/notes/" className={cn("mt-6 inline-flex min-h-11 items-center font-bold text-primary underline", focus)}>
         {NOTES_TITLE.en} · {NOTES_TITLE.ko}
