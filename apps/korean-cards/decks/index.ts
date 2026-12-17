@@ -8,12 +8,13 @@ import family from "./family";
 import food from "./food";
 import jobs from "./jobs";
 import loanwords from "./loanwords";
+import location from "./location";
 import { PAID } from "./paid";
 import places from "./places";
 import weather from "./weather";
 
 /** 무료 덱 — 카드까지 번들에 들어 있다 */
-export const DECKS: Deck[] = [emotions, food, family, places, weather, cafe, loanwords, jobs];
+export const DECKS: Deck[] = [emotions, food, family, places, weather, cafe, loanwords, jobs, location];
 
 export const infoOf = (d: Deck): DeckInfo => ({
   id: d.id,

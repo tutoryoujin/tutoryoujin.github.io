@@ -14,6 +14,8 @@ Manifest key = "<deck>/<cardId>" -> public/korean-cards/img/<deck>/<cardId>.webp
     원본 PNG(투명 배경)는 tools/korean-cards/art/<deck>/<id>.png
     "close": ["bottom"] 처럼 잘린 쪽을 적으면 그 가장자리에 테두리 선을 그어 닫고(close_cuts),
     여백을 잘라 256px 틀에 같은 크기로 맞추고 무게중심을 가운데로 옮긴다 (fit)
+    "frame": "keep" 이면 fit 하지 않고 틀째 줄이기만 한다 — 덱 전체가 같은 틀로
+    찍힌 장면일 때 (위치 덱: build_location.py)
 Also writes apps/korean-cards/credits-data.json (attribution list shown on the Credits screen).
 """
 import json, os, sys, time, urllib.request
@@ -137,6 +139,8 @@ def main():
                 im = Image.open(BytesIO(fetch(meta["url"])))
             if meta["kind"] == "photo":
                 im = photo(im)
+            elif meta.get("own") and meta.get("frame") == "keep":
+                im = icon(im)  # 틀 그대로 — 덱 안의 그림끼리 크기가 같아야 할 때 (위치 덱 #142)
             elif meta.get("own"):
                 im = fit(close_cuts(im, meta.get("close")))
             else:
