@@ -45,7 +45,7 @@ export const SITE: SiteConfig = {
   url: "https://koreanwithyoujin.com",
   // 검색 제목 · og:site_name · 구조화 데이터의 이름. 영어만 — 검색 메타에 한글을 넣지 않는다 (#72)
   name: "Korean with Youjin",
-  analytics: { provider: "goatcounter", id: "" },
+  analytics: { provider: "goatcounter", id: "tutoryoujin" },
   subscribe: { provider: "kit", formId: "" },
   products: [],
   verify: { google: "F90xj4F_Hxwna83n8hoXvx_BeCP3RfqCwqV3ME6raUU", naver: "" },
