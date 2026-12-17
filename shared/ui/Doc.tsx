@@ -210,6 +210,19 @@ function DocBlock({ b, lead, widgets }: { b: Block; lead: Lead; widgets: Record<
       );
     case "widget":
       return <>{widgets[b.id] ?? null}</>;
+    case "img":
+      return (
+        <figure className="mt-5">
+          <img src={b.src} alt={b.alt} width={b.w} height={b.h} loading="lazy" className="block h-auto w-full rounded-lg border-2 border-ink" />
+          {b.credit && (
+            <figcaption className="mt-1.5 text-[0.8rem] leading-[1.4] text-muted" lang="en">
+              <a href={b.credit.href} target="_blank" rel="noopener" className="text-muted">
+                {b.credit.text}
+              </a>
+            </figcaption>
+          )}
+        </figure>
+      );
     case "quiz":
       return (
         <div className="mt-6">

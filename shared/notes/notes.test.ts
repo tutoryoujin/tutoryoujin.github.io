@@ -1,9 +1,10 @@
 /* 글 /notes/ (#50) — 글을 더하면 목록 · 주소 · 검색 메타 · 앱 링크에 저절로 들어가는지 */
+import { existsSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { APPS } from "../apps";
 import { cardsAsRows, docHtml, headingId, headings, keepTogether, segsKo } from "../doc";
 import { FEED_PATH, headTags, jsonLd, llmsTxt, pageMeta, prerenderHtml, rssXml, sitemapXml } from "../seo";
-import { readMonth } from "../korean/date";
+import { readMonth, WEEK } from "../korean/date";
 import { CATEGORIES, categoryOf, moreIn, neighbors, noteBySlug, NOTE_UI, TOC_MIN, NOTES, NOTES_PER_PAGE, NOTES_TITLE, notesForApp, pageList, paginate, practiceHref, sameCategory } from "./index";
 
 const HANJA = /[一-鿿]/;
@@ -43,6 +44,22 @@ describe("글 원본", () => {
   });
   it("바깥 링크는 https", () => {
     for (const n of NOTES) for (const b of n.blocks) if (b.t === "link") expect(b.href, n.slug).toMatch(/^https:\/\//);
+  });
+  it("그림: public 에 파일이 있고, 영어 alt, 출처는 tools/notes/images.json 과 같다 — 남의 사진은 credit 필수 (#137)", () => {
+    const credits = JSON.parse(readFileSync("tools/notes/images.json", "utf-8")) as Record<string, { kind: string; source?: string }>;
+    for (const n of NOTES)
+      for (const b of n.blocks) {
+        if (b.t !== "img") continue;
+        expect(b.src, n.slug).toMatch(new RegExp(`^/notes/${n.slug}/[a-z0-9-]+\\.webp$`));
+        expect(existsSync(`public${b.src}`), b.src).toBe(true);
+        expect(b.alt, b.src).toMatch(/[A-Za-z]/);
+        const c = credits[b.src.replace(/^\/notes\//, "").replace(/\.webp$/, "")];
+        expect(c, b.src).toBeDefined();
+        if (c.kind === "photo") {
+          expect(b.credit?.href, b.src).toBe(c.source);
+          expect(b.credit?.text, b.src).toMatch(/[A-Za-z]/);
+        } else expect(b.credit, b.src).toBeUndefined();
+      }
   });
 });
 
@@ -251,12 +268,71 @@ describe("글: 새해 복 많이 받으세요 (#136)", () => {
       "Happy New Year messages in Korean",
     ]);
   });
-  it("크리스마스 글 · 띠 글로 이어진다 — 있는 글 주소", () => {
+  it("크리스마스 글 · 띠 글 · 설날 글(#137)로 이어진다 — 있는 글 주소", () => {
     const links = n.blocks.flatMap((b) => (b.t === "link" ? [b.href] : []));
-    for (const slug of ["merry-christmas-in-korean", "korean-zodiac-tti"]) {
+    for (const slug of ["merry-christmas-in-korean", "korean-zodiac-tti", "seollal-korean-lunar-new-year"]) {
       expect(noteBySlug(slug), slug).toBeDefined();
       expect(links).toContain(`https://koreanwithyoujin.com/notes/${slug}/`);
     }
+  });
+});
+
+describe("글: 설날 (#137)", () => {
+  const n = noteBySlug("seollal-korean-lunar-new-year")!;
+  const html = docHtml(n.blocks, "en");
+  const learn = n.blocks.flatMap((b) => (b.t === "ex" || b.t === "cards" ? b.items.map((i) => i.ko) : b.t === "ieung" ? [b.ko] : [])).join(" ");
+  it("설날 2027 = 2월 7일 일요일, 연휴 2/6~9 (우주항공청 월력요항)", () => {
+    expect(new Date(2027, 1, 7).getDay()).toBe(0);
+    expect(html).toContain("Sunday, February 7");
+    expect(html).toContain("Tuesday, February 9 is a substitute holiday");
+    expect(n.description).toContain("February 7, 2027");
+  });
+  it("날짜 카드의 요일이 맞다", () => {
+    const dates = n.blocks.flatMap((b) => (b.t === "cards" ? b.items.map((i) => i.ko.match(/^(\d+)월 (\d+)일 \((.)\)$/)) : [])).filter((m) => m !== null);
+    expect(dates.length).toBe(4);
+    for (const [, m, d, wd] of dates) expect(WEEK[new Date(2027, Number(m) - 1, Number(d)).getDay()][0], `${m}/${d}`).toBe(wd);
+  });
+  it("유진 님 키워드: 민족 대명절 · 민족 대이동 · 큰절 · 세뱃돈 몇 살까지 · 떡국 한 살 · 잔소리 메뉴판 · 윷놀이 · 고스톱 · 핵가족 · 해외여행", () => {
+    for (const w of ["민족 대명절", "민족 대이동", "큰절", "세뱃돈은 몇 살까지 받아요?", "떡국 몇 그릇 먹었어요?", "잔소리", "윷놀이", "고스톱", "핵가족", "해외여행"]) expect(html).toContain(w);
+    expect(n.blocks.some((b) => b.t === "img" && b.src.endsWith("/jansori-menu.webp"))).toBe(true);
+    expect(n.blocks.some((b) => b.t === "img" && b.src.endsWith("/tteokguk.webp"))).toBe(true);
+  });
+  it("넣지 않는 것 (유진 님이 정함): 춘절 · 설빔 · 큰집 · 나흘", () => {
+    expect(html).not.toMatch(/Chinese|China|춘절|설빔|큰집|나흘/);
+  });
+  it("「떡국 = 한 살 더」는 농담으로만 — 만 나이 (2023-06)", () => {
+    expect(html).toContain("June 2023");
+    expect(html).toContain("만 나이");
+    expect(html).toContain("just a Seollal joke");
+  });
+  it("새해 인사 뜻 · 대답은 새해 글로 — 링크, 이 글에 받으십시오 · 미리 없음", () => {
+    const links = n.blocks.flatMap((b) => (b.t === "link" ? [b.href] : []));
+    for (const slug of ["happy-new-year-in-korean", "korean-zodiac-tti"]) {
+      expect(noteBySlug(slug), slug).toBeDefined();
+      expect(links).toContain(`https://koreanwithyoujin.com/notes/${slug}/`);
+    }
+    expect(learn).not.toMatch(/받으십시오|미리 새해/);
+  });
+  it("어른 → 아이는 받아라, 설날 인사는 설 잘 보내세요 · 보냈어요?", () => {
+    for (const s of ["새해 복 많이 받아라", "설 잘 보내세요", "설 잘 보냈어요?"]) expect(learn).toContain(s);
+  });
+  it("제목 · 소제목은 검색어로", () => {
+    expect(n.searchTitle).toBe("Seollal: Korean Lunar New Year Traditions");
+    expect(headings(n.blocks).map((h) => h.id)).toEqual([
+      "what-is-seollal",
+      "seollal-2027-dates",
+      "sebae",
+      "sebaetdon",
+      "tteokguk",
+      "jansori",
+      "games",
+      "seollal-today",
+      "year-of-the-sheep",
+      "seollal-greetings",
+    ]);
+  });
+  it("글 끝 연습은 가족 덱으로", () => {
+    expect(practiceHref(n, "korean-cards")).toBe("/korean-cards/#/deck/family");
   });
 });
 
@@ -264,7 +340,7 @@ describe("카드 레이아웃 (#140)", () => {
   const cardBlocks = (slug: string) => noteBySlug(slug)!.blocks.flatMap((b) => (b.t === "cards" ? [b.items] : []));
   it("문장이 든 묶음만 한 줄 목록 — 인사말은 목록, 낱말 격자는 그대로", () => {
     const rows = NOTES.flatMap((n) => n.blocks.flatMap((b) => (b.t === "cards" && cardsAsRows(b.items) ? [b.items[0].ko] : [])));
-    expect(rows).toEqual(["새해 복 많이 받으세요", "새해 복 많이 받으십시오", "메리 크리스마스!", "즐거운 크리스마스 보내세요", "크리스마스이브"]);
+    expect(rows).toEqual(["설 잘 보내세요", "새해 복 많이 받으세요", "새해 복 많이 받으십시오", "메리 크리스마스!", "즐거운 크리스마스 보내세요", "크리스마스이브"]);
     for (const items of [...cardBlocks("korean-zodiac-tti"), ...cardBlocks("todays-date-in-korean"), ...cardBlocks("hyung-oppa-noona-unni")]) expect(cardsAsRows(items)).toBe(false);
   });
   it("작은 줄은 점 앞 · 짧은 괄호 안에서 끊기지 않는다", () => {

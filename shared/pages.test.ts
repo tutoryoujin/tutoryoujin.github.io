@@ -56,7 +56,7 @@ describe("개인정보 처리방침", () => {
   });
   it("본문은 영어만 — 한국어 병기 없음 (#102)", () => {
     for (const b of privacyBlocks(ON)) {
-      const items = b.t === "quiz" ? b.items.map((i) => i.q) : "items" in b ? b.items : b.t === "widget" ? [] : [b];
+      const items = b.t === "quiz" ? b.items.map((i) => i.q) : "items" in b ? b.items : b.t === "widget" || b.t === "img" ? [] : [b];
       for (const i of items) {
         expect(i.en, JSON.stringify(i)).toMatch(/[A-Za-z]/);
         expect("ko" in i, JSON.stringify(i)).toBe(false);

@@ -1,0 +1,17 @@
+{
+  "seollal-korean-lunar-new-year/tteokguk": {
+    "kind": "photo",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Tteokguk.jpg/1280px-Tteokguk.jpg",
+    "title": "Tteokguk",
+    "author": "soscs (Pixabay)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Tteokguk.jpg"
+  },
+  "seollal-korean-lunar-new-year/jansori-menu": {
+    "kind": "drawing",
+    "title": "Seollal nagging menu",
+    "author": "Korean with Youjin",
+    "note": "tools/notes/build_jansori_menu.py 로 만든 그림. 인터넷의 「설 연휴 잔소리 메뉴판」 농담을 우리 토큰 · 글꼴 · 이응이로 새로 만들었다 — 원본 그림은 쓰지 않는다"
+  }
+}

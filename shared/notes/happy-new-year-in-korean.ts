@@ -1,7 +1,7 @@
 /* 새해 인사 — 새해 복 많이 받으세요: 뜻 · 높인 말/편한 말 · 대답 · 새해가 두 번 (#136).
    한국어 초안을 유진 님이 검토한 뒤 영어로 옮긴 것 (2026-12-16).
    - 「새복많」 같은 줄임말은 넣지 않는다. 편한 말로는 영어를 그대로 옮긴 「해피 뉴 이어」를 든다 (유진 님이 정함)
-   - 세배 · 세뱃돈 · 떡국 · 받아라 · 띠 자세히는 설날 글(#137)로. 이 글은 맛보기 한 줄 + 「따로 다룬다」 문장
+   - 세배 · 세뱃돈 · 떡국 · 받아라 · 띠 자세히는 설날 글(#137)로. 이 글은 맛보기 한 줄 + 설날 글 링크
    - 설날 날짜는 우주항공청 「2027년 월력요항」: 2027-02-07(일), 연휴 2/6~2/8 + 2/9 대체공휴일 (2026-12-16 확인).
      중국 춘절(2/6)과 하루 다르다. 해마다 날짜 문장 · description 을 고치고 updated 를 적는다
    - 소제목은 구글 자동완성 검색어로 (formal · informal · meaning · reply · lunar new year · messages)
@@ -170,8 +170,9 @@ export const happyNewYearInKorean: Note = {
     },
     {
       t: "p",
-      en: "The bigger holiday is Seollal. In 2027, Seollal is Sunday, February 7, and the holiday runs from February 6 to 9 (the 9th is a substitute holiday). Many people go back to their hometowns and spend it with family. We’ll look at what people do and eat on Seollal in a separate post.",
+      en: "The bigger holiday is Seollal. In 2027, Seollal is Sunday, February 7, and the holiday runs from February 6 to 9 (the 9th is a substitute holiday). Many people go back to their hometowns and spend it with family. Here’s what people do and eat on Seollal:",
     },
+    { t: "link", mark: "🏡", href: "https://koreanwithyoujin.com/notes/seollal-korean-lunar-new-year/", en: "What do Koreans do on Seollal? Bows, New Year money and nagging" },
     {
       t: "ex",
       items: [
