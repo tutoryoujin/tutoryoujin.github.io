@@ -4,7 +4,7 @@ const deck: Deck = {
   id: "loanwords",
   title: { ko: "외래어", en: "Loanwords" },
   emoji: "🔤",
-  cover: "keopi",
+  cover: "piano", // keopi(☕)는 카페 덱 겉면과 같은 그림이라 피하기 (#33)
   color: "coral",
   unit: { ko: "외래어", en: "loanwords" },
   art: "icon",
