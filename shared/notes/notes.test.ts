@@ -210,6 +210,11 @@ describe("글: 메리 크리스마스 (#134)", () => {
   it("통행금지 이야기는 넣지 않는다 (유진 님이 정함)", () => {
     expect(html).not.toMatch(/curfew|통행금지/i);
   });
+  it("이브 · 당일을 나누지 않는다 — 둘 다 주로 연인의 날, 나머지는 사람마다 (4판 #144, 유진 님이 정함)", () => {
+    expect(html).not.toMatch(/big night|On the 25th itself/);
+    expect(html).toContain("depends on the person");
+    expect(html).toContain("Christmas markets");
+  });
   it("솔크 · 케빈 · 성탄절", () => {
     for (const s of ["솔크", "솔로 + 크리스마스", "크리스마스는 케빈과 함께", "나 홀로 집에", "성탄절"]) expect(html).toContain(s);
   });
