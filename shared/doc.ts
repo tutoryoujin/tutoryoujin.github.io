@@ -51,7 +51,10 @@ export type Block =
   /** 이응이 말풍선 — 배우는 한국어 한 줄(크게) + 영어, 🔊 없음. mood 표정 또는 scene 장면 (shared/ui/ieung-data.ts) */
   | ({ t: "ieung"; mood?: Mood; scene?: Scene } & Bi)
   /** 보기 넷 퀴즈 (#120) — 화면은 공통 Quiz, 정적 본문에는 문제와 정답만 */
-  | { t: "quiz"; label: Bi; items: QuizItem[] };
+  | { t: "quiz"; label: Bi; items: QuizItem[] }
+  /** 그림 (#137). src = public/ 아래 경로(/notes/<slug>/…), w · h = 그림 크기(자리 잡기), alt = 영어 설명(그림 속 글자도 다).
+   *  credit = 남의 사진이면 글쓴이 · 라이선스 한 줄 + 출처 주소(https) — 출처 원본은 tools/notes/images.json. 우리가 만든 그림은 없음 */
+  | { t: "img"; src: string; w: number; h: number; alt: string; credit?: { text: string; href: string } };
 
 /** 카드에 문장이 들어오면 격자 대신 한 줄 목록으로 그린다 (#140).
  *  반 칸(390px 에서 약 170px)에 10자 넘는 한국어는 중간에서 끊기고,
@@ -94,6 +97,10 @@ export function docText(blocks: Block[]): string {
   const out: string[] = [];
   for (const b of blocks) {
     if (b.t === "widget") continue;
+    if (b.t === "img") {
+      out.push(b.alt);
+      continue;
+    }
     if (b.t === "quiz") {
       for (const i of b.items) out.push(i.q.en, i.q.ko ?? "", i.answer);
       continue;
@@ -145,6 +152,10 @@ export function docHtml(blocks: Block[], lead: Lead): string {
           return `<p class="mt-4"><a href="${esc(b.href)}" rel="noopener">${b.mark ? `${esc(b.mark)} ` : ""}${two(b)}</a></p>`;
         case "widget":
           return "";
+        case "img":
+          return `<figure class="mt-5"><img src="${esc(b.src)}" alt="${esc(b.alt)}" width="${b.w}" height="${b.h}" loading="lazy">${
+            b.credit ? `<figcaption class="mt-1.5 text-muted"><a href="${esc(b.credit.href)}" rel="noopener">${esc(b.credit.text)}</a></figcaption>` : ""
+          }</figure>`;
       }
     })
     .join("");
