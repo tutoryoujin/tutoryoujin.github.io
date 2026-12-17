@@ -4,6 +4,8 @@
    - 통행금지 이야기는 넣지 않는다 (유진 님이 정함)
    - 「즐거운 ○○ 보내세요 / 되세요」는 크리스마스 밖에서도 쓰는 틀이라 따로 칸을 둔다
    - 제목 · 소제목은 구글 자동완성 검색어로 (3판). 제목이 약속한 것은 본문이 답한다
+   - 4판 (#144): 「진짜 큰 날은 이브, 당일엔 쉬거나 친구」처럼 날짜로 나누지 않는다 — 이브 · 당일 모두 주로 연인의 날,
+     나머지는 사람마다 다르다. 크리스마스 마켓은 유럽처럼 크지 않다는 이야기는 유진 님 느낌이라 「In my experience」로 (유진 님이 정함)
    설명 글은 영어만, 배우는 한국어(예문 · 카드 · 이응이 · 퀴즈 보기)는 한국어 + 영어 (#122) */
 import type { Note } from "./types";
 
@@ -143,7 +145,7 @@ export const merryChristmasInKorean: Note = {
     { t: "h", id: "do-koreans-celebrate-christmas", en: "Do Koreans celebrate Christmas?" },
     {
       t: "p",
-      en: "Yes. December 25 is a public holiday. But the big night in Korea is the 24th, Christmas Eve, not the 25th. And it’s a night for couples more than for family.",
+      en: "Yes. December 25 is a public holiday. But in Korea, Christmas is more a day for couples than for family.",
     },
     {
       t: "p",
@@ -151,7 +153,11 @@ export const merryChristmasInKorean: Note = {
     },
     {
       t: "p",
-      en: "Christmas, and especially Christmas Eve, belongs to couples. Popular restaurants are booked weeks ahead, and the streets are full of people on dates. On the 25th itself, many people just rest at home or meet friends.",
+      en: "Christmas Eve and Christmas Day mostly belong to couples. Popular restaurants are booked weeks ahead, and the streets are full of people on dates. Of course, it depends on the person. Some people get together with friends for a party, and some just rest at home.",
+    },
+    {
+      t: "p",
+      en: "You won’t find huge Christmas markets running for weeks like in Europe. Some places hold small Christmas markets, and trees and lights go up on the streets and in shops, but that’s about it. In my experience, the whole country doesn’t go all in on Christmas. It feels more like a fun day at the end of the year. But again, it depends on the person!",
     },
     {
       t: "cards",
@@ -165,6 +171,7 @@ export const merryChristmasInKorean: Note = {
       items: [
         { ko: "크리스마스에 뭐 해요?", en: "What are you doing for Christmas?" },
         { ko: "크리스마스이브에 데이트해요.", en: "I have a date on Christmas Eve." },
+        { ko: "친구들이랑 크리스마스 파티해요.", en: "I’m having a Christmas party with friends." },
         { ko: "저는 집에서 쉬어요.", en: "I’m just resting at home." },
       ],
     },
