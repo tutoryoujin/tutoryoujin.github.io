@@ -93,8 +93,8 @@ const rowText = "text-(--g-ink)";
 /* 제목은 알약 — 서류철에 붙이는 이름표다. 카드가 -bg 이므로 알약은 -ink 로
    채우고 글자를 -bg 로 뺀다. 흰 알약은 파스텔 위에서 1.3:1 이라 안 보인다.
    한글은 Pretendard 라 기준선이 가운데에 있어 위아래 padding 을 같게 둔다. */
-const label = "inline-block rounded-full px-4 py-2.5 font-display text-[1.2rem] leading-none";
-const tag = "inline-block shrink-0 rounded-full px-3 py-1.5 font-display text-[1rem] leading-none";
+const label = "inline-block rounded-full px-4 py-2.5 text-[1.2rem] leading-none font-bold";
+const tag = "inline-block shrink-0 rounded-full px-3 py-1.5 text-[1rem] leading-none font-bold";
 /* 폴더 위에서는 muted 를 쓰지 않는다 — 파스텔 8색 중 넷이 4.5:1 에 못 미친다.
    영문도 ink 로 두고 크기와 굵기로만 눌러 준다. */
 const gloss = "mt-1.5 text-[0.76rem] font-semibold";
@@ -198,12 +198,12 @@ function Resume({ s: { deck, done, total, started, meta } }: { s: Stat }) {
       href={`#/deck/${deck.id}`}
       className={cn(
         TONE[deck.color],
-        "flex min-h-14 items-center gap-3 rounded-md bg-(--g-bg) py-2 pr-2 pl-4 text-(--g-ink) no-underline shadow-card",
+        "flex min-h-12 items-center gap-2.5 rounded-sm bg-(--g-bg) py-1.5 pr-2 pl-3.5 text-(--g-ink) no-underline",
         "transition-[translate,box-shadow] duration-140 ease-[ease] hover:-translate-y-0.5 active:translate-y-0.5 motion-reduce:translate-none! motion-reduce:transition-none",
       )}
     >
-      <Ribbon className="pointer-events-none h-6 w-4 shrink-0 fill-(--g-ink)" />
-      <span className="min-w-0 flex-1 truncate text-[1rem] font-extrabold">
+      <Ribbon className="pointer-events-none h-5 w-3.5 shrink-0 fill-(--g-ink)" />
+      <span className="min-w-0 flex-1 truncate text-[0.95rem] font-bold">
         Continue ·{" "}
         <span lang="ko">{deck.title.ko}</span>{" "}
         <span className="tabular-nums" aria-hidden="true">
@@ -214,7 +214,7 @@ function Resume({ s: { deck, done, total, started, meta } }: { s: Stat }) {
           {deck.title.en} · {meta.en} · <span lang="ko">이어서 하기</span>
         </span>
       </span>
-      <span className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-full bg-(--g-ink) px-4 text-[0.95rem] font-extrabold text-(--g-bg)" aria-hidden="true">
+      <span className="inline-flex h-9 shrink-0 items-center gap-1 rounded-full bg-(--g-ink) px-3.5 text-[0.9rem] font-bold text-(--g-bg)" aria-hidden="true">
         Study
         <svg className="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
           <path d="M5 12h14M13 6l6 6-6 6" />
@@ -233,8 +233,8 @@ function Row({ s: { deck, done, total, started, finished, meta }, last }: { s: S
       <span className={cn(tag, "bg-(--g-ink) text-(--g-bg)")} lang="ko">
         {deck.title.ko}
       </span>
-      <span className={cn("min-w-0 flex-1 truncate text-[0.85rem] font-bold", rowText)}>{deck.title.en}</span>
-      <span className={cn("flex shrink-0 items-center gap-2 text-[0.85rem] font-extrabold tabular-nums", rowText)} aria-hidden="true">
+      <span className={cn("min-w-0 flex-1 truncate text-[0.85rem] font-semibold", rowText)}>{deck.title.en}</span>
+      <span className={cn("flex shrink-0 items-center gap-2 text-[0.85rem] font-bold tabular-nums", rowText)} aria-hidden="true">
         {started && !finished && (
           <span className={cn(track22, "block h-[5px] w-10")}>
             <i className="block h-full rounded-[inherit] bg-(--g-ink)" style={{ width: Math.round((done / total) * 100) + "%" }} />
@@ -306,8 +306,8 @@ function Locked({ item: { info, product } }: { item: ShelfItem }) {
       <span className={cn(tag, "bg-(--g-ink) text-(--g-bg)")} lang="ko">
         {info.title.ko}
       </span>
-      <span className={cn("min-w-0 flex-1 truncate text-[0.85rem] font-bold", rowText)}>{info.title.en}</span>
-      <span className={cn("shrink-0 text-[0.85rem] font-extrabold", rowText)} aria-hidden="true">
+      <span className={cn("min-w-0 flex-1 truncate text-[0.85rem] font-semibold", rowText)}>{info.title.en}</span>
+      <span className={cn("shrink-0 text-[0.85rem] font-bold", rowText)} aria-hidden="true">
         🔒 Paid{product.price ? ` · ${product.price}` : ""}
       </span>
       <span className="sr-only">
