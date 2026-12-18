@@ -5,9 +5,9 @@ import type { Deck } from "../types";
 const deck: Deck = {
   id: "location",
   title: { ko: "위치", en: "Location Words" },
-  emoji: "📦",
+  emoji: "📍",
   cover: "wi",
-  folderArt: "folder", // 홈 더미 겉면 — 위 장면을 꽉 차게 자른 것 (카드 그림은 틀째라 작다)
+  folderArt: "folder", // 홈 더미 겉면은 Fluent 📍 — 덱 목록은 모두 이모지 그림 (#153)
   color: "blue", // 8색이 다 찼다 — 홈 더미에서 먼 감정 덱과 같은 색
   unit: { ko: "위치 낱말", en: "location words" },
   art: "icon",

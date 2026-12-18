@@ -2120,12 +2120,11 @@
   },
   "location/folder": {
     "kind": "icon",
-    "own": true,
-    "file": "art/location/wi.png",
-    "title": "folder",
-    "author": "Youjin",
-    "license": "",
-    "licenseUrl": "",
-    "source": ""
+    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Round%20pushpin/3D/round_pushpin_3d.png",
+    "title": "Round pushpin",
+    "author": "Microsoft Fluent Emoji",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
+    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Round%20pushpin"
   }
 }
