@@ -48,7 +48,7 @@ export const MOOD_SVG: Record<Mood, string> = Object.fromEntries(
 
 /* ── 장면 그림 (#111) — 소품을 든 이응이. 유진 님이 준 그림 그대로 public/mascot/<장면>.webp (640×640) ──
    표정(mood)은 얼굴만 바뀌지만 장면은 그 자체로 하나의 상황이다. 뜻은 늘 글자로 같이 둔다 — 그림은 꾸밈. */
-export const SCENES = ["laptop", "travel", "dance", "sing", "coffee", "study", "game", "bungeoppang"] as const;
+export const SCENES = ["laptop", "travel", "dance", "sing", "coffee", "study", "game", "bungeoppang", "sebae"] as const;
 export type Scene = (typeof SCENES)[number];
 
 /**
@@ -61,6 +61,7 @@ export type Scene = (typeof SCENES)[number];
  *   study        공책 · 연필 — 퀴즈 「조금만 더」 · 카드 n회차 끝
  *   game         게임기 — 퀴즈 「다시 해 봐요」 (한 판 더!)
  *   bungeoppang  붕어빵 — 블로그 찾는 글이 없을 때
+ *   sebae        세배(큰절) — 설날 글 「새해 복 많이 받으세요!」 (#145). 그림은 640×649
  */
 export const SCENE_MOTION: Record<Scene, Mood> = {
   laptop: "basic",
@@ -71,6 +72,7 @@ export const SCENE_MOTION: Record<Scene, Mood> = {
   study: "focus",
   game: "focus",
   bungeoppang: "basic",
+  sebae: "basic",
 };
 
 /** 장면마다 SVG 의 안쪽 — 표정과 같은 틀(viewBox 0 0 240 250, 바닥 맞춤)이라 표정 자리에 그대로 들어간다 */
