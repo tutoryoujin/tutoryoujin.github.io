@@ -151,7 +151,7 @@ export const APPS: AppInfo[] = [
     description: "Free Korean vocabulary flashcards with pictures — emotions, Korean food, family, places, weather, café phrases, loanwords, jobs and location words. 뒤집으며 외우는 한국어 단어 카드.",
     searchTitle: "Korean Vocabulary Flashcards",
     learn: [
-      { ko: "감정 · 한국 음식 · 가족 · 장소 · 날씨 · 외래어 · 직업 · 위치 단어와 카페 표현 181개", en: "181 everyday words and phrases: emotions, Korean food, family, places, weather, café Korean, loanwords, jobs and location words" },
+      { ko: "감정 · 한국 음식 · 가족 · 장소 · 날씨 · 외래어 · 직업 · 위치 단어와 카페 표현 213개", en: "213 everyday words and phrases: emotions, Korean food, family, places, weather, café Korean, loanwords, jobs and location words" },
       { ko: "카드마다 그림과 짧은 설명", en: "Every card has a picture and a short note" },
       { ko: "못 외운 카드는 다음 회차에 다시", en: "Cards you miss come back in the next round" },
     ],
