@@ -1151,95 +1151,526 @@
   },
   "loanwords/keopi": {
     "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Hot%20beverage/3D/hot_beverage_3d.png",
-    "title": "Hot beverage",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Hot%20beverage"
+    "own": true,
+    "file": "art/loanwords/keopi.png",
+    "title": "keopi",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
   },
   "loanwords/juseu": {
     "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Beverage%20box/3D/beverage_box_3d.png",
-    "title": "Beverage box",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Beverage%20box"
+    "own": true,
+    "file": "art/loanwords/juseu.png",
+    "title": "juseu",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
   },
   "loanwords/beoseu": {
     "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bus/3D/bus_3d.png",
-    "title": "Bus",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Bus"
+    "own": true,
+    "file": "art/loanwords/beoseu.png",
+    "title": "beoseu",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
   },
   "loanwords/pija": {
     "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Pizza/3D/pizza_3d.png",
-    "title": "Pizza",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Pizza"
+    "own": true,
+    "file": "art/loanwords/pija.png",
+    "title": "pija",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
   },
   "loanwords/chijeu": {
     "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cheese%20wedge/3D/cheese_wedge_3d.png",
-    "title": "Cheese wedge",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Cheese%20wedge"
+    "own": true,
+    "file": "art/loanwords/chijeu.png",
+    "title": "chijeu",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
   },
   "loanwords/kamera": {
     "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Camera/3D/camera_3d.png",
-    "title": "Camera",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Camera"
+    "own": true,
+    "file": "art/loanwords/kamera.png",
+    "title": "kamera",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
   },
   "loanwords/radio": {
     "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Radio/3D/radio_3d.png",
-    "title": "Radio",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Radio"
+    "own": true,
+    "file": "art/loanwords/radio.png",
+    "title": "radio",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
   },
   "loanwords/banana": {
     "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Banana/3D/banana_3d.png",
-    "title": "Banana",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Banana"
+    "own": true,
+    "file": "art/loanwords/banana.png",
+    "title": "banana",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
   },
   "loanwords/tomato": {
     "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Tomato/3D/tomato_3d.png",
-    "title": "Tomato",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Tomato"
+    "own": true,
+    "file": "art/loanwords/tomato.png",
+    "title": "tomato",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
   },
   "loanwords/keikeu": {
     "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Shortcake/3D/shortcake_3d.png",
-    "title": "Shortcake",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Shortcake"
+    "own": true,
+    "file": "art/loanwords/keikeu.png",
+    "title": "keikeu",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
   },
   "loanwords/piano": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/piano.png",
+    "title": "piano",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/keop": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/keop.png",
+    "title": "keop",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/taeksi": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/taeksi.png",
+    "title": "taeksi",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/lemon": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/lemon.png",
+    "title": "lemon",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/orenji": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/orenji.png",
+    "title": "orenji",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/keompyuteo": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/keompyuteo.png",
+    "title": "keompyuteo",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/haembeogeo": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/haembeogeo.png",
+    "title": "haembeogeo",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/tellebijeon": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/tellebijeon.png",
+    "title": "tellebijeon",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/aiseukeurim": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/aiseukeurim.png",
+    "title": "aiseukeurim",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/saendeuwichi": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/saendeuwichi.png",
+    "title": "saendeuwichi",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/gaseu": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/gaseu.png",
+    "title": "gaseu",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/deurama": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/deurama.png",
+    "title": "deurama",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/syampu": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/syampu.png",
+    "title": "syampu",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/areubaiteu": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/areubaiteu.png",
+    "title": "areubaiteu",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/siso": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/siso.png",
+    "title": "siso",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/nokeu": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/nokeu.png",
+    "title": "nokeu",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/menyu": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/menyu.png",
+    "title": "menyu",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/sosiji": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/sosiji.png",
+    "title": "sosiji",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/teipeu": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/teipeu.png",
+    "title": "teipeu",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/kemi": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/kemi.png",
+    "close": ["bottom"],
+    "title": "kemi",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/seobiseu": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/seobiseu.png",
+    "title": "seobiseu",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/nektai": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/nektai.png",
+    "title": "nektai",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/noteubuk": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/noteubuk.png",
+    "title": "noteubuk",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/paempeullit": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/paempeullit.png",
+    "title": "paempeullit",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/allereugi": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/allereugi.png",
+    "title": "allereugi",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/robot": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/robot.png",
+    "title": "robot",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/daiamondeu": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/daiamondeu.png",
+    "title": "daiamondeu",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/maraton": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/maraton.png",
+    "title": "maraton",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/model": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/model.png",
+    "title": "model",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/beranda": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/beranda.png",
+    "title": "beranda",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/jaekit": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/jaekit.png",
+    "title": "jaekit",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/jeompeo": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/jeompeo.png",
+    "title": "jeompeo",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/keurim": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/keurim.png",
+    "title": "keurim",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/teoneol": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/teoneol.png",
+    "title": "teoneol",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/helmet": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/helmet.png",
+    "title": "helmet",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/aitem": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/aitem.png",
+    "title": "aitem",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/chaellinji": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/chaellinji.png",
+    "title": "chaellinji",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/kontencheu": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/kontencheu.png",
+    "title": "kontencheu",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/peullaetpom": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/peullaetpom.png",
+    "title": "peullaetpom",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/daunrodeu": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/daunrodeu.png",
+    "title": "daunrodeu",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/eoprodeu": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/eoprodeu.png",
+    "title": "eoprodeu",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/imotikon": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/loanwords/imotikon.png",
+    "title": "imotikon",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "loanwords/folder": {
     "kind": "icon",
     "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Musical%20keyboard/3D/musical_keyboard_3d.png",
     "title": "Musical keyboard",
@@ -1247,87 +1678,6 @@
     "license": "MIT",
     "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
     "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Musical%20keyboard"
-  },
-  "loanwords/keop": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cup%20with%20straw/3D/cup_with_straw_3d.png",
-    "title": "Cup with straw",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Cup%20with%20straw"
-  },
-  "loanwords/taeksi": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Taxi/3D/taxi_3d.png",
-    "title": "Taxi",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Taxi"
-  },
-  "loanwords/lemon": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Lemon/3D/lemon_3d.png",
-    "title": "Lemon",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Lemon"
-  },
-  "loanwords/orenji": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Tangerine/3D/tangerine_3d.png",
-    "title": "Tangerine",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Tangerine"
-  },
-  "loanwords/keompyuteo": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Laptop/3D/laptop_3d.png",
-    "title": "Laptop",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Laptop"
-  },
-  "loanwords/haembeogeo": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Hamburger/3D/hamburger_3d.png",
-    "title": "Hamburger",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Hamburger"
-  },
-  "loanwords/tellebijeon": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Television/3D/television_3d.png",
-    "title": "Television",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Television"
-  },
-  "loanwords/aiseukeurim": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Soft%20ice%20cream/3D/soft_ice_cream_3d.png",
-    "title": "Soft ice cream",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Soft%20ice%20cream"
-  },
-  "loanwords/saendeuwichi": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Sandwich/3D/sandwich_3d.png",
-    "title": "Sandwich",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Sandwich"
   },
   "jobs/museun-il": {
     "kind": "icon",
