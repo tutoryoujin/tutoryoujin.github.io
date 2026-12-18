@@ -1331,59 +1331,215 @@
   },
   "jobs/museun-il": {
     "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Speech%20balloon/3D/speech_balloon_3d.png",
-    "title": "Speech balloon",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Speech%20balloon"
+    "own": true,
+    "file": "art/jobs/museun-il.png",
+    "title": "museun-il",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
   },
   "jobs/jigeobi": {
     "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Thinking%20face/3D/thinking_face_3d.png",
-    "title": "Thinking face",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Thinking%20face"
+    "own": true,
+    "file": "art/jobs/jigeobi.png",
+    "title": "jigeobi",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
   },
   "jobs/haksaeng": {
     "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Backpack/3D/backpack_3d.png",
-    "title": "Backpack",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Backpack"
+    "own": true,
+    "file": "art/jobs/haksaeng.png",
+    "title": "haksaeng",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
   },
   "jobs/seonsaengnim": {
     "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Teacher/Default/3D/teacher_3d_default.png",
-    "title": "Teacher",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Teacher"
+    "own": true,
+    "file": "art/jobs/seonsaengnim.png",
+    "title": "seonsaengnim",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
   },
   "jobs/jubu": {
     "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/House%20with%20garden/3D/house_with_garden_3d.png",
-    "title": "House with garden",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/House%20with%20garden"
+    "own": true,
+    "file": "art/jobs/jubu.png",
+    "title": "jubu",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
   },
   "jobs/sajangnim": {
     "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Office%20worker/Default/3D/office_worker_3d_default.png",
-    "title": "Office worker",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Office%20worker"
+    "own": true,
+    "file": "art/jobs/sajangnim.png",
+    "title": "sajangnim",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
   },
   "jobs/uisa": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/jobs/uisa.png",
+    "title": "uisa",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "jobs/ganhosa": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/jobs/ganhosa.png",
+    "title": "ganhosa",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "jobs/yaksa": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/jobs/yaksa.png",
+    "title": "yaksa",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "jobs/gyeongchal": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/jobs/gyeongchal.png",
+    "title": "gyeongchal",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "jobs/sobanggwan": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/jobs/sobanggwan.png",
+    "title": "sobanggwan",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "jobs/gunin": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/jobs/gunin.png",
+    "title": "gunin",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "jobs/hoesawon": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/jobs/hoesawon.png",
+    "title": "hoesawon",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "jobs/gongmuwon": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/jobs/gongmuwon.png",
+    "title": "gongmuwon",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "jobs/byeonhosa": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/jobs/byeonhosa.png",
+    "title": "byeonhosa",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "jobs/gaebalja": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/jobs/gaebalja.png",
+    "title": "gaebalja",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "jobs/unjeongisa": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/jobs/unjeongisa.png",
+    "title": "unjeongisa",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "jobs/yorisa": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/jobs/yorisa.png",
+    "title": "yorisa",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "jobs/gasu": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/jobs/gasu.png",
+    "title": "gasu",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "jobs/baeu": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/jobs/baeu.png",
+    "title": "baeu",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "jobs/dijaineo": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/jobs/dijaineo.png",
+    "title": "dijaineo",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "jobs/folder": {
     "kind": "icon",
     "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Stethoscope/3D/stethoscope_3d.png",
     "title": "Stethoscope",
@@ -1391,132 +1547,6 @@
     "license": "MIT",
     "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
     "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Stethoscope"
-  },
-  "jobs/ganhosa": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Woman%20health%20worker/Default/3D/woman_health_worker_3d_default.png",
-    "title": "Woman health worker",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Woman%20health%20worker"
-  },
-  "jobs/yaksa": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Pill/3D/pill_3d.png",
-    "title": "Pill",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Pill"
-  },
-  "jobs/gyeongchal": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Police%20officer/Default/3D/police_officer_3d_default.png",
-    "title": "Police officer",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Police%20officer"
-  },
-  "jobs/sobanggwan": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Firefighter/Default/3D/firefighter_3d_default.png",
-    "title": "Firefighter",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Firefighter"
-  },
-  "jobs/gunin": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Military%20helmet/3D/military_helmet_3d.png",
-    "title": "Military helmet",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Military%20helmet"
-  },
-  "jobs/hoesawon": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Briefcase/3D/briefcase_3d.png",
-    "title": "Briefcase",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Briefcase"
-  },
-  "jobs/gongmuwon": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Classical%20building/3D/classical_building_3d.png",
-    "title": "Classical building",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Classical%20building"
-  },
-  "jobs/byeonhosa": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Balance%20scale/3D/balance_scale_3d.png",
-    "title": "Balance scale",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Balance%20scale"
-  },
-  "jobs/gaebalja": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Laptop/3D/laptop_3d.png",
-    "title": "Laptop",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Laptop"
-  },
-  "jobs/unjeongisa": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Taxi/3D/taxi_3d.png",
-    "title": "Taxi",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Taxi"
-  },
-  "jobs/yorisa": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Cook/Default/3D/cook_3d_default.png",
-    "title": "Cook",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Cook"
-  },
-  "jobs/gasu": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Microphone/3D/microphone_3d.png",
-    "title": "Microphone",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Microphone"
-  },
-  "jobs/baeu": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Clapper%20board/3D/clapper_board_3d.png",
-    "title": "Clapper board",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Clapper%20board"
-  },
-  "jobs/dijaineo": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Artist%20palette/3D/artist_palette_3d.png",
-    "title": "Artist palette",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Artist%20palette"
   },
   "location/wi": {
     "kind": "icon",
