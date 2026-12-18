@@ -61,12 +61,15 @@ const notesPages: Plugin = {
   enforce: "post",
   // 개발 서버: /notes/<slug>/ 도 목록 페이지가 받는다 (화면은 주소를 보고 글을 고른다)
   // 그 HTML 의 ./main.tsx 같은 상대 주소는 글 주소 기준으로 풀리니 /notes/ 로 돌린다 (#93)
+  // 단, 글 그림처럼 public/notes/<slug>/ 에 실제로 있는 파일은 돌리지 않는다 (#146)
   configureServer(server) {
     const slugs = new Set(NOTES.map((n) => n.slug));
+    const publicDir = server.config.publicDir;
     server.middlewares.use((req, _res, next) => {
       const [path, q] = (req.url ?? "").split("?");
       const m = /^\/notes\/([a-z0-9-]+)(?:\/(.*))?$/.exec(path);
-      if (m && slugs.has(m[1])) req.url = "/notes/" + (m[2] || "index.html") + (q ? "?" + q : "");
+      const isPublicFile = !!m?.[2] && !!publicDir && existsSync(resolve(publicDir, "notes", m[1], decodeURIComponent(m[2])));
+      if (m && slugs.has(m[1]) && !isPublicFile) req.url = "/notes/" + (m[2] || "index.html") + (q ? "?" + q : "");
       next();
     });
   },
