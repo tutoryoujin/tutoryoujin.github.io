@@ -2,6 +2,7 @@ import type { Deck } from "../types";
 
 const deck: Deck = {
   id: "family",
+  added: "2026-11-06",
   title: { ko: "가족", en: "Family Words" },
   emoji: "👨‍👩‍👧‍👦",
   cover: "gajok",

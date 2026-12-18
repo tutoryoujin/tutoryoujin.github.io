@@ -15,6 +15,8 @@ export type Card = {
 
 export type Deck = {
   id: string; // 주소 #/deck/<id>. 학생들에게 나간 링크라 바꾸지 않는다
+  /** 덱을 더한 날 "YYYY-MM-DD". 홈 더미에서 가장 늦은 무료 덱 하나만 펼치고, 14일 안이면 New (#155) */
+  added: string;
   title: KoEn;
   emoji: string;
   /** 대표 카드 id */
@@ -34,7 +36,7 @@ export type Deck = {
  * 덱 겉면 — 홈 더미에 보이는 것.
  * 유료 덱은 이것만 저장소에 둔다. 카드 내용은 두지 않는다 — 정적 사이트라 올리면 누구나 받는다.
  */
-export type DeckInfo = Pick<Deck, "id" | "title" | "emoji" | "cover" | "color" | "folderArt" | "unit"> & {
+export type DeckInfo = Pick<Deck, "id" | "added" | "title" | "emoji" | "cover" | "color" | "folderArt" | "unit"> & {
   /** 카드 수 */
   count: number;
   access: "free" | "paid";

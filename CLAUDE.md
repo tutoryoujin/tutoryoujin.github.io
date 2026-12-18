@@ -142,7 +142,8 @@ Artifact 툴 `read` 로 `project/README.md` 를 먼저. 토큰은 `project/token
 
 ## 앱별 메모
 
-- **한국어 카드** — 덱은 `apps/korean-cards/decks/*.ts`, 새 덱은 `decks/index.ts` 에 한 줄.
+- **한국어 카드** — 덱은 `apps/korean-cards/decks/*.ts`, 새 덱은 `decks/index.ts` 에 한 줄 + 덱에 `added: "YYYY-MM-DD"`.
+  홈 더미(#155): 덱은 이름표 줄로 깊게 겹치고, `added` 가 가장 늦은 무료 덱 하나만 그림까지 펼쳐 맨 끝에(14일 안이면 New). 순서는 `shelf()` 그대로 — 진행 상태로 바꾸지 않는다.
   덱은 `loadDeck(id)` 로만 받습니다 (무료 = 번들, 유료 = 나중에 서버 #12). 유료 덱은 `decks/paid.ts` 에 **겉면만** — 카드 내용을 저장소에 넣지 마세요.
   판매 링크(`shared/site.ts` products 의 같은 id)가 있어야 홈 더미에 🔒 카드로 보입니다. 기기 기록 꺼내기는 `exportProgress()` (#13 동기화용). 그림은 `public/korean-cards/img/<덱>/<카드>.webp`.
   그림·출처는 `tools/korean-cards/images.json` 에 적고 `build_images.py` 를 돌린다 (출처 화면 데이터 `credits-data.json` 도 같이 생성 — 직접 고치지 말 것). 공유 이미지는 `build_og.py`.

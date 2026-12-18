@@ -1,4 +1,5 @@
 /* 덱 목록. 새 무료 덱 파일을 만들면 여기 한 줄 추가 (홈 화면 순서 = 이 순서).
+   덱에는 added(더한 날)를 꼭 적는다 — 가장 늦은 무료 덱이 홈 더미 맨 끝에 펼쳐진다 (#155).
    유료 덱은 paid.ts 에 겉면만. */
 import { SITE, visibleProducts, type Product, type SiteConfig } from "@yj/site";
 import type { Card, Deck, DeckInfo } from "../types";
@@ -18,6 +19,7 @@ export const DECKS: Deck[] = [emotions, food, family, places, weather, cafe, loa
 
 export const infoOf = (d: Deck): DeckInfo => ({
   id: d.id,
+  added: d.added,
   title: d.title,
   emoji: d.emoji,
   cover: d.cover,
@@ -41,6 +43,39 @@ export function shelf(c: SiteConfig = SITE, catalog: DeckInfo[] = CATALOG): Shel
     const product = info.product ? links.get(info.product) : undefined;
     return product ? [{ info, product }] : [];
   });
+}
+
+/** 홈 더미에서 그림까지 펼칠 덱 — 무료 덱 중 added 가 가장 늦은 것.
+    같은 날이면 목록에서 뒤의 것(나중에 더한 줄). 잠긴 유료 덱은 고르지 않는다 */
+export function newestFree(items: ShelfItem[]): string | undefined {
+  let best: DeckInfo | undefined;
+  for (const { info, product } of items) {
+    if (product || info.access !== "free") continue;
+    if (!best || info.added >= best.added) best = info;
+  }
+  return best?.id;
+}
+
+/** 펼친 덱의 New 뱃지가 붙어 있는 날 수 */
+export const NEW_DAYS = 14;
+
+/** 더한 지 NEW_DAYS 일이 안 된 덱인지. 날짜는 이 기기의 하루 기준 */
+export function isNewDeck(added: string, now: Date = new Date()): boolean {
+  const [y, m, d] = added.split("-").map(Number);
+  if (!y || !m || !d) return false;
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const days = Math.round((today.getTime() - new Date(y, m - 1, d).getTime()) / 864e5);
+  return days >= 0 && days < NEW_DAYS;
+}
+
+/** 마지막으로 연 덱(kcards:lastDeck)으로 리본과 맨 위 Continue 줄을 정한다.
+    - 기록이 없거나 · 지금 더미에 없는 id 거나 · 유료 덱이면 둘 다 없다
+    - 다 외운 덱이면 리본만 (이어서 할 게 없다)
+    - 펼친 최신 덱이어도 같다 — 리본은 펼친 폴더에 달린다 */
+export function resumeOf(items: ShelfItem[], last: string | null, isDone: (id: string) => boolean): { ribbon?: string; resume?: string } {
+  const hit = last ? items.find((s) => s.info.id === last) : undefined;
+  if (!hit || hit.product || hit.info.access !== "free") return {};
+  return isDone(hit.info.id) ? { ribbon: hit.info.id } : { ribbon: hit.info.id, resume: hit.info.id };
 }
 
 /* ---------- 덱 내용 받기 ----------

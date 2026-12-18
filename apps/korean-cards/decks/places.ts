@@ -2,6 +2,7 @@ import type { Deck } from "../types";
 
 const deck: Deck = {
   id: "places",
+  added: "2026-11-06",
   title: { ko: "장소", en: "Places" },
   emoji: "🏪",
   cover: "pyeonuijeom",
