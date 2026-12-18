@@ -7,6 +7,7 @@ const deck: Deck = {
   cover: "uisa",
   color: "gray",
   unit: { ko: "직업 이름", en: "job words" },
+  folderArt: "folder", // 홈 더미 겉면은 예전 Fluent 🩺 그대로 — 카드 그림만 스티커 (#148)
   art: "icon",
   groups: {
     ask: { ko: "묻기·기본", en: "Basics", color: "yellow" },
