@@ -7,6 +7,7 @@ const deck: Deck = {
   cover: "gajok",
   color: "yellow",
   unit: { ko: "가족 호칭", en: "family words" },
+  folderArt: "folder", // 홈 더미 겉면은 예전 Fluent 🫂 그대로 — 카드 그림만 스티커 (#147)
   art: "icon",
   groups: {
     all: { ko: "가족", en: "Family", color: "blue" },

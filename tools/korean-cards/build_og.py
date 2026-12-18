@@ -50,7 +50,7 @@ OUTLINE, HARD = 3, 6   # 잉크 테 굵기 · 딱딱한 그림자 깊이 (홈 �
 DECKS = [
     ("emotions", "haengbokhaeyo", "감정", "Emotions", "기쁘고 설레고 속상한 마음을 한국어로", "blue"),
     ("food", "bowl", "한국 음식", "Korean Food", "비빔밥부터 빙수까지, 먹고 싶은 것부터", "pink"),
-    ("family", "gajok", "가족", "Family Words", "형과 오빠는 왜 다를까요", "yellow"),
+    ("family", "folder", "가족", "Family Words", "형과 오빠는 왜 다를까요", "yellow"),
 ]
 
 CARD_W, CARD_H, RADIUS = 520, 180, 34
