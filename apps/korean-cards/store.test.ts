@@ -6,6 +6,7 @@ import type { Card, Deck } from "./types";
 const card = (id: string): Card => ({ id, ko: id, en: id, note: "", group: "g" });
 const deckOf = (...ids: string[]): Deck => ({
   id: "test",
+  added: "2026-01-01",
   title: { ko: "시험", en: "Test" },
   emoji: "🧪",
   cover: ids[0],

@@ -2,6 +2,7 @@ import type { Deck } from "../types";
 
 const deck: Deck = {
   id: "loanwords",
+  added: "2026-12-05",
   title: { ko: "외래어", en: "Loanwords" },
   emoji: "🔤",
   cover: "piano", // keopi(☕)는 카페 덱 겉면과 같은 그림이라 피하기 (#33)

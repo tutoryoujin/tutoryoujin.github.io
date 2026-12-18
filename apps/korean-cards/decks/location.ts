@@ -4,6 +4,7 @@ import type { Deck } from "../types";
    모든 카드가 같은 상자 · 같은 틀이라 카드끼리 비교된다. 그림은 꾸밈, 뜻은 늘 글자로. */
 const deck: Deck = {
   id: "location",
+  added: "2026-12-17",
   title: { ko: "위치", en: "Location Words" },
   emoji: "📍",
   cover: "wi",
