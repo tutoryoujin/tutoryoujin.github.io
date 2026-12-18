@@ -35,7 +35,7 @@ export const seollalKoreanLunarNewYear: Note = {
       t: "p",
       en: "Seollal is the biggest holiday in Korea. It’s the first day of the lunar new year, and many people go back to their hometowns to spend it with family. Kids bow to their elders and get money, everyone eats rice cake soup, and the grown-ups ask a lot of questions. Here’s what Koreans do on Seollal, and the Korean you’ll hear.",
     },
-    { t: "ieung", mood: "yay", ko: "새해 복 많이 받으세요!", en: "Happy New Year!" },
+    { t: "ieung", scene: "sebae", ko: "새해 복 많이 받으세요!", en: "Happy New Year!" },
 
     { t: "h", id: "what-is-seollal", en: "What is Seollal? Meaning and pronunciation" },
     {
