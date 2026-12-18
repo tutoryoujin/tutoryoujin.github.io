@@ -15,6 +15,7 @@ export const koreanZodiacTti: Note = {
     en: "Your birth-year animal, how to find it, and how to say it.",
   },
   category: "korean-culture",
+  topik: 1,
   thumb: { tone: "yellow", mark: "🐴" },
   // 「Practice in the app」은 글과 직접 관련 있는 앱만 (#123)
   apps: [],

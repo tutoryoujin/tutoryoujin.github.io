@@ -21,7 +21,9 @@ import { whatTimeIsItInKorean } from "./what-time-is-it-in-korean";
 
 export type { Note } from "./types";
 export { CATEGORIES, categoryBySlug, type Category, type CategorySlug } from "./categories";
-import { categoryBySlug } from "./categories";
+export { LEVEL_BANDS, levelOf, type Level, type LevelBand, type Topik } from "./levels";
+import { CATEGORIES, categoryBySlug, type Category } from "./categories";
+import { LEVEL_BANDS, levelOf, type LevelBand } from "./levels";
 
 /** 최신순 */
 export const NOTES: Note[] = [seollalKoreanLunarNewYear, happyNewYearInKorean, merryChristmasInKorean, koreanZodiacTti, koreanSuneungExam, whatTimeIsItInKorean, hyungOppaNoonaUnni, todaysDateInKorean].sort((a, b) => b.added.localeCompare(a.added));
@@ -29,6 +31,24 @@ export const NOTES: Note[] = [seollalKoreanLunarNewYear, happyNewYearInKorean, m
 export const noteBySlug = (slug: string) => NOTES.find((n) => n.slug === slug);
 /** 글의 분류 */
 export const categoryOf = (n: Note) => categoryBySlug(n.category);
+/** 글의 난이도 (#150) */
+export const noteLevel = (n: Note) => levelOf(n.topik);
+
+/* ---------- 목록 필터 — 분류 칩 · 난이도 셀렉트 (#117 · #150) ----------
+   화면 안에서만 거른다. 위 제목 · 설명 · 주소는 그대로 (분류 · 난이도 페이지는 만들지 않음, 주인이 정함) */
+export type NoteFilter = { cat?: Category; level?: LevelBand };
+/** 분류 안의 글 — 최신순 */
+export const notesIn = (c: Category) => NOTES.filter((n) => n.category === c.slug);
+/** 칩이 있는 분류 — 글이 하나라도 있는 것만. 0개 분류는 칩이 없다 */
+export const liveCategories = () => CATEGORIES.filter((c) => notesIn(c).length > 0);
+/** 셀렉트 보기가 있는 난이도 묶음 — 글이 있는 것만 */
+export const liveBands = () => LEVEL_BANDS.filter((b) => NOTES.some((n) => noteLevel(n).band.slug === b.slug));
+/** 분류 · 난이도로 거른 글 — 최신순 그대로 */
+export const filterNotes = (f: NoteFilter, notes: Note[] = NOTES) =>
+  notes.filter((n) => (!f.cat || n.category === f.cat.slug) && (!f.level || noteLevel(n).band.slug === f.level.slug));
+/** 필터 칩 「All」 · 셀렉트 「All levels」 */
+export const ALL_POSTS = { en: "All", ko: "전체" };
+export const ALL_LEVELS = { en: "All levels", ko: "모든 난이도" };
 /** 같은 분류의 다른 글 — 최신순, 많아야 max 개. 글 끝 「More in …」은 보류 (#123) — 다시 켤 때 쓴다 */
 export const sameCategory = (n: Note, max = 3) => NOTES.filter((x) => x.category === n.category && x.slug !== n.slug).slice(0, max);
 /** 글 끝 같은 분류 묶음의 제목 — 화면 · 정적 본문이 같은 말 */
@@ -62,6 +82,13 @@ export const notesForApp = (app: string) => NOTES.filter((n) => n.apps.includes(
 
 /** 목록 페이지 이름 — 학습자가 붙여 검색하는 말 (korean learning blog, #94) */
 export const NOTES_TITLE = { ko: "한국어 공부 블로그", en: "Korean Learning Blog" };
+/** 목록 제목 아래 소개 (#154) — 화면 · 정적 본문이 같은 말. 긴 설명이라 영어만 (#102).
+ *  학습자가 영어로 검색하는 낱말을 넣되 글이 늘어도 맞는 말로 — 글 하나의 주제(설날 · 오빠 …)에 매지 않는다.
+ *  글이 없는 분류(문법 · 한글)는 글이 생기면 그때 더한다 */
+export const NOTES_INTRO = {
+  lead: "Short posts on the Korean you’ll actually run into.",
+  more: "Learn Korean words and phrases the way people really use them, and the culture behind them, explained in plain English. Every post has example sentences you can listen to and a TOPIK level, so you can find posts that match where you are.",
+};
 /** 앱 아래 관련 글 묶음의 h2 — 화면(Page) · 정적 본문(seo.ts)이 같은 말 (#101) */
 export const RELATED_NOTES = { ko: "같이 읽어 보세요", en: "Read more" };
 /** 헤더 링크처럼 짧게 쓸 때 */

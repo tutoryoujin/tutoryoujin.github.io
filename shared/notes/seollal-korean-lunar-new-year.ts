@@ -26,6 +26,7 @@ export const seollalKoreanLunarNewYear: Note = {
     en: "The bow, the money, the soup, the nagging, and what to say.",
   },
   category: "korean-culture",
+  topik: 2,
   thumb: { tone: "coral", mark: "🥣" },
   // 세배를 드리는 할머니 · 할아버지 · 부모님 — 가족 덱으로 바로
   apps: ["korean-cards"],

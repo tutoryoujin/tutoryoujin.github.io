@@ -29,6 +29,7 @@ export const todaysDateInKorean: Note = {
     en: "How to ask the date, how to answer, and why June is 유월.",
   },
   category: "words-expressions",
+  topik: 1,
   thumb: { tone: "mint", mark: "📆" },
   apps: ["calendar-practice"],
   blocks: [

@@ -21,6 +21,7 @@ export const happyNewYearInKorean: Note = {
     en: "What it means, how to answer, and when to say it.",
   },
   category: "words-expressions",
+  topik: 2,
   thumb: { tone: "yellow", mark: "🌅" },
   // 1월 1일 · 신정을 한국어로 읽기 — 달력 앱 첫 화면
   apps: ["calendar-practice"],

@@ -1,6 +1,7 @@
 import type { Bi, Block } from "../doc";
 import type { Accent } from "../ui/parts";
 import type { CategorySlug } from "./categories";
+import type { Topik } from "./levels";
 
 /** 글 하나 = 주소 하나 /notes/<slug>/ (#50) */
 export type Note = {
@@ -20,6 +21,8 @@ export type Note = {
   summary: Bi;
   /** 분류 하나 (shared/notes/categories.ts, #116) */
   category: CategorySlug;
+  /** 난이도 — TOPIK 급 하나 (shared/notes/levels.ts, #150). 문화 글은 글에서 배우는 한국어 기준 */
+  topik: Topik;
   /** 목록 썸네일 — 악센트 바탕 네모 + 그림 글자(이모지). 색만으로 구분하지 않게 mark 를 같이 */
   thumb: { tone: Accent; mark: string };
   /** 관련 앱 slug — 글 끝 「앱에서 연습하기」, 그 앱 아래 링크 카드 */

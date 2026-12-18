@@ -16,7 +16,7 @@
    ============================================================ */
 import { APPS, type AppInfo } from "./apps";
 import { docHtml, headings } from "./doc";
-import { categoryOf, neighbors, NOTE_UI, NOTES, NOTES_TITLE, notesForApp, paginate, practiceAbout, practiceHref, RELATED_NOTES, TOC_MIN, type Note } from "./notes";
+import { categoryOf, neighbors, noteLevel, NOTE_UI, NOTES, NOTES_INTRO, NOTES_TITLE, notesForApp, paginate, practiceAbout, practiceHref, RELATED_NOTES, TOC_MIN, type Note } from "./notes";
 import { NOT_FOUND, pageBySlug, PAGES, type SitePage } from "./pages";
 import { SITE, type SiteConfig } from "./site";
 
@@ -250,6 +250,14 @@ export function jsonLd(slug: string, c: SiteConfig = SITE, apps: AppInfo[] = APP
             url: m.url,
             headline: p.note!.searchTitle,
             articleSection: categoryOf(p.note!).en,
+            // 난이도 (#150) — 쉬운 말 + TOPIK 급. CEFR 은 쓰지 않는다 (공식 대응표 없음)
+            educationalLevel: noteLevel(p.note!).band.en,
+            educationalAlignment: {
+              "@type": "AlignmentObject",
+              alignmentType: "educationalLevel",
+              educationalFramework: "TOPIK",
+              targetName: `TOPIK ${p.note!.topik}`,
+            },
             name: `${p.ko} (${p.en})`,
             description: p.description,
             datePublished: p.note!.added,
@@ -391,6 +399,13 @@ const noteLink = (n: Note, lead: "ko" | "en") => {
   return `<li class="${li}"><a class="${link}" href="/notes/${n.slug}/">${esc(n.title.en)} · ${ko(n.title.ko)}</a> — ${esc(n.summary.en)} ${ko(n.summary.ko, "text-muted")}</li>`;
 };
 
+/** 블로그 목록 한 줄 — 링크 + 분류 · 난이도 (화면 목록 칩과 같은 말, #117 · #150) */
+const noteRow = (n: Note) => {
+  const c = categoryOf(n);
+  const l = noteLevel(n);
+  return noteLink(n, "en").replace(/<\/li>$/, ` <span class="text-muted">(${esc(c.en)} · ${ko(c.ko)} · ${esc(l.en)} · ${ko(l.ko)})</span></li>`);
+};
+
 /** 404 — 화면(apps/404/main.tsx)과 같은 글. 지난 주소 · 오타로 온 사람이 빠져나갈 링크 */
 function notFoundHtml(apps: AppInfo[]): string {
   return (
@@ -416,7 +431,7 @@ function pageHtml(p: SitePage, c: SiteConfig, apps: AppInfo[]): string {
       : `<p class="mt-8"><a class="${link}" href="/">${esc(c.name)} — 모든 앱 · All apps</a></p>`;
   const title = `<h1 class="${h1}">${esc(big)}<span class="${sub}" lang="${p.lead === "ko" ? "en" : "ko"}">${esc(small)}</span></h1>`;
   if (p.kind === "notes")
-    return `<main data-prerender class="${wrap}">${title}<p class="mt-2">${esc(p.description)}</p><ul class="mt-4">${paginate(NOTES, 1).items.map((n) => noteLink(n, "en")).join("")}</ul>${home}</main>`; // 화면 첫 쪽과 같게
+    return `<main data-prerender class="${wrap}">${title}<p class="mt-2">${esc(NOTES_INTRO.lead)}</p><p class="mt-2">${esc(NOTES_INTRO.more)}</p><ul class="mt-4">${paginate(NOTES, 1).items.map(noteRow).join("")}</ul>${home}</main>`; // 화면 첫 쪽과 같게
   if (p.kind === "note") {
     const n = p.note!;
     const toc = headings(n.blocks);
@@ -432,7 +447,7 @@ function pageHtml(p: SitePage, c: SiteConfig, apps: AppInfo[]): string {
       `<main data-prerender class="${wrap}">` +
       `<p><a class="${link}" href="/notes/">${esc(NOTES_TITLE.en)} · ${ko(NOTES_TITLE.ko)}</a></p>` +
       title +
-      `<p class="mt-2 text-muted">${esc(categoryOf(n).en)} · ${ko(categoryOf(n).ko)} · ${esc(n.added)} · Youjin${n.updated ? ` · ${NOTE_UI.updated} ${esc(n.updated)}` : ""}</p>` +
+      `<p class="mt-2 text-muted">${esc(categoryOf(n).en)} · ${ko(categoryOf(n).ko)} · ${esc(noteLevel(n).en)} · ${ko(noteLevel(n).ko)} · ${esc(n.added)} · Youjin${n.updated ? ` · ${NOTE_UI.updated} ${esc(n.updated)}` : ""}</p>` +
       (toc.length >= TOC_MIN
         ? `<nav><h2 class="${h2}">${esc(NOTE_UI.toc.en)} · ${ko(NOTE_UI.toc.ko)}</h2><ol>${toc.map((h) => `<li class="${li}"><a class="${link}" href="#${esc(h.id)}">${esc(h.en)}</a></li>`).join("")}</ol></nav>`
         : "") +
@@ -472,7 +487,7 @@ export function llmsTxt(c: SiteConfig = SITE, apps: AppInfo[] = APPS) {
   }
   if (NOTES.length) {
     lines.push(``, `## ${NOTES_TITLE.en}`, ``);
-    for (const n of NOTES) lines.push(`- [${n.searchTitle}](${pageMeta(`notes/${n.slug}`, c, apps).url}): ${n.summary.en}`);
+    for (const n of NOTES) lines.push(`- [${n.searchTitle}](${pageMeta(`notes/${n.slug}`, c, apps).url}): ${n.summary.en} (${categoryOf(n).en} · ${noteLevel(n).en})`);
   }
   lines.push(``, `## Optional`, ``, `- [Sitemap](${c.url}/sitemap.xml)`, ``);
   return lines.join("\n");

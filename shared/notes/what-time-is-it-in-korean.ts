@@ -37,6 +37,7 @@ export const whatTimeIsItInKorean: Note = {
     en: "How to ask the time, how to answer, and how to read the clock.",
   },
   category: "words-expressions",
+  topik: 1,
   thumb: { tone: "orange", mark: "🕒" },
   apps: ["korean-clock"],
   blocks: [
