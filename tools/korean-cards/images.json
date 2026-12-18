@@ -361,183 +361,212 @@
   },
   "family/gajok": {
     "kind": "icon",
+    "own": true,
+    "file": "art/family/gajok.png",
+    "title": "gajok",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/bumonim": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/bumonim.png",
+    "title": "bumonim",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/eomma": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/eomma.png",
+    "title": "eomma",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/appa": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/appa.png",
+    "title": "appa",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/halmeoni": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/halmeoni.png",
+    "title": "halmeoni",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/harabeoji": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/harabeoji.png",
+    "title": "harabeoji",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/hyeong": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/hyeong.png",
+    "title": "hyeong",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/oppa": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/oppa.png",
+    "title": "oppa",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/nuna": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/nuna.png",
+    "title": "nuna",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/eonni": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/eonni.png",
+    "title": "eonni",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/dongsaeng": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/dongsaeng.png",
+    "title": "dongsaeng",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/namdongsaeng": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/namdongsaeng.png",
+    "title": "namdongsaeng",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/yeodongsaeng": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/yeodongsaeng.png",
+    "title": "yeodongsaeng",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/samchon": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/samchon.png",
+    "title": "samchon",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/imo": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/imo.png",
+    "title": "imo",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/gomo": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/gomo.png",
+    "title": "gomo",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/sachon": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/sachon.png",
+    "title": "sachon",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/adeul": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/adeul.png",
+    "title": "adeul",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/ttal": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/ttal.png",
+    "title": "ttal",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/joka": {
+    "kind": "icon",
+    "own": true,
+    "file": "art/family/joka.png",
+    "title": "joka",
+    "author": "Youjin",
+    "license": "",
+    "licenseUrl": "",
+    "source": ""
+  },
+  "family/folder": {
+    "kind": "icon",
     "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/People%20hugging/3D/people_hugging_3d.png",
     "title": "People hugging",
     "author": "Microsoft Fluent Emoji",
     "license": "MIT",
     "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
     "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/People%20hugging"
-  },
-  "family/bumonim": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Busts%20in%20silhouette/3D/busts_in_silhouette_3d.png",
-    "title": "Busts in silhouette",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Busts%20in%20silhouette"
-  },
-  "family/eomma": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Woman/Default/3D/woman_3d_default.png",
-    "title": "Woman",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Woman"
-  },
-  "family/appa": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Man/Default/3D/man_3d_default.png",
-    "title": "Man",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Man"
-  },
-  "family/halmeoni": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Old%20woman/Default/3D/old_woman_3d_default.png",
-    "title": "Old woman",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Old%20woman"
-  },
-  "family/harabeoji": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Old%20man/Default/3D/old_man_3d_default.png",
-    "title": "Old man",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Old%20man"
-  },
-  "family/hyeong": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Man%20gesturing%20ok/Default/3D/man_gesturing_ok_3d_default.png",
-    "title": "Man gesturing ok",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Man%20gesturing%20ok"
-  },
-  "family/oppa": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Man%20raising%20hand/Default/3D/man_raising_hand_3d_default.png",
-    "title": "Man raising hand",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Man%20raising%20hand"
-  },
-  "family/nuna": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Woman%20raising%20hand/Default/3D/woman_raising_hand_3d_default.png",
-    "title": "Woman raising hand",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Woman%20raising%20hand"
-  },
-  "family/eonni": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Woman%20gesturing%20ok/Default/3D/woman_gesturing_ok_3d_default.png",
-    "title": "Woman gesturing ok",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Woman%20gesturing%20ok"
-  },
-  "family/dongsaeng": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Child/Default/3D/child_3d_default.png",
-    "title": "Child",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Child"
-  },
-  "family/namdongsaeng": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Boy/Default/3D/boy_3d_default.png",
-    "title": "Boy",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Boy"
-  },
-  "family/yeodongsaeng": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Girl/Default/3D/girl_3d_default.png",
-    "title": "Girl",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Girl"
-  },
-  "family/samchon": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Man%20beard/Default/3D/man_beard_3d_default.png",
-    "title": "Man beard",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Man%20beard"
-  },
-  "family/imo": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Woman%20red%20hair/Default/3D/woman_red_hair_3d_default.png",
-    "title": "Woman red hair",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Woman%20red%20hair"
-  },
-  "family/gomo": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Woman%20tipping%20hand/Default/3D/woman_tipping_hand_3d_default.png",
-    "title": "Woman tipping hand",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Woman%20tipping%20hand"
-  },
-  "family/sachon": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Person%20blonde%20hair/Default/3D/person_blonde_hair_3d_default.png",
-    "title": "Person blonde hair",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Person%20blonde%20hair"
-  },
-  "family/adeul": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Man%20curly%20hair/Default/3D/man_curly_hair_3d_default.png",
-    "title": "Man curly hair",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Man%20curly%20hair"
-  },
-  "family/ttal": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Woman%20curly%20hair/Default/3D/woman_curly_hair_3d_default.png",
-    "title": "Woman curly hair",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Woman%20curly%20hair"
-  },
-  "family/joka": {
-    "kind": "icon",
-    "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Baby/Default/3D/baby_3d_default.png",
-    "title": "Baby",
-    "author": "Microsoft Fluent Emoji",
-    "license": "MIT",
-    "licenseUrl": "https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE",
-    "source": "https://github.com/microsoft/fluentui-emoji/tree/main/assets/Baby"
   },
   "food/bowl": {
     "kind": "icon",
