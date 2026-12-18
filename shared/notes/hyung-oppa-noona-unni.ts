@@ -17,6 +17,7 @@ export const hyungOppaNoonaUnni: Note = {
     en: "Four words for older siblings, and why the speaker decides which one.",
   },
   category: "words-expressions",
+  topik: 1,
   thumb: { tone: "pink", mark: "👫" },
   apps: ["korean-cards"],
   // 카드 앱 첫 화면이 아니라 가족 덱으로 바로. 이름은 덱 제목(가족 · Family Words)에서

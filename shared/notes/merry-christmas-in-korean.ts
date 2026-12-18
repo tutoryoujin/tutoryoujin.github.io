@@ -22,6 +22,7 @@ export const merryChristmasInKorean: Note = {
     en: "How to say it, how to answer, and how Koreans celebrate.",
   },
   category: "korean-culture",
+  topik: 2,
   thumb: { tone: "mint", mark: "🎄" },
   apps: ["korean-cards"],
   // 크리스마스 · 케이크 같은 영어에서 온 낱말 → 외래어 덱으로 바로

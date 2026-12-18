@@ -5,7 +5,34 @@ import { APPS } from "../apps";
 import { cardsAsRows, docHtml, headingId, headings, keepTogether, segsKo } from "../doc";
 import { FEED_PATH, headTags, jsonLd, llmsTxt, pageMeta, prerenderHtml, rssXml, sitemapXml } from "../seo";
 import { readMonth, WEEK } from "../korean/date";
-import { CATEGORIES, categoryOf, moreIn, neighbors, noteBySlug, NOTE_UI, TOC_MIN, NOTES, NOTES_PER_PAGE, NOTES_TITLE, notesForApp, pageList, paginate, practiceHref, sameCategory } from "./index";
+import { PAGES } from "../pages";
+import {
+  CATEGORIES,
+  categoryBySlug,
+  categoryOf,
+  filterNotes,
+  LEVEL_BANDS,
+  levelOf,
+  liveBands,
+  liveCategories,
+  moreIn,
+  neighbors,
+  noteBySlug,
+  noteLevel,
+  NOTE_UI,
+  TOC_MIN,
+  NOTES,
+  NOTES_PER_PAGE,
+  NOTES_INTRO,
+  NOTES_TITLE,
+  notesForApp,
+  notesIn,
+  pageList,
+  paginate,
+  practiceHref,
+  sameCategory,
+  type Topik,
+} from "./index";
 
 const HANJA = /[一-鿿]/;
 
@@ -107,6 +134,13 @@ describe("글 페이지 — 검색 · 정적 본문", () => {
     expect(NOTES_TITLE).toEqual({ ko: "한국어 공부 블로그", en: "Korean Learning Blog" });
     expect(prerenderHtml("notes")).toMatch(/Korean Learning Blog<span[^>]*>한국어 공부 블로그</);
     expect(pageMeta("notes").title).toContain("Korean Learning Blog");
+  });
+  it("소개 — 화면 · 정적 본문이 같은 말, 글이 없는 분류는 적지 않는다 (#154)", () => {
+    const list = prerenderHtml("notes");
+    expect(list).toContain("Short posts on the Korean you’ll actually run into.");
+    expect(list).toContain(NOTES_INTRO.more);
+    const intro = `${NOTES_INTRO.lead} ${NOTES_INTRO.more}`;
+    for (const c of CATEGORIES) if (!liveCategories().includes(c)) expect(intro.toLowerCase()).not.toContain(c.en.split(" ")[0].toLowerCase());
   });
 });
 
@@ -465,5 +499,71 @@ describe("Practice in the app 링크 — 글이 가리키는 앱 안 주소로",
         expect(l.label.ko, n.slug).toMatch(/[가-힣]/);
         expect(l.label.en, n.slug).toMatch(/[A-Za-z]/);
       }
+  });
+});
+
+describe("목록 필터 — 분류 칩 · 난이도 셀렉트 (#117 · #150)", () => {
+  const culture = categoryBySlug("korean-culture");
+  it("분류 페이지는 만들지 않는다 — 화면 안 필터만 (주인이 정함)", () => {
+    for (const c of CATEGORIES) expect(PAGES.map((p) => p.slug), c.slug).not.toContain(`notes/${c.slug}`);
+    const xml = sitemapXml();
+    for (const c of CATEGORIES) expect(xml).not.toContain(`/notes/${c.slug}/</loc>`);
+  });
+  it("칩은 글이 있는 분류만, 셀렉트 보기는 글이 있는 난이도만", () => {
+    for (const c of CATEGORIES) expect(liveCategories().includes(c), c.slug).toBe(notesIn(c).length > 0);
+    for (const b of LEVEL_BANDS) expect(liveBands().includes(b), b.slug).toBe(filterNotes({ level: b }).length > 0);
+  });
+  it("거르기: 분류 · 난이도 둘 다 맞는 글만, 최신순 그대로", () => {
+    expect(filterNotes({})).toEqual(NOTES);
+    expect(filterNotes({ cat: culture })).toEqual(notesIn(culture));
+    for (const b of LEVEL_BANDS)
+      for (const n of filterNotes({ cat: culture, level: b })) {
+        expect(n.category).toBe("korean-culture");
+        expect(noteLevel(n).band.slug).toBe(b.slug);
+      }
+  });
+  it("정적 본문 목록 줄에도 분류 · 난이도", () => {
+    const html = prerenderHtml("notes");
+    for (const n of paginate(NOTES, 1).items) expect(html).toContain(noteLevel(n).en);
+  });
+});
+
+describe("난이도 (#150)", () => {
+  it("모든 글에 TOPIK 1~6 급 하나", () => {
+    for (const n of NOTES) {
+      expect(Number.isInteger(n.topik), n.slug).toBe(true);
+      expect(n.topik, n.slug).toBeGreaterThanOrEqual(1);
+      expect(n.topik, n.slug).toBeLessThanOrEqual(6);
+    }
+  });
+  it("주인이 확인한 급 (2026-12-18)", () => {
+    const want: Record<string, Topik> = {
+      "korean-zodiac-tti": 1,
+      "what-time-is-it-in-korean": 1,
+      "todays-date-in-korean": 1,
+      "hyung-oppa-noona-unni": 1,
+      "happy-new-year-in-korean": 2,
+      "merry-christmas-in-korean": 2,
+      "seollal-korean-lunar-new-year": 2,
+      "korean-suneung-exam": 2,
+    };
+    for (const [slug, topik] of Object.entries(want)) expect(noteBySlug(slug)?.topik, slug).toBe(topik);
+  });
+  it("쉬운 말 묶음: 1–2 Beginner · 3–4 Intermediate · 5–6 Advanced, 칩 글자는 쉬운 말 + 급", () => {
+    const band = (t: Topik) => levelOf(t).band.en;
+    expect(([1, 2, 3, 4, 5, 6] as Topik[]).map(band)).toEqual(["Beginner", "Beginner", "Intermediate", "Intermediate", "Advanced", "Advanced"]);
+    expect(levelOf(1)).toMatchObject({ en: "Beginner · TOPIK 1", ko: "초급 · 토픽 1급" });
+    expect(new Set(LEVEL_BANDS.map((b) => b.tone)).size).toBe(LEVEL_BANDS.length);
+  });
+  it("정적 본문 · 구조화 데이터에 같은 급, CEFR 은 쓰지 않는다", () => {
+    const cefr = /\b[ABC][12]\b|CEFR/;
+    for (const n of NOTES) {
+      const l = noteLevel(n);
+      expect(prerenderHtml(`notes/${n.slug}`)).toContain(l.en);
+      const g = (jsonLd(`notes/${n.slug}`) as { "@graph": Record<string, unknown>[] })["@graph"][0];
+      expect(g.educationalLevel).toBe(l.band.en);
+      expect(g.educationalAlignment).toEqual({ "@type": "AlignmentObject", alignmentType: "educationalLevel", educationalFramework: "TOPIK", targetName: `TOPIK ${n.topik}` });
+      expect(JSON.stringify(g)).not.toMatch(cefr);
+    }
   });
 });

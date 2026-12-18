@@ -13,6 +13,7 @@ export const koreanSuneungExam: Note = {
     en: "One day a year, one test for everyone, and even the planes stop.",
   },
   category: "korean-culture",
+  topik: 2,
   thumb: { tone: "lavender", mark: "✏️" },
   // 「Practice in the app」은 글과 직접 관련 있는 앱만 (#123)
   apps: [],
