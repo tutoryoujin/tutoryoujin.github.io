@@ -21,6 +21,8 @@ export const whyAgeMattersInKorea: Note = {
     en: "Why Koreans ask your age: it decides how you talk.",
   },
   category: "korean-culture",
+  // 높임 -시- · 진지 · 드시다 · 주무시다 · 연세 · 말 놓다 — 초급 뒤쪽 (유진 님 확인 전)
+  topik: 2,
   thumb: { tone: "lavender", mark: "🙇" },
   // 형 · 언니 · 동생 — 나이로 정해지는 부르는 말이 가족 덱에
   apps: ["korean-cards"],
