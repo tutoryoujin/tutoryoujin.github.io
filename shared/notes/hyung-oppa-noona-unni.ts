@@ -119,6 +119,13 @@ export const hyungOppaNoonaUnni: Note = {
       t: "tip",
       en: "Wait until you’re invited, or until you know each other well. Calling someone you just met 오빠 or 누나 can feel too familiar.",
     },
+    // 나이로 정해지는 말투 이야기는 나이 글(#159)로
+    {
+      t: "link",
+      mark: "🙇",
+      href: "https://koreanwithyoujin.com/notes/why-age-matters-in-korea/",
+      en: "Why is age so important in Korea? Banmal vs jondaemal",
+    },
     { t: "ieung", mood: "yay", ko: "여러분은 형제가 있어요?", en: "Do you have any brothers or sisters?" },
   ],
 };

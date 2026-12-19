@@ -18,6 +18,7 @@ import { todaysDateInKorean } from "./todays-date-in-korean";
 import { seollalKoreanLunarNewYear } from "./seollal-korean-lunar-new-year";
 import type { Note } from "./types";
 import { whatTimeIsItInKorean } from "./what-time-is-it-in-korean";
+import { whyAgeMattersInKorea } from "./why-age-matters-in-korea";
 
 export type { Note } from "./types";
 export { CATEGORIES, categoryBySlug, type Category, type CategorySlug } from "./categories";
@@ -26,7 +27,7 @@ import { CATEGORIES, categoryBySlug, type Category } from "./categories";
 import { LEVEL_BANDS, levelOf, type LevelBand } from "./levels";
 
 /** 최신순 */
-export const NOTES: Note[] = [seollalKoreanLunarNewYear, happyNewYearInKorean, merryChristmasInKorean, koreanZodiacTti, koreanSuneungExam, whatTimeIsItInKorean, hyungOppaNoonaUnni, todaysDateInKorean].sort((a, b) => b.added.localeCompare(a.added));
+export const NOTES: Note[] = [whyAgeMattersInKorea, seollalKoreanLunarNewYear, happyNewYearInKorean, merryChristmasInKorean, koreanZodiacTti, koreanSuneungExam, whatTimeIsItInKorean, hyungOppaNoonaUnni, todaysDateInKorean].sort((a, b) => b.added.localeCompare(a.added));
 
 export const noteBySlug = (slug: string) => NOTES.find((n) => n.slug === slug);
 /** 글의 분류 */
