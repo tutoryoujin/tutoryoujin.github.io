@@ -375,6 +375,57 @@ describe("글: 설날 (#137)", () => {
   });
 });
 
+describe("나이 글 (#159)", () => {
+  const n = noteBySlug("why-age-matters-in-korea")!;
+  const html = docHtml(n.blocks, "en");
+  const learn = n.blocks.flatMap((b) => (b.t === "ex" || b.t === "cards" ? b.items.map((i) => i.ko) : b.t === "ieung" ? [b.ko] : [])).join(" ");
+  it("제목 · 소제목은 검색어로 — 제목이 약속한 「왜」에 본문이 답한다", () => {
+    expect(n.title.en).toBe("Why is age so important in Korea?");
+    expect(`${n.searchTitle} | Korean with Youjin`.length).toBeLessThanOrEqual(65);
+    expect(headings(n.blocks).map((h) => h.id)).toEqual([
+      "banmal-vs-jondaemal",
+      "why-age-matters",
+      "same-age",
+      "how-to-ask-age",
+      "korean-age",
+      "when-to-use-banmal",
+      "is-banmal-rude",
+      "korea-today",
+    ]);
+  });
+  it("존댓말은 반말 + -요 가 아니다 — -요 · -시- · 낱말 바꾸기 (유진 님이 정함)", () => {
+    for (const w of ["밥 먹었어?", "밥 먹었어요?", "식사하셨어요?", "진지 드셨어요?", "어디 가세요?", "진지", "드시다", "주무시다", "계시다", "연세", "댁"]) expect(learn).toContain(w);
+    expect(learn).not.toContain("어디 가요?");
+  });
+  it("두 자리 해는 한 자리씩 — 구팔 년생, 🔊 가 숫자를 읽지 않게 한글로", () => {
+    expect(learn).toContain("구팔 년생이에요.");
+    expect(learn).not.toMatch(/구십팔|\d+년생/);
+  });
+  it("한국 나이는 짧게 — 만 나이 2023-06, 빠른 년생 2009학년도 · 2003년 1 · 2월생부터", () => {
+    expect(html).toContain("June 2023");
+    expect(html).toContain("만 나이");
+    expect(html).toContain("2009 school year");
+    expect(html).toContain("January 2003");
+  });
+  it("유진 님이 넣은 말: 요즘엔 · 😆 · 5년째 존댓말 친구", () => {
+    expect(html).toContain("These days, many people find it rude");
+    expect(html).toContain("right when a fight is about to start. 😆");
+    expect(html).toContain("for five years now! We’re close, I promise 😉");
+  });
+  it("형 · 오빠 · 띠 · 설날 글과 이어진다 — 있는 글 주소, 형 · 오빠 글에서도 이 글로", () => {
+    const links = n.blocks.flatMap((b) => (b.t === "link" ? [b.href] : []));
+    for (const slug of ["hyung-oppa-noona-unni", "korean-zodiac-tti", "seollal-korean-lunar-new-year"]) {
+      expect(noteBySlug(slug), slug).toBeDefined();
+      expect(links).toContain(`https://koreanwithyoujin.com/notes/${slug}/`);
+    }
+    const back = noteBySlug("hyung-oppa-noona-unni")!.blocks.flatMap((b) => (b.t === "link" ? [b.href] : []));
+    expect(back).toContain("https://koreanwithyoujin.com/notes/why-age-matters-in-korea/");
+  });
+  it("글 끝 연습은 가족 덱으로", () => {
+    expect(practiceHref(n, "korean-cards")).toBe("/korean-cards/#/deck/family");
+  });
+});
+
 describe("카드 레이아웃 (#140)", () => {
   const cardBlocks = (slug: string) => noteBySlug(slug)!.blocks.flatMap((b) => (b.t === "cards" ? [b.items] : []));
   it("문장이 든 묶음만 한 줄 목록 — 인사말은 목록, 낱말 격자는 그대로", () => {
