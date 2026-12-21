@@ -124,15 +124,63 @@ describe("speak()", () => {
     expect(s.resume).toHaveBeenCalled();
   });
 
-  it("onSpeak 듣는 쪽에 알린다 (SoundHint)", async () => {
-    setup([ko]);
-    const { speak, onSpeak } = await import("./speech");
-    const fn = vi.fn();
-    const off = onSpeak(fn);
+  it("onSpeech 는 request → start → end 를 알리고, 끊으면 그만 듣는다", async () => {
+    const s = setup([ko]);
+    const { speak, onSpeech, nowSpeaking } = await import("./speech");
+    const seen: string[] = [];
+    const off = onSpeech((e) => seen.push(`${e.type}:${e.text}:${e.via}`));
     speak("가");
+    expect(nowSpeaking()).toBeNull();
+    lastU(s).onstart?.();
+    expect(nowSpeaking()).toEqual({ text: "가", via: "tts", slow: false });
+    lastU(s).onend?.();
+    expect(nowSpeaking()).toBeNull();
     off();
     speak("나");
-    expect(fn).toHaveBeenCalledTimes(1);
+    expect(seen).toEqual(["request:가:tts", "start:가:tts", "end:가:tts"]);
+  });
+
+  it("새 speak 는 앞 소리의 말하는 중 표시를 바로 끝낸다", async () => {
+    const s = setup([ko]);
+    const { speak, nowSpeaking } = await import("./speech");
+    speak("가");
+    const first = lastU(s);
+    first.onstart?.();
+    s.speaking = true;
+    speak("나");
+    expect(nowSpeaking()).toBeNull();
+    first.onerror?.(); // 끊긴 utterance 의 늦은 이벤트는 무시
+    vi.runAllTimers();
+    lastU(s).onstart?.();
+    expect(nowSpeaking()?.text).toBe("나");
+  });
+
+  it(`SILENT_MS 안에 소리가 시작되지 않으면 silent`, async () => {
+    setup([ko]);
+    const { speak, onSpeech, SILENT_MS } = await import("./speech");
+    const fn = vi.fn();
+    onSpeech((e) => e.type === "silent" && fn(e.text));
+    speak("가");
+    vi.advanceTimersByTime(SILENT_MS);
+    expect(fn).toHaveBeenCalledWith("가");
+  });
+
+  it("소리가 시작되면 silent 가 오지 않는다", async () => {
+    const s = setup([ko]);
+    const { speak, onSpeech } = await import("./speech");
+    const fn = vi.fn();
+    onSpeech((e) => e.type === "silent" && fn());
+    speak("가");
+    lastU(s).onstart?.();
+    vi.runAllTimers();
+    expect(fn).not.toHaveBeenCalled();
+  });
+
+  it("slow 면 TTS 를 더 천천히", async () => {
+    const s = setup([ko]);
+    const { speak } = await import("./speech");
+    speak("가", { slow: true });
+    expect(lastU(s).rate).toBe(0.5);
   });
 
   it("iOS 첫 speak 에 audioSession 과 무음 <audio> 를 같이 건다 (한 번만, 동기로)", async () => {
@@ -174,5 +222,103 @@ describe("speak()", () => {
     setup([]);
     const { hasKoreanVoice } = await import("./speech");
     expect(hasKoreanVoice()).toBeNull();
+  });
+});
+
+/* ---------- 소리 파일 (#39 · #126) ---------- */
+class FakeAudio {
+  static made: FakeAudio[] = [];
+  static reject = false;
+  playbackRate = 1;
+  preservesPitch = false;
+  preload = "";
+  onplaying: (() => void) | null = null;
+  onended: (() => void) | null = null;
+  onerror: (() => void) | null = null;
+  play = vi.fn(() => (FakeAudio.reject ? Promise.reject(new Error("NotAllowedError")) : Promise.resolve()));
+  pause = vi.fn();
+  constructor(public src: string) {
+    FakeAudio.made.push(this);
+  }
+}
+
+describe("speak() — 소리 파일", () => {
+  beforeEach(() => {
+    vi.resetModules();
+    vi.useFakeTimers();
+    FakeAudio.made = [];
+    FakeAudio.reject = false;
+  });
+  afterEach(() => {
+    vi.useRealTimers();
+    vi.unstubAllGlobals();
+  });
+
+  async function withFiles() {
+    const s = setup([ko]);
+    vi.stubGlobal("Audio", FakeAudio);
+    const mod = await import("./speech");
+    mod.setAudioSource((t) => (t === "가" ? "/a/ac00.mp3" : undefined));
+    return { s, ...mod };
+  }
+
+  it("파일이 있으면 TTS 대신 파일을 같은 tick 에 튼다", async () => {
+    const { s, speak } = await withFiles();
+    speak("가");
+    expect(FakeAudio.made).toHaveLength(1);
+    expect(FakeAudio.made[0].src).toBe("/a/ac00.mp3");
+    expect(FakeAudio.made[0].play).toHaveBeenCalledTimes(1);
+    expect(s.speak).not.toHaveBeenCalled();
+  });
+
+  it("파일이 없는 글은 TTS", async () => {
+    const { s, speak } = await withFiles();
+    speak("나");
+    expect(FakeAudio.made).toHaveLength(0);
+    expect(s.speak).toHaveBeenCalledTimes(1);
+  });
+
+  it("slow 면 파일은 0.8배, 높이는 그대로", async () => {
+    const { speak } = await withFiles();
+    speak("가", { slow: true });
+    expect(FakeAudio.made[0].playbackRate).toBe(0.8);
+    expect(FakeAudio.made[0].preservesPitch).toBe(true);
+  });
+
+  it("play() 가 거절되면 TTS 로 한 번만 넘어간다", async () => {
+    const { s, speak } = await withFiles();
+    FakeAudio.reject = true;
+    speak("가");
+    await vi.runAllTimersAsync();
+    FakeAudio.made[0].onerror?.(); // 늦게 온 onerror 로 두 번 읽지 않는다
+    expect(s.speak).toHaveBeenCalledTimes(1);
+    expect(lastU(s).text).toBe("가");
+  });
+
+  it("파일 재생도 start · end 를 알린다", async () => {
+    const { speak, nowSpeaking } = await withFiles();
+    speak("가");
+    FakeAudio.made[0].onplaying?.();
+    expect(nowSpeaking()).toEqual({ text: "가", via: "file", slow: false });
+    FakeAudio.made[0].onended?.();
+    expect(nowSpeaking()).toBeNull();
+  });
+
+  it("다음 speak 는 앞 파일을 멈춘다", async () => {
+    const { speak } = await withFiles();
+    speak("가");
+    speak("나");
+    expect(FakeAudio.made[0].pause).toHaveBeenCalled();
+  });
+
+  it("TTS 가 없어도 파일이 있는 글은 소리 낼 수 있다", async () => {
+    vi.stubGlobal("Audio", FakeAudio);
+    vi.stubGlobal("window", {});
+    vi.stubGlobal("navigator", { userAgent: "test", platform: "", maxTouchPoints: 0 });
+    const { canSpeak, canSay, setAudioSource } = await import("./speech");
+    setAudioSource((t) => (t === "가" ? "/a/ac00.mp3" : undefined));
+    expect(canSpeak).toBe(false);
+    expect(canSay("가")).toBe(true);
+    expect(canSay("나")).toBe(false);
   });
 });

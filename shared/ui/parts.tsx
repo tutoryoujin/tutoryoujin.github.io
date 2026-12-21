@@ -1,6 +1,6 @@
-import { useEffect, useRef, useState, type CSSProperties, type KeyboardEvent, type ReactNode } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore, type CSSProperties, type KeyboardEvent, type ReactNode } from "react";
 import { cn } from "./cn";
-import { canSpeak, speak } from "./speech";
+import { canSay, nowSpeaking, onSpeech, speak } from "./speech";
 
 /* ============================================================
    작은 부품들. 언어 규칙은 #102 —
@@ -83,10 +83,28 @@ export function Btn(props: {
   );
 }
 
-/** 🔊 들어 보기. TTS 가 없는 브라우저에서는 그리지 않는다 */
-export function ListenBtn({ text, variant, className }: { text: string; variant?: "ghost"; className?: string }) {
-  if (!canSpeak) return null;
-  return <Btn ko="들어 보기" en="🔊 Listen" variant={variant} className={className} onClick={() => speak(text)} />;
+/** 지금 나는 소리 — 말하는 중 표시용 (#126). 없으면 null */
+export const useSpeaking = () => useSyncExternalStore(onSpeech, nowSpeaking, () => null);
+
+/**
+ * 🔊 들어 보기. slow 면 🐢 천천히.
+ * 소리가 나는 동안 「Playing」 + 눌린 모양 (좁은 세 칸에도 한 줄) — 소리를 꺼 둔 사람도 보이게 (#126). 소리 낼 수 없으면 그리지 않는다
+ */
+export function ListenBtn({ text, slow, variant, className }: { text: string; slow?: boolean; variant?: "ghost"; className?: string }) {
+  const now = useSpeaking();
+  if (!canSay(text)) return null;
+  const on = now?.text === text && now.slow === !!slow;
+  const [en, ko] = on ? ["Playing", "재생 중"] : slow ? ["Slow", "천천히"] : ["Listen", "들어 보기"];
+  return (
+    <Btn
+      ko={ko}
+      en={`${slow ? "🐢" : "🔊"} ${en}`}
+      variant={variant}
+      // 말하는 동안은 눌린 채로 — 색이 아니라 모양으로도
+      className={cn(on && "translate-y-0.5 shadow-[0_2px_0_var(--ink)]", className)}
+      onClick={() => speak(text, { slow })}
+    />
+  );
 }
 
 /**
