@@ -5,10 +5,8 @@
    번들에 넣어서 파일이 있는지 동기로 안다 (iOS 는 play() 를 탭 안에서 동기로 불러야 한다)
    ============================================================ */
 import { setAudioSource } from "@yj/ui";
+import { audioKey } from "./audio-list";
 import manifest from "./audio-manifest.json";
-
-/** 글자마다 유니코드 hex 를 - 로 잇는다. 가 → ac00, 기역 → ae30-c5ed (파일 이름에 한글을 넣지 않는다) */
-export const audioKey = (text: string) => [...text].map((c) => c.codePointAt(0)!.toString(16)).join("-");
 
 const files: Record<string, string> = manifest;
 

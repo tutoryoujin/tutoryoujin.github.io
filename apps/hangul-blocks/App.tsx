@@ -38,7 +38,7 @@ export function App() {
       legal={{
         en: (
           <>
-            The block letters are drawn by hand on a 5×5 grid. Sounds come from your device&apos;s voice, so they vary by device.
+            The block letters are drawn by hand on a 5×5 grid. Sounds are an AI voice (Google Cloud Text-to-Speech). If a sound can&apos;t load, your device&apos;s voice reads it instead.
           </>
         ),
       }}
