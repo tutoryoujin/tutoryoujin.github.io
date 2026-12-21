@@ -14,7 +14,8 @@
     "new": "node scripts/new-app.mjs",
     "names": "vite-node tools/hangul-name/build.ts",
     "audio:hangul": "vite-node tools/audio/build_audio.ts hangul-blocks",
-    "audio:notes": "vite-node tools/audio/build_audio.ts notes"
+    "audio:notes": "vite-node tools/audio/build_audio.ts notes",
+    "audio:review": "vite-node tools/audio/review.ts"
   },
   "dependencies": {
     "react": "18.3.1",
