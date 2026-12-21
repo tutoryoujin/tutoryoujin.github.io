@@ -2,7 +2,7 @@
    한국어 블록이 소리 낼 수 있는 글 목록 (#39) — 소리 파일을 만들 대상.
    손으로 적지 않고 앱 데이터에서 뽑는다: WORDS 가 바뀌면 목록도 바뀐다.
    녹음 대본은 전부(hangulAudioList), AI 음성은 진짜 낱말만(hangulAiList).
-   tools/hangul-blocks/build_audio.ts 와 audio.test.ts 가 쓴다. 앱 번들에는 안 들어간다.
+   tools/audio/build_audio.ts 와 audio.test.ts 가 쓴다. 앱 번들에는 안 들어간다.
    ============================================================ */
 import { CHO, JUNG, compose, decompose } from "@yj/korean/hangul";
 import { AIR_PAIRS, CONSONANTS, MIXED, VOWELS, Y_PAIRS } from "./glyphs";

@@ -6,7 +6,7 @@ import { cn } from "./cn";
 import { Ieung } from "./Ieung";
 import { Seg } from "./parts";
 import { Quiz } from "./Quiz";
-import { canSpeak, speak } from "./speech";
+import { canSay, speak } from "./speech";
 
 /* ============================================================
    글 블록을 화면에 그린다 (shared/doc.ts). 정적 본문(docHtml)과 같은 글이다.
@@ -34,7 +34,8 @@ function Two({ b, lead, className, smallClass }: { b: Prose; lead: Lead; classNa
 
 /** 🔊 들어 보기 — 예문 (이응이 말풍선에는 두지 않는다) */
 function Listen({ ko }: { ko: string }) {
-  if (!canSpeak) return null;
+  // 소리 파일이 있으면 TTS 없는 기기에서도 (#160)
+  if (!canSay(ko)) return null;
   return (
     <button
       type="button"

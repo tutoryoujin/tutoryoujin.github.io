@@ -1,21 +1,22 @@
 /* ============================================================
-   한국어 블록 — 소리 파일 만들기 (#39).
+   소리 파일 만들기 — AI 음성 (Google Cloud TTS · Chirp 3 HD Kore).
 
-     npm run audio:hangul                 바뀐 것 · 없는 것만 만든다
-     npm run audio:hangul -- --only 그,크  이 글만 다시
-     npm run audio:hangul -- --force      전부 다시
+     npm run audio:hangul                         한국어 블록 (#39) — 진짜 낱말만 (156개)
+     npm run audio:notes                          블로그 예문 (#160) — 글의 🔊 문장
+     npm run audio:notes -- --only "세 시예요."    이 글만 다시
+     npm run audio:hangul -- --force              전부 다시
+   바뀐 것 · 없는 것만 만든다.
 
-   1. 목록은 apps/hangul-blocks/audio-list.ts 의 hangulAiList — 진짜 낱말만 (156개).
-      가나다표는 AI 가 다른 글자로 읽어서 만들지 않는다 (유진 녹음만).
-   2. Google Cloud TTS (Chirp 3 HD) 로 WAV 를 받는다.
-      한 글자만 주면 가끔 빈 소리가 온다 → 실제 소리 길이를 재서 짧으면 다시 부른다 (MAX_TRY 번).
-      그래도 안 되면 「아, 아」처럼 두 번 읽혀서 뒤의 것만 자른다.
-      끝내 안 되면 파일을 만들지 않는다 → 앱은 브라우저 TTS 로 읽는다. 「녹음 필요」로 출력.
-   3. 앞뒤 무음을 자르고 크기를 맞춰 mp3 로 (ffmpeg).
-        public/hangul-blocks/audio/<key>.mp3
-        apps/hangul-blocks/audio-manifest.json   { key: mp3 sha1 앞 8자리 } — 앱이 번들에 넣는다
-        tools/hangul-blocks/audio-state.json     무엇을 어떤 목소리로 읽었는지 — 바뀐 것만 다시 만들려고
-   4. 다 만들면 새로 만든 글을 출력한다 → 유진이 듣고, 이상한 건 녹음 목록으로.
+   1. 목록은 코드에서 뽑는다 (아래 SETS). 손으로 적지 않는다.
+      한국어 블록의 가나다표는 AI 가 다른 글자로 읽어서(깨 → [꺠]) 만들지 않는다 — 유진 녹음만.
+   2. WAV 로 받아 실제 소리 길이를 잰다. 한 글자만 주면 가끔 빈 소리가 온다 → 짧으면 다시 부른다 (MAX_TRY 번).
+      한 글자가 그래도 안 되면 「아, 아」처럼 두 번 읽혀서 뒤의 것만 자른다.
+      끝내 안 되면 파일을 만들지 않는다 → 페이지는 브라우저 TTS 로 읽는다.
+   3. 앞뒤 무음을 자르고 크기를 맞춰 mp3 로 (ffmpeg — brew install ffmpeg).
+        public/<set>/audio/<key>.mp3
+        manifest  — 페이지가 번들에 넣는다 (있는 글인지 동기로 안다: iOS 는 play() 를 탭 안에서 동기로)
+        state     — 무엇을 어떤 목소리로 읽었는지. 바뀐 것만 다시 만들려고
+   4. 다 만들면 새로 만든 글을 출력한다 → 유진이 듣는다. 소리 길이 검사로는 「다른 글자로 읽기」를 못 잡는다.
 
    키: .env.local 의 GOOGLE_TTS_API_KEY (gitignore). 클라이언트 번들 · CI 에 넣지 않는다.
    CI 는 이 스크립트를 돌리지 않는다 — 커밋한 mp3 만 쓴다.
@@ -23,8 +24,10 @@
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from "node:fs";
+import { dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { hangulAiList, type AudioItem } from "../../apps/hangul-blocks/audio-list";
+import { notesAudioList } from "../../shared/notes/audio-list";
 
 /** 목소리 — 유진이 8개를 비교해 고름 (2026-12-21) */
 const VOICE = "ko-KR-Chirp3-HD-Kore";
@@ -50,12 +53,31 @@ const QUOTA_WAIT_MS = 20_000;
 const QUOTA_TRIES = 10;
 
 const root = fileURLToPath(new URL("../../", import.meta.url));
-const OUT = `${root}public/hangul-blocks/audio/`;
-const MANIFEST = `${root}apps/hangul-blocks/audio-manifest.json`;
-const STATE = `${root}tools/hangul-blocks/audio-state.json`;
 
 /** say · voice 가 같으면 다시 만들지 않는다. src: tts = AI 음성, rec = 유진 녹음(나중에) */
-type State = Record<string, { text: string; say: string; voice: string; src: "tts" | "rec"; h: string }>;
+type Entry = { text: string; say: string; voice: string; src: "tts" | "rec"; h: string };
+
+/** 소리 묶음 — 어디서 목록을 뽑아 어디에 쓰는지. manifest 한 줄의 모양은 페이지가 읽는 모양 */
+const SETS: Record<string, { list: () => AudioItem[]; out: string; manifest: string; state: string; line: (key: string, e: Entry) => [string, unknown] }> = {
+  // { key: h } — key 가 글에서 바로 나온다 (audioKey)
+  "hangul-blocks": {
+    list: hangulAiList,
+    out: "public/hangul-blocks/audio/",
+    manifest: "apps/hangul-blocks/audio-manifest.json",
+    state: "tools/hangul-blocks/audio-state.json",
+    line: (key, e) => [key, e.h],
+  },
+  // { 문장: [key, h] } — 문장은 길어서 key 는 해시. 페이지는 문장으로 찾는다
+  notes: {
+    list: notesAudioList,
+    out: "public/notes/audio/",
+    manifest: "apps/notes/audio-manifest.json",
+    state: "tools/notes/audio-state.json",
+    line: (key, e) => [e.text, [key, e.h]],
+  },
+};
+
+type State = Record<string, Entry>;
 
 function apiKey(): string | null {
   if (process.env.GOOGLE_TTS_API_KEY) return process.env.GOOGLE_TTS_API_KEY.trim();
@@ -189,16 +211,20 @@ const sha8 = (f: string) => createHash("sha1").update(readFileSync(f)).digest("h
 const readJson = <T>(f: string, empty: T): T => (existsSync(f) ? (JSON.parse(readFileSync(f, "utf8")) as T) : empty);
 const sorted = <T>(o: Record<string, T>) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => a.localeCompare(b)));
 
-/** manifest(앱용) · state(스크립트용) 쓰기. manifest 개수를 돌려준다 */
-function save(state: State): number {
-  const manifest = Object.fromEntries(Object.entries(state).map(([k, s]) => [k, s.h]));
-  writeFileSync(MANIFEST, JSON.stringify(sorted(manifest), null, 0) + "\n");
-  writeFileSync(STATE, JSON.stringify(sorted(state), null, 1) + "\n");
+/** manifest(페이지용) · state(스크립트용) 쓰기. manifest 개수를 돌려준다 */
+function save(set: (typeof SETS)[string], state: State): number {
+  const manifest = Object.fromEntries(Object.entries(state).map(([k, e]) => set.line(k, e)));
+  writeFileSync(root + set.manifest, JSON.stringify(sorted(manifest), null, 0) + "\n");
+  mkdirSync(dirname(root + set.state), { recursive: true });
+  writeFileSync(root + set.state, JSON.stringify(sorted(state), null, 1) + "\n");
   return Object.keys(manifest).length;
 }
 
 async function main() {
-  const args = process.argv.slice(2);
+  const [name, ...args] = process.argv.slice(2);
+  const set = SETS[name];
+  if (!set) throw new Error(`묶음 이름: ${Object.keys(SETS).join(" · ")}`);
+  const OUT = root + set.out;
   const force = args.includes("--force");
   const onlyArg = args[args.indexOf("--only") + 1];
   const only = args.includes("--only") && onlyArg ? new Set(onlyArg.split(",").map((s) => s.trim())) : null;
@@ -206,8 +232,8 @@ async function main() {
   const ffmpeg = spawnSync("ffmpeg", ["-version"]);
   if (ffmpeg.status !== 0) throw new Error("ffmpeg 가 없어요 — brew install ffmpeg");
 
-  const list = hangulAiList();
-  const state = readJson<State>(STATE, {});
+  const list = set.list();
+  const state = readJson<State>(root + set.state, {});
   mkdirSync(OUT, { recursive: true });
 
   // 목록에서 빠진 글은 파일 · 기록을 지운다
@@ -250,9 +276,9 @@ async function main() {
           tries++;
           pcm = clean(await synth(key!, item.say), one);
         }
-        // 끝내 빈 소리면 두 번 읽혀서 뒤의 것만
+        // 한 글자가 끝내 빈 소리면 두 번 읽혀서 뒤의 것만 (문장은 사이 쉼이 많아 못 가른다)
         let twice = false;
-        for (let t = 0; !pcm && t < MAX_TRY; t++) {
+        for (let t = 0; one && !pcm && t < MAX_TRY; t++) {
           const two = lastOfTwo(await synth(key!, `${item.say}, ${item.say}`));
           pcm = two && clean(two, one);
           twice = !!pcm;
@@ -275,19 +301,19 @@ async function main() {
       await Promise.all(Array.from({ length: Math.min(WORKERS, todo.length) }, work));
     } finally {
       // 중간에 멈춰도 만든 것까지는 남긴다 — 다시 돌리면 나머지만
-      save(state);
+      save(set, state);
     }
 
     console.log(`\n새로 만듦 ${made.length}개 — 들어 보세요:`);
     console.log(made.map((i) => (i.say === i.text ? i.text : `${i.text}[${i.say}]`)).join(" "));
     if (retried.length) console.log(`\n빈 소리라 다시 부름 (횟수): ${retried.join(" ")}`);
     if (twiced.length) console.log(`\n두 번 읽혀서 뒤의 것만 씀 — 특히 들어 보세요: ${twiced.join(" ")}`);
-    if (failed.length) console.log(`\n⚠️ 녹음 필요 ${failed.length}개 (${MAX_TRY}번 모두 빈 소리 → 브라우저 TTS): ${failed.map((i) => i.text).join(" ")}`);
+    if (failed.length) console.log(`\n⚠️ 못 만듦 ${failed.length}개 (모두 빈 소리 → 브라우저 TTS): ${failed.map((i) => i.text).join(" ")}`);
   } else {
     console.log("바뀐 것 없음");
   }
 
-  const n = save(state);
+  const n = save(set, state);
   console.log(`\nmanifest ${n} / ${list.length}`);
 }
 
