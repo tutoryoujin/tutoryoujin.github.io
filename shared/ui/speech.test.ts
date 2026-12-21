@@ -140,6 +140,17 @@ describe("speak()", () => {
     expect(seen).toEqual(["request:가:tts", "start:가:tts", "end:가:tts"]);
   });
 
+  it("end 를 알릴 때 nowSpeaking() 은 이미 null — 화면이 알림 안에서 다시 읽는다", async () => {
+    const s = setup([ko]);
+    const { speak, onSpeech, nowSpeaking } = await import("./speech");
+    const seen: unknown[] = [];
+    onSpeech((e) => e.type === "end" && seen.push(nowSpeaking()));
+    speak("가");
+    lastU(s).onstart?.();
+    lastU(s).onend?.();
+    expect(seen).toEqual([null]);
+  });
+
   it("새 speak 는 앞 소리의 말하는 중 표시를 바로 끝낸다", async () => {
     const s = setup([ko]);
     const { speak, nowSpeaking } = await import("./speech");

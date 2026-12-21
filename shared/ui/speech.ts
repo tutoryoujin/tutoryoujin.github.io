@@ -34,8 +34,10 @@ const emit = (e: SpeechEvent) => listeners.forEach((fn) => fn(e));
 /** 지금 소리가 나는 글. 없으면 null */
 let active: Speaking | null = null;
 const setActive = (next: Speaking | null) => {
-  if (active) emit({ type: "end", ...active });
+  // 상태를 먼저 바꾸고 알린다 — 듣는 쪽(useSyncExternalStore)이 알림 안에서 nowSpeaking() 을 다시 읽는다
+  const prev = active;
   active = next;
+  if (prev) emit({ type: "end", ...prev });
   if (next) emit({ type: "start", ...next });
 };
 /** 이만큼 기다려도 소리가 안 나면 안내 */
