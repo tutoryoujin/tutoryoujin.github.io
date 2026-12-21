@@ -8,3 +8,7 @@ tools/home/.cache/
 tools/hangul-name/.cache/
 tools/og/.cache/
 tools/notes/.cache/
+
+# 비밀 키 (Google TTS 등, #39) — 커밋하지 않는다
+.env.local
+.env.*.local
