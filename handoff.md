@@ -22,6 +22,9 @@ main
 
 테스트 610개 · typecheck · check:classes · build 통과 (Mac 기준).
 
+2026-12-23 Windows: 준비 끝 (ffmpeg 9.1 · `.env.local` · `audio:notes` 158/158 · `audio:hangul` 156/156 · `audio:review` 됨).
+블로그 🔊 에도 말하는 중 표시를 붙였다 (눌린 채 + 굵은 테, 화면 읽기엔 「Playing」). 테스트 611개.
+
 ## 정해진 것 (다시 묻지 않기)
 
 - 목소리 **`ko-KR-Chirp3-HD-Kore`** (Google Cloud TTS). 유진이 8개 비교 후 고름.
@@ -43,7 +46,6 @@ main
 4. 나중 (이슈에 적혀 있음):
    - #39 한글 녹음 553개 — 녹음 대본 스크립트(`audio:hangul:script`)는 아직 없다. 녹음 파일이 생기면 state 의 `src: "rec"` 가 AI 를 이긴다 (덮어쓰지 않음).
    - #39 카드 단어 · 예문 AI 음성 — 같은 스크립트에 `SETS` 하나 더하면 된다.
-   - 블로그 🔊(`Doc.tsx` 의 `Listen`)에는 아직 말하는 중 표시가 없다 (`useSpeaking()` 쓰면 됨).
 
 ## 주의
 
