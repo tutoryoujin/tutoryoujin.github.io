@@ -138,7 +138,7 @@ Artifact 툴 `read` 로 `project/README.md` 를 먼저. 토큰은 `project/token
   홈 헤더 · 히어로 제목 · 꼬리말 워드마크는 「Korean with Youjin」. 앱 헤더 워드마크는 영어 앱 이름 / 한국어 이름 with Youjin (#100). 메뉴 맨 밑은 「All apps」. 사이트 헤더 메뉴(Free apps · Apps · Blog)는 영어만 (#125, 주인이 정함).
 - 꼬리말은 `<하는 일>, 매일 조금씩.` — "매일 조금씩" 은 바꾸지 않습니다.
 - 누를 수 있는 것은 최소 44px.
-- **폭은 둘** — 바깥 틀 `--shell-width` 1120px(헤더 · 꼬리말 · 목록 화면), 내용 `--content-width` 640px(앱 도구 · 글, 가운데). 둘 다 `shared/ui/styles.css` 한 곳, 앱 CSS 에서 바꾸지 않는다 (#165). 넓으면 어색한 부품은 그 부품 안에서 잡는다.
+- **폭은 둘** — 바깥 틀 `--shell-width` 1120px(헤더 · 꼬리말 · 목록 화면), 내용 `--content-width` 800px(앱 도구 · 글 · 처방침 · 404, 가운데 — 앱마다 다르게 하지 않는다). 둘 다 `shared/ui/styles.css` 한 곳, 앱 CSS 에서 바꾸지 않는다 (#165). 넓으면 어색한 부품은 그 부품 안에서 잡는다.
 
 ## 앱별 메모
 
