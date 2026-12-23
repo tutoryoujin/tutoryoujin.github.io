@@ -58,7 +58,7 @@ export function SoundHint() {
     }
   };
   return (
-    <div className="fixed inset-x-0 bottom-[calc(--spacing(3)+env(safe-area-inset-bottom,0px))] z-20 mx-auto w-full max-w-(--shell-width) px-4" role="status">
+    <div className="fixed inset-x-0 bottom-[calc(--spacing(3)+env(safe-area-inset-bottom,0px))] z-20 mx-auto w-full max-w-(--content-width) px-4" role="status">
       <div className="relative rounded-md border-2 border-ink bg-surface">
         <Note tone="gray" className="mt-0 pr-13" en={TEXT[show]} />
         <button

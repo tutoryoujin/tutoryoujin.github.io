@@ -14,10 +14,12 @@ import { useTheme } from "./theme";
    메뉴는 shared/apps.ts 에서 온다. 앱마다 따로 적으면 갈라진다
    (실제로 그랬다 — 카드 쪽 메뉴만 안 닫혔고, 푸터 내용이 달라졌다).
    ============================================================ */
-/** 본문 기본 레이아웃. 앱이 mainClass 로 통째로 바꿀 때 이걸 기준으로 cn() 한다 */
-export const mainClass = "mx-auto flex w-full max-w-(--shell-width) flex-[1_0_auto] flex-col gap-3.5 px-4 pt-4";
-/** 헤더·꼬리말 안쪽 — 본문과 같은 선에 놓인다 */
+/** 본문 기본 레이아웃 — 내용 폭(--content-width, 가운데). 앱이 mainClass 로 통째로 바꿀 때 이걸 기준으로 cn() 한다 */
+export const mainClass = "mx-auto flex w-full max-w-(--content-width) flex-[1_0_auto] flex-col gap-3.5 px-4 pt-4";
+/** 헤더 · 꼬리말 안쪽 — 바깥 틀(--shell-width). 모든 페이지가 같은 선 (#165) */
 const inner = "mx-auto w-full max-w-(--shell-width) px-4";
+/** 앱 바로 아래 관련 글 — 앱 본문과 같은 내용 폭 */
+const content = "mx-auto w-full max-w-(--content-width) px-4";
 
 type Props = {
   app: string;
@@ -102,7 +104,7 @@ function RelatedNotes({ app }: { app: string }) {
   const notes = notesForApp(app);
   if (!notes.length) return null;
   return (
-    <section className={cn(inner, "mt-9")} aria-labelledby="related-notes">
+    <section className={cn(content, "mt-9")} aria-labelledby="related-notes">
       {/* 영어 먼저 (#100) — 꼬리말 바로 위이고, 영어 먼저인 글 페이지로 가는 문이다 */}
       <h2 id="related-notes" className="font-display text-[1.2rem] font-extrabold">
         <span lang="en">{RELATED_NOTES.en}</span>

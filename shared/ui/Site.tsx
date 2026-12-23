@@ -14,9 +14,10 @@ import { useTheme } from "./theme";
    여닫기 · 버튼 · 상자는 앱 헤더와 같은 부품 (Menu.tsx)
    ============================================================ */
 const focus = "focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-primary";
-/** 본문 폭 — 앱과 같은 640px. 첫 화면은 wide 로 넓게 */
+/** 바깥 틀 — 헤더 · 꼬리말 · 첫 화면 본문. 앱 헤더와 같은 선 (#165) */
 export const siteWrap = "mx-auto w-full max-w-(--shell-width) px-4";
-export const homeWrap = "mx-auto w-full max-w-[1440px] px-4 sm:px-10 min-[1200px]:px-16";
+/** 내용 폭 — 글 · 처방침 · 404 본문. 앱 본문과 같은 폭, 가운데 */
+export const contentWrap = "mx-auto w-full max-w-(--content-width) px-4";
 
 /** 헤더 링크 하나. 영어만 (#125). primary = 주색 테 버튼(첫 화면의 Free apps) */
 export type SiteLink = { href: string; en: string; current?: boolean; primary?: boolean };
@@ -46,12 +47,12 @@ function NavLink({ l }: { l: SiteLink }) {
   );
 }
 
-export function SiteHeader({ wide, links }: { wide?: boolean; links: SiteLink[] }) {
+export function SiteHeader({ links }: { links: SiteLink[] }) {
   const { open, setOpen, btn } = useMenu();
   const { dark, setTheme } = useTheme();
   return (
     <header className="sticky top-0 z-10 border-b-2 border-ink bg-bg/90 backdrop-blur-[14px]">
-      <div className={cn(wide ? homeWrap : siteWrap, "flex min-h-[72px] items-center justify-between gap-3")}>
+      <div className={cn(siteWrap, "flex min-h-[72px] items-center justify-between gap-3")}>
         <a className={cn("flex min-w-0 items-center gap-2.5 rounded-full text-ink no-underline", focus)} href="/">
           <Mark className="size-11 max-[460px]:size-9" />
           <span className="font-display text-[1.3rem] whitespace-nowrap max-[460px]:text-[1.05rem]">
@@ -109,7 +110,7 @@ export function SitePage({ children, title, links = siteLinks() }: { children: R
   return (
     <>
       <SiteHeader links={links} />
-      <main className={cn(siteWrap, "flex-[1_0_auto] pt-8")}>{children}</main>
+      <main className={cn(contentWrap, "flex-[1_0_auto] pt-8")}>{children}</main>
       <Footer>
         <div className="flex items-start gap-2.5">
           <Mark className="size-8" />

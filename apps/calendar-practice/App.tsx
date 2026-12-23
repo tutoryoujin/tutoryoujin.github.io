@@ -107,7 +107,7 @@ function CalendarTab({ today, view, setView }: { today: Date; view: View; setVie
   const first = new Date(y, m - 1, 1).getDay();
   const days = new Date(y, m, 0).getDate();
   const cells = [];
-  // 칸 모양: 폰은 정사각, 넓은 화면(본문 640px, #96)은 4:3 — 정사각이면 달력이 너무 길어진다
+  // 칸 모양: 폰은 정사각, 넓은 화면(내용 폭 800px, #165)은 4:3 — 정사각이면 달력이 너무 길어진다
   const cellShape = "aspect-square sm:aspect-[4/3]";
   for (let i = 0; i < first; i++) cells.push(<div key={"e" + i} className={cellShape} />);
   for (let d = 1; d <= days; d++) {

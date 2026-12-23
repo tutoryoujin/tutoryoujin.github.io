@@ -3,7 +3,7 @@
 import "./styles.css";
 
 export { Page, Footer, Mark, ThemeToggle, WithYoujin, mainClass, type NavLink } from "./Page";
-export { SitePage, SiteHeader, siteLinks, SiteTitle, siteWrap, homeWrap, type SiteLink } from "./Site";
+export { SitePage, SiteHeader, siteLinks, SiteTitle, siteWrap, contentWrap, type SiteLink } from "./Site";
 export { Doc } from "./Doc";
 export { ClockFace } from "./ClockFace";
 export { Share, shareLink, pageUrl, type ShareHow } from "./Share";

@@ -14,7 +14,7 @@ import { useEffect, useId, useMemo, useRef, useState, type CSSProperties } from 
 import {
   cn,
   Footer,
-  homeWrap,
+  siteWrap,
   Ieung,
   Mark,
   mount,
@@ -32,7 +32,7 @@ const USED = CATEGORIES.filter((c) => APPS.some((a) => a.category === c.id));
 /** 「새로」 표시 — added 가 가장 최근인 2개 */
 const NEW = new Set([...APPS].sort((x, y) => y.added.localeCompare(x.added)).slice(0, 2).map((a) => a.slug));
 
-const wrap = homeWrap;
+const wrap = siteWrap;
 const focus = "focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-primary";
 const ink2 = "border-2 border-ink";
 const lift = "transition-transform duration-150 ease-out hover:-translate-y-0.5 active:translate-y-0.5 motion-reduce:transition-none";
@@ -116,7 +116,7 @@ function Home() {
 /* 상단 메뉴. 오른쪽 끝은 로그인 · 「내 학습」 자리 (#49).
    Free apps = 주색 테 버튼 — 홈의 주된 길. 폰에서는 블로그와 함께 햄버거 메뉴 안에 (#107) */
 function Nav() {
-  return <SiteHeader wide links={[{ href: "#apps", en: "Free apps", primary: true }, { href: "/notes/", en: NOTES_NAV.en }]} />;
+  return <SiteHeader links={[{ href: "#apps", en: "Free apps", primary: true }, { href: "/notes/", en: NOTES_NAV.en }]} />;
 }
 
 /* 첫 화면 — 글 5칸, 이응이 무대 7칸 */
@@ -663,16 +663,16 @@ function Maker() {
 function BlogBand() {
   return (
     <section className={cn(wrap, "pt-10 pb-16")} aria-labelledby="band-title">
-      <div className={cn("relative grid items-center gap-5 rounded-[40px] bg-lavender-bg px-6 py-6 text-lavender-ink min-[900px]:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)_auto] min-[900px]:pl-[250px] min-[1200px]:grid-cols-[auto_minmax(0,1fr)_auto] min-[1200px]:pl-[290px] min-[900px]:rounded-full min-[900px]:py-5 min-[900px]:pr-5", ink2)}>
-        {/* 띠 아래 가장자리에 손을 걸치고 빼꼼 — 머리는 띠 위로 넘친다 (GPT 목업) */}
+      <div className={cn("relative grid items-center gap-5 rounded-[40px] bg-lavender-bg px-6 py-6 text-lavender-ink min-[900px]:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)_auto] min-[900px]:pl-[250px] min-[1200px]:grid-cols-[auto_minmax(0,1fr)_auto] min-[900px]:rounded-full min-[900px]:py-5 min-[900px]:pr-5", ink2)}>
+        {/* 띠 아래 가장자리에 손을 걸치고 빼꼼 (GPT 목업). 900px 아래는 한 줄로 쌓여 맨 끝 오른쪽 아래 — 폰은 버튼 밑, 600px 부터는 버튼(48px) + 간격(20px)만큼 올려 버튼과 같은 줄 (#165) */}
         <img
           src="/mascot/peek.webp"
           alt=""
           width={374}
           height={156}
-          className="-mt-24 -mb-6 w-[220px] max-w-none min-[900px]:absolute min-[900px]:-bottom-[2px] min-[900px]:left-5 min-[900px]:m-0 min-[900px]:w-[220px] min-[1200px]:w-[260px]"
+          className="order-last -mb-[34px] w-[220px] max-w-none justify-self-end sm:-mt-[68px] min-[900px]:absolute min-[900px]:-bottom-[10px] min-[900px]:left-5 min-[900px]:order-none min-[900px]:m-0 min-[900px]:w-[220px] min-[900px]:justify-self-auto"
         />
-        <h2 id="band-title" className="font-display text-[clamp(1.5rem,2.3vw,2.05rem)] leading-[1.1] break-keep min-[1200px]:whitespace-nowrap">
+        <h2 id="band-title" className="font-display text-[clamp(1.5rem,2.3vw,1.75rem)] leading-[1.1] break-keep min-[1200px]:whitespace-nowrap">
           From <span className="underline decoration-primary decoration-[0.09em] underline-offset-[0.14em]">Seoul</span> to your screen
           <span className="mt-1 block font-app text-[0.9rem] font-bold" lang="ko">서울에서 여러분 화면으로</span>
         </h2>
