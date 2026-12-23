@@ -664,13 +664,13 @@ function BlogBand() {
   return (
     <section className={cn(wrap, "pt-10 pb-16")} aria-labelledby="band-title">
       <div className={cn("relative grid items-center gap-5 rounded-[40px] bg-lavender-bg px-6 py-6 text-lavender-ink min-[900px]:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)_auto] min-[900px]:pl-[250px] min-[1200px]:grid-cols-[auto_minmax(0,1fr)_auto] min-[900px]:rounded-full min-[900px]:py-5 min-[900px]:pr-5", ink2)}>
-        {/* 띠 아래 가장자리에 손을 걸치고 빼꼼 — 머리는 띠 위로 넘친다 (GPT 목업) */}
+        {/* 띠 아래 가장자리에 손을 걸치고 빼꼼 (GPT 목업). 900px 아래는 한 줄로 쌓여 맨 끝 오른쪽 아래 — 폰은 버튼 밑, 600px 부터는 버튼(48px) + 간격(20px)만큼 올려 버튼과 같은 줄 (#165) */}
         <img
           src="/mascot/peek.webp"
           alt=""
           width={374}
           height={156}
-          className="-mt-24 -mb-6 w-[220px] max-w-none min-[900px]:absolute min-[900px]:-bottom-[2px] min-[900px]:left-5 min-[900px]:m-0 min-[900px]:w-[220px]"
+          className="order-last -mb-[34px] w-[220px] max-w-none justify-self-end sm:-mt-[68px] min-[900px]:absolute min-[900px]:-bottom-[10px] min-[900px]:left-5 min-[900px]:order-none min-[900px]:m-0 min-[900px]:w-[220px] min-[900px]:justify-self-auto"
         />
         <h2 id="band-title" className="font-display text-[clamp(1.5rem,2.3vw,1.75rem)] leading-[1.1] break-keep min-[1200px]:whitespace-nowrap">
           From <span className="underline decoration-primary decoration-[0.09em] underline-offset-[0.14em]">Seoul</span> to your screen
