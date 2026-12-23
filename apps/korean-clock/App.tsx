@@ -1,8 +1,9 @@
 import { useId, useState } from "react";
-import { Box, Btn, ClockFace, cn, ListenBtn, Note, Page, Quiz, Seg, Segments, TabPanel, Tabs, speak, useHashTab, type Question } from "@yj/ui";
+import { Box, Btn, ClockFace, cn, ListenBtn, Note, Page, Quiz, SayBtn, Seg, Segments, TabPanel, Tabs, useHashTab, type Question } from "@yj/ui";
 import { tabsOf } from "@yj/apps";
 import { native, nativeCounter } from "@yj/korean/numbers";
-import { contracted, parts, readHour, readMin, readTime, wrapDay, wrongChoices } from "./reading";
+import { contracted, MINUTES, parts, QUIZ_MINUTES, readHour, readMin, readTime, wrapDay, wrongChoices } from "./reading";
+import "./audio";
 import "./clock.css";
 
 /* 탭 이름은 shared/apps.ts — 정적 본문 h2 와 같은 원본 (#101) */
@@ -142,7 +143,6 @@ const row =
   "grid min-h-13 w-full grid-cols-[auto_1fr] items-center gap-x-2 rounded-md border border-line bg-bg px-2.5 py-1.5 text-left";
 const num = "min-w-[2.6em] text-[0.8rem] font-extrabold text-muted";
 const word = "font-display text-[1.2rem]";
-const MINUTES = [1, 2, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55];
 
 function RuleTab() {
   const [ruleId, hourId, minId] = [useId(), useId(), useId()];
@@ -181,7 +181,7 @@ function RuleTab() {
         <ul className="grid grid-cols-2 gap-1.5">
           {Array.from({ length: 12 }, (_, i) => i + 1).map((h) => (
             <li key={h}>
-              <button className={row} type="button" onClick={() => speak(readHour(h))}>
+              <SayBtn className={row} text={readHour(h)}>
                 <span className={num}>{h}시</span>
                 <span className={cn(word, "text-(--clk-hour-ink)")}>{readHour(h)}</span>
                 {contracted(h) && (
@@ -189,7 +189,7 @@ function RuleTab() {
                     {native(h)} → {nativeCounter(h)}
                   </span>
                 )}
-              </button>
+              </SayBtn>
             </li>
           ))}
         </ul>
@@ -210,10 +210,10 @@ function RuleTab() {
         <ul className="grid grid-cols-2 gap-1.5">
           {MINUTES.map((m) => (
             <li key={m}>
-              <button className={row} type="button" onClick={() => speak(readMin(m))}>
+              <SayBtn className={row} text={readMin(m)}>
                 <span className={num}>{m}분</span>
                 <span className={cn(word, "text-(--clk-min-ink)")}>{readMin(m)}</span>
-              </button>
+              </SayBtn>
             </li>
           ))}
         </ul>
@@ -230,7 +230,7 @@ function RuleTab() {
 /* ---------- 퀴즈 ---------- */
 function makeQuestion(): Question {
   const h = Math.floor(Math.random() * 12) + 1;
-  const m = (Math.floor(Math.random() * 11) + 1) * 5; // 5분 ~ 55분
+  const m = QUIZ_MINUTES[Math.floor(Math.random() * QUIZ_MINUTES.length)];
   return {
     id: `${h}:${m}`,
     prompt: (

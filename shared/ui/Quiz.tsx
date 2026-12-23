@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Ieung, type Mood, type Scene } from "./Ieung";
-import { canSpeak, speak } from "./speech";
-import { Btn, boxClass } from "./parts";
+import { Btn, boxClass, ListenBtn } from "./parts";
 import { Share } from "./Share";
 import { cn } from "./cn";
 import { shuffle } from "./shuffle";
@@ -161,7 +160,7 @@ export function Quiz({ make, length = 10, label, listen = true }: Props) {
       </div>
       {picked && (
         <div ref={nextRef}>
-          {listen && canSpeak && <Btn variant="ghost" ko="들어 보기" en="🔊 Listen" onClick={() => speak(q.answer)} />}
+          {listen && <ListenBtn variant="ghost" text={q.answer} />}
           {done >= length ? (
             <Btn ko="결과 보기" en="See results" onClick={() => setFinished(true)} />
           ) : (

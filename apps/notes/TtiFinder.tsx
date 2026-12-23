@@ -1,6 +1,7 @@
 /* 내 띠 찾기 — 태어난 해를 넣으면 띠와 「저는 ○띠예요」. 계산은 shared/korean/tti.ts */
 import { ttiName, ttiOf } from "@yj/korean/tti";
-import { canSpeak, speak } from "@yj/ui";
+import { ttiSay } from "@yj/notes/widget-say";
+import { ListenIcon } from "@yj/ui";
 import { useId, useState } from "react";
 
 const MIN = 1900;
@@ -13,7 +14,7 @@ export function TtiFinder() {
   const ok = raw.length === 4 && Number.isInteger(year) && year >= MIN && year <= MAX;
   const t = ok ? ttiOf(year) : null;
   const prev = ok ? ttiOf(year - 1) : null;
-  const say = t ? `저는 ${ttiName(t)}예요.` : "";
+  const say = t ? ttiSay(t) : "";
 
   return (
     <div className="mt-4 rounded-xl border-2 border-ink bg-surface p-4">
@@ -50,16 +51,7 @@ export function TtiFinder() {
                 Born before Seollal in Jan/Feb? Then you’re a {prev.en} ({ttiName(prev)}).
               </span>
             </span>
-            {canSpeak && (
-              <button
-                type="button"
-                className="grid size-11 flex-none place-items-center rounded-full border border-line bg-surface text-[1.1rem]"
-                aria-label={`Listen / 들어 보기: ${say}`}
-                onClick={() => speak(say)}
-              >
-                <span aria-hidden="true">🔊</span>
-              </button>
-            )}
+            <ListenIcon text={say} className="bg-surface" />
           </div>
         ) : (
           <p className="text-[0.9rem] font-bold text-muted">

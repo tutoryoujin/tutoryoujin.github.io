@@ -15,6 +15,9 @@
     "names": "vite-node tools/hangul-name/build.ts",
     "audio:hangul": "vite-node tools/audio/build_audio.ts hangul-blocks",
     "audio:notes": "vite-node tools/audio/build_audio.ts notes",
+    "audio:ieung": "vite-node tools/audio/build_audio.ts ieung",
+    "audio:clock": "vite-node tools/audio/build_audio.ts korean-clock",
+    "audio:calendar": "vite-node tools/audio/build_audio.ts calendar-practice",
     "audio:review": "vite-node tools/audio/review.ts"
   },
   "dependencies": {

@@ -10,6 +10,11 @@ import type { Choice } from "@yj/ui";
 
 export { readHour, readMin, readTime, wrapDay };
 /** 하나 → 한 처럼 시 앞에서 꼴이 바뀌는지 */
+/** 「Tap to listen」 분 줄에 나오는 분 */
+export const MINUTES = [1, 2, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55];
+/** 퀴즈에 나오는 분 — 5분 ~ 55분 */
+export const QUIZ_MINUTES = Array.from({ length: 11 }, (_, i) => (i + 1) * 5);
+
 export const contracted = (h: number) => nativeCounter(h) !== native(h);
 
 /** 시각은 자정부터 센 분(0~1439) 하나로 들고 있다 */

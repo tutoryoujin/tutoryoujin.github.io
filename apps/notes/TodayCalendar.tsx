@@ -2,8 +2,9 @@
    이번 달 탁상 달력 위에 이응이가 앉아 있고, 고른 날을 한국어로 말해 준다. 처음엔 오늘.
    말은 날짜만 (십일월 이십구 일.) — 문장 · 요일은 붙이지 않는다.
    읽기는 shared/korean/date.ts — 글 본문 · 달력 앱과 같은 함수 */
-import { readDate, readMonth, WEEK } from "@yj/korean/date";
-import { Bubble, canSpeak, cn, Ieung, speak } from "@yj/ui";
+import { readMonth, WEEK } from "@yj/korean/date";
+import { dateSay } from "@yj/notes/widget-say";
+import { Bubble, cn, Ieung, ListenIcon } from "@yj/ui";
 import { useMemo, useState } from "react";
 
 const MONTH_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -21,7 +22,7 @@ export function TodayCalendar() {
   const cells = [...Array<null>(first).fill(null), ...Array.from({ length: days }, (_, i) => i + 1)];
 
   // 날짜만 읽는다 — 십일월 이십구 일. (문장으로 만들지 않는다, 주인이 정함)
-  const say = `${readDate(m, picked)}.`;
+  const say = dateSay(m, picked);
   const en = `${MONTH_EN[m - 1]} ${ord(picked)}${picked === today ? " (today)" : ""}`;
   const mood = picked === today ? "yay" : "wink";
 
@@ -106,16 +107,7 @@ export function TodayCalendar() {
       </div>
       <div className="mt-3 flex items-center gap-2">
         <Bubble key={picked} ko={say} en={en} tail="bottom" className="min-w-0 flex-1 after:hidden" aria-live="polite" />
-        {canSpeak && (
-          <button
-            type="button"
-            className="grid size-11 flex-none place-items-center rounded-full border border-line bg-bg text-[1.1rem]"
-            aria-label={`Listen / 들어 보기: ${say}`}
-            onClick={() => speak(say)}
-          >
-            <span aria-hidden="true">🔊</span>
-          </button>
-        )}
+        <ListenIcon text={say} />
       </div>
     </div>
   );

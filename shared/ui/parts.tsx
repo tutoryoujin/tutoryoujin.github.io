@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, useSyncExternalStore, type CSSProperties, type KeyboardEvent, type ReactNode } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore, type ButtonHTMLAttributes, type CSSProperties, type KeyboardEvent, type ReactNode } from "react";
 import { cn } from "./cn";
 import { canSay, nowSpeaking, onSpeech, speak } from "./speech";
 
@@ -86,18 +86,113 @@ export function Btn(props: {
 /** 지금 나는 소리 — 말하는 중 표시용 (#126). 없으면 null */
 export const useSpeaking = () => useSyncExternalStore(onSpeech, nowSpeaking, () => null);
 
+/** 이 글이 지금 소리 나는 중인지 (#163) */
+export const useSaying = (text: string) => useSpeaking()?.text === text;
+
+/** 말하는 중 — 누른 버튼처럼 2px 내려간 채 (#163, 디자인 시스템 Button). 움직임 줄이기면 내려가지 않는다 */
+export const sayingClass = "translate-y-0.5 motion-reduce:translate-y-0";
+
+/** 버튼의 소리가 나는 동안 모서리에 🔊 — 색이 아니라 모양으로 (#126). 버튼에 relative 가 있어야 한다 */
+export function SpeakMark({ text }: { text: string }) {
+  if (!useSaying(text)) return null;
+  return (
+    <span className="absolute top-1 right-1.5 text-[0.9rem] leading-none" aria-hidden="true">
+      🔊
+    </span>
+  );
+}
+
+/**
+ * 누르면 그 글을 소리 내는 버튼 (#163) — 낱말 칸 · 시 줄 · 달 칸처럼 앱마다 모양이 다른 것.
+ * 소리가 나는 동안 눌린 채 + 모서리 🔊 (#126 한국어 블록과 같은 표시), 화면 읽기에는 「Playing」.
+ * 아이콘뿐인 좁은 버튼(🔊 · ⇄)은 mark={false} — 모서리 대신 잉크 테 (ring 이라 버튼의 테 · 크기를 건드리지 않는다).
+ * onClick 은 소리를 낸 뒤 (같은 탭 안에서 동기로 — iOS).
+ * label 은 aria-label — 말하는 중인지(on)를 받아 Playing 도 거기에 넣는다 (안 주면 숨은 글자로)
+ */
+export function SayBtn({
+  text,
+  className,
+  style,
+  onClick,
+  label,
+  mark = true,
+  children,
+  ...rest
+}: {
+  text: string;
+  className?: string;
+  style?: CSSProperties;
+  onClick?: () => void;
+  label?: (on: boolean) => string;
+  mark?: boolean;
+  children: ReactNode;
+} & Pick<ButtonHTMLAttributes<HTMLButtonElement>, "role" | "aria-checked">) {
+  const on = useSaying(text);
+  return (
+    <button
+      type="button"
+      {...rest}
+      aria-label={label?.(on)}
+      className={cn("relative", className, on && sayingClass, on && !mark && "ring-3 ring-ink")}
+      style={style}
+      onClick={() => {
+        speak(text);
+        onClick?.();
+      }}
+    >
+      {children}
+      {on && mark && (
+        <span className="absolute top-1 right-1.5 text-[0.9rem] leading-none" aria-hidden="true">
+          🔊
+        </span>
+      )}
+      {on && !label && <span className="sr-only">Playing / 재생 중</span>}
+    </button>
+  );
+}
+
+/** 둥근 🔊 — 블로그 예문 · 위젯 (#160 · #163). 소리 낼 수 없으면 그리지 않는다 */
+export function ListenIcon({ text, className }: { text: string; className?: string }) {
+  if (!canSay(text)) return null;
+  return (
+    <SayBtn
+      text={text}
+      mark={false}
+      className={cn("grid size-11 flex-none place-items-center rounded-full border border-line bg-bg text-[1.1rem]", className)}
+      label={(on) => `${on ? "Playing / 재생 중" : "Listen / 들어 보기"}: ${text}`}
+    >
+      <span aria-hidden="true">🔊</span>
+    </SayBtn>
+  );
+}
+
 /**
  * 🔊 들어 보기. slow 면 🐢 천천히.
- * 소리가 나는 동안 「Playing」 + 눌린 모양 (좁은 세 칸에도 한 줄) — 소리를 꺼 둔 사람도 보이게 (#126). 소리 낼 수 없으면 그리지 않는다
+ * 소리가 나는 동안 「Playing」 + 눌린 모양 (좁은 세 칸에도 한 줄) — 소리를 꺼 둔 사람도 보이게 (#126). 소리 낼 수 없으면 그리지 않는다.
+ * label 은 쉴 때 글(기본 Listen / 들어 보기). enOnly 면 한국어 줄 없이 — 한국어 이응 앱 (#102)
  */
-export function ListenBtn({ text, slow, variant, className }: { text: string; slow?: boolean; variant?: "ghost"; className?: string }) {
+export function ListenBtn({
+  text,
+  slow,
+  variant,
+  className,
+  label,
+  enOnly,
+}: {
+  text: string;
+  slow?: boolean;
+  variant?: "ghost";
+  className?: string;
+  label?: { en: string; ko?: string };
+  enOnly?: boolean;
+}) {
   const now = useSpeaking();
   if (!canSay(text)) return null;
   const on = now?.text === text && now.slow === !!slow;
-  const [en, ko] = on ? ["Playing", "재생 중"] : slow ? ["Slow", "천천히"] : ["Listen", "들어 보기"];
+  const [en, ko] = on ? ["Playing", "재생 중"] : slow ? ["Slow", "천천히"] : [label?.en ?? "Listen", label?.ko ?? "들어 보기"];
   return (
     <Btn
-      ko={ko}
+      ko={enOnly ? undefined : ko}
       en={`${slow ? "🐢" : "🔊"} ${en}`}
       variant={variant}
       // 말하는 동안은 눌린 채로 — 색이 아니라 모양으로도

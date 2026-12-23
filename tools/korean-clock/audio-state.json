@@ -1,0 +1,1101 @@
+{
+ "1921453331": {
+  "text": "네 시",
+  "say": "네 시",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "89fc0265"
+ },
+ "02f398bcdd": {
+  "text": "일곱 시",
+  "say": "일곱 시",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "0acf9040"
+ },
+ "038fd66cb0": {
+  "text": "열한 시",
+  "say": "열한 시",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "070022e4"
+ },
+ "03ee051312": {
+  "text": "한 시 삼십 분",
+  "say": "한 시 삼십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "938364e5"
+ },
+ "067641885d": {
+  "text": "네 시 오십 분",
+  "say": "네 시 오십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f5af4f7d"
+ },
+ "0912bb3815": {
+  "text": "다섯 시 삼십오 분",
+  "say": "다섯 시 삼십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e3b064a3"
+ },
+ "0afec31cae": {
+  "text": "열두 시 이십오 분",
+  "say": "열두 시 이십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "818bf4dc"
+ },
+ "0fcf9a7082": {
+  "text": "십 분",
+  "say": "십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "bdaa49d8"
+ },
+ "0ff7ac4134": {
+  "text": "두 시 삼십오 분",
+  "say": "두 시 삼십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "76a2e856"
+ },
+ "13cab0804c": {
+  "text": "두 시 십오 분",
+  "say": "두 시 십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "169da591"
+ },
+ "1467b20571": {
+  "text": "세 시 이십 분",
+  "say": "세 시 이십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ed9926f2"
+ },
+ "15ec34b865": {
+  "text": "일 분",
+  "say": "일 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "61414fd9"
+ },
+ "17b9a873ab": {
+  "text": "일곱 시 십오 분",
+  "say": "일곱 시 십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1e5c6fcc"
+ },
+ "1857959f2e": {
+  "text": "열두 시 삼십오 분",
+  "say": "열두 시 삼십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "937f028f"
+ },
+ "1908a2f2ce": {
+  "text": "열두 시 사십 분",
+  "say": "열두 시 사십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "a6685b00"
+ },
+ "1bc95b9b50": {
+  "text": "세 시 삼십 분",
+  "say": "세 시 삼십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "167b9584"
+ },
+ "22723b95c5": {
+  "text": "세 시 이십오 분",
+  "say": "세 시 이십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "a4860b50"
+ },
+ "22ce1e3290": {
+  "text": "네 시 이십 분",
+  "say": "네 시 이십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "10ed7867"
+ },
+ "2527c3b8b2": {
+  "text": "오 분",
+  "say": "오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "289c5e91"
+ },
+ "2abc3237e2": {
+  "text": "열한 시 삼십 분",
+  "say": "열한 시 삼십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "88fab011"
+ },
+ "2bf42adff7": {
+  "text": "열 시",
+  "say": "열 시",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "222ed2f0"
+ },
+ "2c1c384c62": {
+  "text": "여덟 시 삼십오 분",
+  "say": "여덟 시 삼십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f64fe8cd"
+ },
+ "2ee56227c8": {
+  "text": "한 시 오 분",
+  "say": "한 시 오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "48302957"
+ },
+ "3085856c5a": {
+  "text": "다섯 시 오 분",
+  "say": "다섯 시 오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "85053e69"
+ },
+ "31594ea5ec": {
+  "text": "일곱 시 십 분",
+  "say": "일곱 시 십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "96b948d0"
+ },
+ "339a460c6d": {
+  "text": "아홉 시 십오 분",
+  "say": "아홉 시 십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "fc4fedfc"
+ },
+ "35f95378a4": {
+  "text": "열 시 사십 분",
+  "say": "열 시 사십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4d524a1d"
+ },
+ "366882166b": {
+  "text": "아홉 시 십 분",
+  "say": "아홉 시 십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "353c1dff"
+ },
+ "372c5d6a40": {
+  "text": "다섯 시 오십오 분",
+  "say": "다섯 시 오십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "a4b1cb4b"
+ },
+ "37774a3cb5": {
+  "text": "세 시 사십오 분",
+  "say": "세 시 사십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "530548f4"
+ },
+ "378f68cfc5": {
+  "text": "여덟 시 십오 분",
+  "say": "여덟 시 십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "60f8b4b9"
+ },
+ "3ab026820b": {
+  "text": "여섯 시 사십 분",
+  "say": "여섯 시 사십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "55cacd21"
+ },
+ "3bda825711": {
+  "text": "다섯 시 오십 분",
+  "say": "다섯 시 오십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "bd42e90b"
+ },
+ "412eb95c9e": {
+  "text": "여덟 시 사십 분",
+  "say": "여덟 시 사십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ac40e50d"
+ },
+ "435e8cb0db": {
+  "text": "열두 시 오 분",
+  "say": "열두 시 오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "65a650b9"
+ },
+ "4373ae282f": {
+  "text": "열한 시 삼십오 분",
+  "say": "열한 시 삼십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "765aa9be"
+ },
+ "4477766705": {
+  "text": "열 시 십오 분",
+  "say": "열 시 십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3b0de4cc"
+ },
+ "449acd46f6": {
+  "text": "여덟 시 십 분",
+  "say": "여덟 시 십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "71e5c716"
+ },
+ "44fb44cf64": {
+  "text": "열두 시 이십 분",
+  "say": "열두 시 이십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "14b5c531"
+ },
+ "4640135e5c": {
+  "text": "다섯 시 사십오 분",
+  "say": "다섯 시 사십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b2ae0e44"
+ },
+ "4679718e22": {
+  "text": "열두 시 십 분",
+  "say": "열두 시 십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "31263448"
+ },
+ "47f0d2a661": {
+  "text": "열 시 삼십오 분",
+  "say": "열 시 삼십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "52218014"
+ },
+ "48c9ae9a78": {
+  "text": "사십 분",
+  "say": "사십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "13afa34b"
+ },
+ "49123ba3be": {
+  "text": "네 시 이십오 분",
+  "say": "네 시 이십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "98eef028"
+ },
+ "4d8c4ce705": {
+  "text": "한 시 십 분",
+  "say": "한 시 십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d7d4c763"
+ },
+ "50d6d1a05b": {
+  "text": "여덟 시 사십오 분",
+  "say": "여덟 시 사십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "382d9fd1"
+ },
+ "539bf20616": {
+  "text": "두 시 삼십 분",
+  "say": "두 시 삼십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e8e4d924"
+ },
+ "54d2ac81db": {
+  "text": "열 시 이십오 분",
+  "say": "열 시 이십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "7e3736a3"
+ },
+ "5561db0026": {
+  "text": "세 시 삼십오 분",
+  "say": "세 시 삼십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "7d070c07"
+ },
+ "569a74cde0": {
+  "text": "여덟 시 이십 분",
+  "say": "여덟 시 이십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "cc9a6cf2"
+ },
+ "57bdf4fe02": {
+  "text": "다섯 시 이십 분",
+  "say": "다섯 시 이십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "bef4dd77"
+ },
+ "587d70bdc4": {
+  "text": "여섯 시 십오 분",
+  "say": "여섯 시 십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e23c5c5c"
+ },
+ "5b3cc98dc8": {
+  "text": "두 시 사십오 분",
+  "say": "두 시 사십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2ea89605"
+ },
+ "5b541e94d2": {
+  "text": "여섯 시 오십 분",
+  "say": "여섯 시 오십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "5fa5a29a"
+ },
+ "5d2f171981": {
+  "text": "열한 시 오 분",
+  "say": "열한 시 오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9fec4f60"
+ },
+ "60ce2523ba": {
+  "text": "사십오 분",
+  "say": "사십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e9ff58d7"
+ },
+ "6199b423a9": {
+  "text": "한 시 십오 분",
+  "say": "한 시 십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "64730187"
+ },
+ "6398a59999": {
+  "text": "여덟 시 오 분",
+  "say": "여덟 시 오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d0b9cc05"
+ },
+ "64962c43b5": {
+  "text": "열 시 오십오 분",
+  "say": "열 시 오십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2e510dda"
+ },
+ "65a19a0255": {
+  "text": "오십오 분",
+  "say": "오십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "cf0cbf82"
+ },
+ "662a7dcd62": {
+  "text": "여섯 시",
+  "say": "여섯 시",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "6d33d062"
+ },
+ "66d31330a9": {
+  "text": "아홉 시 오십 분",
+  "say": "아홉 시 오십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "52949e1e"
+ },
+ "67e45f6559": {
+  "text": "열두 시",
+  "say": "열두 시",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d8ab9485"
+ },
+ "695d6e1748": {
+  "text": "열한 시 십오 분",
+  "say": "열한 시 십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "8f5f868e"
+ },
+ "70022d052d": {
+  "text": "한 시 사십 분",
+  "say": "한 시 사십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b475b8bf"
+ },
+ "7154c2fd1a": {
+  "text": "여섯 시 십 분",
+  "say": "여섯 시 십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b53b4162"
+ },
+ "72c4ec30d4": {
+  "text": "오십 분",
+  "say": "오십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c465e8c8"
+ },
+ "758d3685e5": {
+  "text": "열 시 십 분",
+  "say": "열 시 십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d7a1daea"
+ },
+ "75d14d3ca1": {
+  "text": "일곱 시 삼십 분",
+  "say": "일곱 시 삼십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d7486340"
+ },
+ "780bc19e76": {
+  "text": "열 시 삼십 분",
+  "say": "열 시 삼십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "8f5a35f0"
+ },
+ "7951907817": {
+  "text": "다섯 시",
+  "say": "다섯 시",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9cbe60a7"
+ },
+ "795f50652a": {
+  "text": "네 시 삼십오 분",
+  "say": "네 시 삼십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f14f87af"
+ },
+ "7a2ca3f520": {
+  "text": "다섯 시 이십오 분",
+  "say": "다섯 시 이십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "62af1dc0"
+ },
+ "7c795eaf44": {
+  "text": "두 시 이십 분",
+  "say": "두 시 이십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ad25d09f"
+ },
+ "7cec6cd351": {
+  "text": "네 시 오십오 분",
+  "say": "네 시 오십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "90b3a518"
+ },
+ "7f3f43c522": {
+  "text": "여덟 시 오십오 분",
+  "say": "여덟 시 오십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "53971ecd"
+ },
+ "7fee0d8aaf": {
+  "text": "다섯 시 십 분",
+  "say": "다섯 시 십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "37091ad0"
+ },
+ "8553a7fb64": {
+  "text": "열한 시 사십오 분",
+  "say": "열한 시 사십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e60477f6"
+ },
+ "86ffeeb130": {
+  "text": "이십 분",
+  "say": "이십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "620fd270"
+ },
+ "89dc6ea346": {
+  "text": "네 시 삼십 분",
+  "say": "네 시 삼십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f4e531d0"
+ },
+ "8bad61782f": {
+  "text": "다섯 시 십오 분",
+  "say": "다섯 시 십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "fdfe3bad"
+ },
+ "8bba43e8ef": {
+  "text": "두 시 오 분",
+  "say": "두 시 오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "02684657"
+ },
+ "8d40fcbfdb": {
+  "text": "네 시 사십오 분",
+  "say": "네 시 사십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "6b114252"
+ },
+ "8f1354d03e": {
+  "text": "세 시 오십 분",
+  "say": "세 시 오십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "a0b5cc81"
+ },
+ "8fd14cacbc": {
+  "text": "아홉 시 오 분",
+  "say": "아홉 시 오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "97ad4445"
+ },
+ "915d9936b7": {
+  "text": "열두 시 사십오 분",
+  "say": "열두 시 사십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f5a1ea81"
+ },
+ "92dd57e205": {
+  "text": "여덟 시 삼십 분",
+  "say": "여덟 시 삼십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "0d2bf144"
+ },
+ "93c240becb": {
+  "text": "아홉 시 사십오 분",
+  "say": "아홉 시 사십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "0d031e8b"
+ },
+ "941c791df5": {
+  "text": "두 시 오십 분",
+  "say": "두 시 오십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "a18914f0"
+ },
+ "9425b90764": {
+  "text": "이 분",
+  "say": "이 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "41ae2ff2"
+ },
+ "963fb29ba3": {
+  "text": "이십오 분",
+  "say": "이십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "93bfa7f2"
+ },
+ "979f7d4d76": {
+  "text": "아홉 시 이십 분",
+  "say": "아홉 시 이십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "5b13df55"
+ },
+ "98b611d9e5": {
+  "text": "일곱 시 오십오 분",
+  "say": "일곱 시 오십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "451ad05f"
+ },
+ "99bef232c7": {
+  "text": "열 시 오십 분",
+  "say": "열 시 오십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "677e5f09"
+ },
+ "9a33a41c54": {
+  "text": "아홉 시 삼십오 분",
+  "say": "아홉 시 삼십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "be7b6eca"
+ },
+ "9eefdd0f43": {
+  "text": "열한 시 오십 분",
+  "say": "열한 시 오십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "284e38cf"
+ },
+ "9f599534b7": {
+  "text": "아홉 시 삼십 분",
+  "say": "아홉 시 삼십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e4d3ddf0"
+ },
+ "a2723f06dc": {
+  "text": "여섯 시 오 분",
+  "say": "여섯 시 오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "115b693a"
+ },
+ "a346defced": {
+  "text": "일곱 시 오십 분",
+  "say": "일곱 시 오십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9c4c4850"
+ },
+ "a46b70c390": {
+  "text": "여덟 시 오십 분",
+  "say": "여덟 시 오십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "cd4224e1"
+ },
+ "a4764dedb7": {
+  "text": "열한 시 이십 분",
+  "say": "열한 시 이십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "6ee613f7"
+ },
+ "a599bc4b69": {
+  "text": "한 시",
+  "say": "한 시",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "cb9e62e7"
+ },
+ "a7c246d88c": {
+  "text": "일곱 시 사십오 분",
+  "say": "일곱 시 사십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "bc92cd2a"
+ },
+ "a7ead44dc6": {
+  "text": "한 시 오십오 분",
+  "say": "한 시 오십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "a3703846"
+ },
+ "a846ce84f6": {
+  "text": "세 시 오십오 분",
+  "say": "세 시 오십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "55bcfeb2"
+ },
+ "a893cc270b": {
+  "text": "일곱 시 오 분",
+  "say": "일곱 시 오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "62945897"
+ },
+ "a92f34d261": {
+  "text": "세 시 사십 분",
+  "say": "세 시 사십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2efcc15b"
+ },
+ "aac0a559da": {
+  "text": "삼십 분",
+  "say": "삼십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "8383827a"
+ },
+ "ab632c7608": {
+  "text": "삼십오 분",
+  "say": "삼십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "717027cf"
+ },
+ "b161346502": {
+  "text": "네 시 오 분",
+  "say": "네 시 오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c10c315d"
+ },
+ "b1766d3144": {
+  "text": "아홉 시 사십 분",
+  "say": "아홉 시 사십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b3aaf5da"
+ },
+ "b27291e855": {
+  "text": "다섯 시 사십 분",
+  "say": "다섯 시 사십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "24f4a480"
+ },
+ "b339448127": {
+  "text": "아홉 시 오십오 분",
+  "say": "아홉 시 오십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "0d1da7b6"
+ },
+ "b348e67b26": {
+  "text": "열한 시 오십오 분",
+  "say": "열한 시 오십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b65244a5"
+ },
+ "b3e5ac03bc": {
+  "text": "한 시 삼십오 분",
+  "say": "한 시 삼십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9aa0317a"
+ },
+ "b47b1e5b08": {
+  "text": "두 시 사십 분",
+  "say": "두 시 사십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b1f3e388"
+ },
+ "b4edaa8c68": {
+  "text": "세 시",
+  "say": "세 시",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "66bba448"
+ },
+ "b70c47af36": {
+  "text": "한 시 오십 분",
+  "say": "한 시 오십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1003c29d"
+ },
+ "b80132a84c": {
+  "text": "네 시 사십 분",
+  "say": "네 시 사십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "5d056fe9"
+ },
+ "ba414bc697": {
+  "text": "아홉 시 이십오 분",
+  "say": "아홉 시 이십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2fdd1940"
+ },
+ "bb1ec4b714": {
+  "text": "열두 시 십오 분",
+  "say": "열두 시 십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "071ab6fb"
+ },
+ "bdd0fd696c": {
+  "text": "여섯 시 오십오 분",
+  "say": "여섯 시 오십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3dd2a8c4"
+ },
+ "c00b5a2221": {
+  "text": "여섯 시 삼십오 분",
+  "say": "여섯 시 삼십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b312f023"
+ },
+ "c18e61d66a": {
+  "text": "열두 시 오십오 분",
+  "say": "열두 시 오십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "176f65d7"
+ },
+ "c1eea7615b": {
+  "text": "여덟 시",
+  "say": "여덟 시",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "fa729c6f"
+ },
+ "c6e34c12df": {
+  "text": "여섯 시 이십 분",
+  "say": "여섯 시 이십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e8d806b3"
+ },
+ "ce6699814f": {
+  "text": "여섯 시 삼십 분",
+  "say": "여섯 시 삼십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "84a940eb"
+ },
+ "cfd2dfe65d": {
+  "text": "십오 분",
+  "say": "십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9e456098"
+ },
+ "d0ddbcac56": {
+  "text": "한 시 이십 분",
+  "say": "한 시 이십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "09e91b09"
+ },
+ "d21979d3de": {
+  "text": "여섯 시 이십오 분",
+  "say": "여섯 시 이십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "bfc684b0"
+ },
+ "d3d22ceeec": {
+  "text": "열두 시 삼십 분",
+  "say": "열두 시 삼십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2bdbf5b5"
+ },
+ "d3ddb1d286": {
+  "text": "두 시 오십오 분",
+  "say": "두 시 오십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9e5f3123"
+ },
+ "d499ab148a": {
+  "text": "세 시 십오 분",
+  "say": "세 시 십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f77d1980"
+ },
+ "d9c014ad0b": {
+  "text": "세 시 오 분",
+  "say": "세 시 오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e294cd80"
+ },
+ "dd8fba1b2f": {
+  "text": "네 시 십오 분",
+  "say": "네 시 십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "18e4e984"
+ },
+ "df5f429e2f": {
+  "text": "열한 시 사십 분",
+  "say": "열한 시 사십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "17fd65ed"
+ },
+ "e094c3e15c": {
+  "text": "한 시 이십오 분",
+  "say": "한 시 이십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "a805d967"
+ },
+ "e13f707675": {
+  "text": "다섯 시 삼십 분",
+  "say": "다섯 시 삼십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1ec8c5a5"
+ },
+ "e53691d440": {
+  "text": "열 시 이십 분",
+  "say": "열 시 이십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "6c6cef03"
+ },
+ "e6989a5c86": {
+  "text": "일곱 시 이십오 분",
+  "say": "일곱 시 이십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "77909188"
+ },
+ "e8bb565c03": {
+  "text": "여섯 시 사십오 분",
+  "say": "여섯 시 사십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2d277713"
+ },
+ "e9ede22289": {
+  "text": "열한 시 이십오 분",
+  "say": "열한 시 이십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f31fbd8f"
+ },
+ "ecd7c8eff2": {
+  "text": "일곱 시 삼십오 분",
+  "say": "일곱 시 삼십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "da706ade"
+ },
+ "ece3112799": {
+  "text": "세 시 십 분",
+  "say": "세 시 십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e43587a0"
+ },
+ "ee63849683": {
+  "text": "열 시 사십오 분",
+  "say": "열 시 사십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "13b47aec"
+ },
+ "f1266fe248": {
+  "text": "한 시 사십오 분",
+  "say": "한 시 사십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e49b23f5"
+ },
+ "f15853789e": {
+  "text": "네 시 십 분",
+  "say": "네 시 십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "08c109a0"
+ },
+ "f1c0fe83ac": {
+  "text": "여덟 시 이십오 분",
+  "say": "여덟 시 이십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "423ccef1"
+ },
+ "f3c16c988d": {
+  "text": "아홉 시",
+  "say": "아홉 시",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "114f013b"
+ },
+ "f3e2df5475": {
+  "text": "열두 시 오십 분",
+  "say": "열두 시 오십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4eb150a6"
+ },
+ "f6666a0693": {
+  "text": "일곱 시 이십 분",
+  "say": "일곱 시 이십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d73172a9"
+ },
+ "fa75e720c3": {
+  "text": "열한 시 십 분",
+  "say": "열한 시 십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "cb5f1cf1"
+ },
+ "fab6daf1cc": {
+  "text": "두 시 십 분",
+  "say": "두 시 십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "cd14f68c"
+ },
+ "fab8e64653": {
+  "text": "일곱 시 사십 분",
+  "say": "일곱 시 사십 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2de5016f"
+ },
+ "fb4ff4657c": {
+  "text": "두 시 이십오 분",
+  "say": "두 시 이십오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "045dfad2"
+ },
+ "ff23af3ea8": {
+  "text": "두 시",
+  "say": "두 시",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f649f5dd"
+ },
+ "ff3575bb74": {
+  "text": "열 시 오 분",
+  "say": "열 시 오 분",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e1e3ddce"
+ }
+}

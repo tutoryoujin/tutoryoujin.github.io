@@ -1,4 +1,18 @@
 {
+ "3744373375": {
+  "text": "삼월 구 일.",
+  "say": "삼월 구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "dc2ff2e6"
+ },
+ "3897384314": {
+  "text": "구월 십육 일.",
+  "say": "구월 십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b4947947"
+ },
  "3909088151": {
   "text": "세 시 반이에요.",
   "say": "세 시 반이에요.",
@@ -6,12 +20,117 @@
   "src": "tts",
   "h": "3d02768f"
  },
+ "00388c7d60": {
+  "text": "십이월 십삼 일.",
+  "say": "십이월 십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "030e236e"
+ },
+ "00ace2c5b1": {
+  "text": "이월 일 일.",
+  "say": "이월 일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c844e62c"
+ },
+ "01140e7f1f": {
+  "text": "오월 이 일.",
+  "say": "오월 이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4bee9efd"
+ },
  "0126a6d9a2": {
   "text": "우리 궁합이 잘 맞아요.",
   "say": "우리 궁합이 잘 맞아요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "77c1afe8"
+ },
+ "025237d937": {
+  "text": "유월 이십구 일.",
+  "say": "유월 이십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "91303561"
+ },
+ "02596396d6": {
+  "text": "시월 삼십일 일.",
+  "say": "시월 삼십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "a7874782"
+ },
+ "025b343b54": {
+  "text": "저는 돼지띠예요.",
+  "say": "저는 돼지띠예요.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4fb86f10"
+ },
+ "043e904351": {
+  "text": "오월 이십사 일.",
+  "say": "오월 이십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "5b63debf"
+ },
+ "0642fb2830": {
+  "text": "십일월 십팔 일.",
+  "say": "십일월 십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "32e167d6"
+ },
+ "068249c467": {
+  "text": "오월 삼 일.",
+  "say": "오월 삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "fe9be97f"
+ },
+ "06ee619ca7": {
+  "text": "삼월 이십팔 일.",
+  "say": "삼월 이십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9e04d6eb"
+ },
+ "0820f61810": {
+  "text": "칠월 십 일.",
+  "say": "칠월 십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "92a7b4d0"
+ },
+ "085e732b97": {
+  "text": "사월 일 일.",
+  "say": "사월 일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "52b5aaf9"
+ },
+ "089ece2baf": {
+  "text": "사월 십 일.",
+  "say": "사월 십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "33ec99bd"
+ },
+ "08d9e34cd1": {
+  "text": "이월 이십삼 일.",
+  "say": "이월 이십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1ff4f6ef"
+ },
+ "093ccb6ae3": {
+  "text": "팔월 칠 일.",
+  "say": "팔월 칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3c3093fe"
  },
  "0973996f01": {
   "text": "몇 살이야?",
@@ -34,6 +153,20 @@
   "src": "tts",
   "h": "c4b3bf29"
  },
+ "0a72338455": {
+  "text": "유월 이십삼 일.",
+  "say": "유월 이십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "be91c823"
+ },
+ "0a7d1856a2": {
+  "text": "십이월 팔 일.",
+  "say": "십이월 팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f1e3ef37"
+ },
  "0ba96be225": {
   "text": "진지 드셨어요?",
   "say": "진지 드셨어요?",
@@ -55,12 +188,33 @@
   "src": "tts",
   "h": "c7be93bf"
  },
+ "0dfcc174a1": {
+  "text": "오월 십구 일.",
+  "say": "오월 십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "587a21b2"
+ },
+ "0e48ee01cc": {
+  "text": "오월 십이 일.",
+  "say": "오월 십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "30f8db5a"
+ },
  "0e839bdbeb": {
   "text": "오전 아홉 시예요.",
   "say": "오전 아홉 시예요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "d2652f82"
+ },
+ "0f09383d5e": {
+  "text": "시월 칠 일.",
+  "say": "시월 칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "470f574d"
  },
  "0f44f2566d": {
   "text": "감사합니다. 선생님도 새해 복 많이 받으세요.",
@@ -83,6 +237,34 @@
   "src": "tts",
   "h": "0d1183d5"
  },
+ "10b748efd5": {
+  "text": "유월 십일 일.",
+  "say": "유월 십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "0dae4566"
+ },
+ "1177adbbbf": {
+  "text": "이월 칠 일.",
+  "say": "이월 칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e6180f5a"
+ },
+ "119d9622db": {
+  "text": "팔월 구 일.",
+  "say": "팔월 구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "85ad5e74"
+ },
+ "12a33a4011": {
+  "text": "시월 삼십 일.",
+  "say": "시월 삼십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "aa4bae5f"
+ },
  "12b6ca2c1a": {
   "text": "나이 먹기 싫어서 떡국 안 먹을래!",
   "say": "나이 먹기 싫어서 떡국 안 먹을래!",
@@ -90,12 +272,110 @@
   "src": "tts",
   "h": "15394d81"
  },
+ "1465668fc9": {
+  "text": "십이월 이십칠 일.",
+  "say": "십이월 이십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "91a6d9d9"
+ },
+ "14b17f45da": {
+  "text": "십이월 칠 일.",
+  "say": "십이월 칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "6be0d8fa"
+ },
+ "152b00e533": {
+  "text": "팔월 이십삼 일.",
+  "say": "팔월 이십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "644d2f7f"
+ },
+ "158d38e9aa": {
+  "text": "유월 삼십 일.",
+  "say": "유월 삼십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b86d5cb5"
+ },
+ "160ea1f640": {
+  "text": "시월 십팔 일.",
+  "say": "시월 십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "fcfc3975"
+ },
  "1680cf94ac": {
   "text": "즐거운 하루 되세요",
   "say": "즐거운 하루 되세요",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "46db207b"
+ },
+ "1690c292f3": {
+  "text": "십일월 십 일.",
+  "say": "십일월 십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4ef47993"
+ },
+ "16d4de6b18": {
+  "text": "시월 이십일 일.",
+  "say": "시월 이십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "49140f6b"
+ },
+ "178f3533b0": {
+  "text": "팔월 십팔 일.",
+  "say": "팔월 십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f6b4d688"
+ },
+ "19da909d87": {
+  "text": "오월 십일 일.",
+  "say": "오월 십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "7a8d91a8"
+ },
+ "19fa4b8bc5": {
+  "text": "십이월 육 일.",
+  "say": "십이월 육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "6f65b017"
+ },
+ "1ab93c02a6": {
+  "text": "유월 사 일.",
+  "say": "유월 사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "291437e7"
+ },
+ "1b2b579ac9": {
+  "text": "팔월 이십 일.",
+  "say": "팔월 이십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b5d5566c"
+ },
+ "1bed27e13c": {
+  "text": "십일월 십사 일.",
+  "say": "십일월 십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c496ebbb"
+ },
+ "1c2cefcdc1": {
+  "text": "일월 삼십 일.",
+  "say": "일월 삼십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "68911f12"
  },
  "1c51272e3d": {
   "text": "즐거운 휴가 보내세요",
@@ -111,12 +391,68 @@
   "src": "tts",
   "h": "85997a9f"
  },
+ "1e3107087f": {
+  "text": "구월 십팔 일.",
+  "say": "구월 십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "779a2cfe"
+ },
+ "1eae704977": {
+  "text": "일월 십오 일.",
+  "say": "일월 십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d2315c6f"
+ },
+ "1f726abd1f": {
+  "text": "사월 이십 일.",
+  "say": "사월 이십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "fb477d55"
+ },
+ "1f730bdb8e": {
+  "text": "삼월 이십구 일.",
+  "say": "삼월 이십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3d669dca"
+ },
+ "200d96c990": {
+  "text": "십일월 삼십 일.",
+  "say": "십일월 삼십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "6435b380"
+ },
+ "20d0b858d2": {
+  "text": "사월 이십이 일.",
+  "say": "사월 이십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "cbdf9f5c"
+ },
+ "20e5863da4": {
+  "text": "시월 구 일.",
+  "say": "시월 구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "874dbc9d"
+ },
  "22533934c2": {
   "text": "나이가 어떻게 되세요?",
   "say": "나이가 어떻게 되세요?",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "d49778b0"
+ },
+ "22ab43e1a3": {
+  "text": "십일월 삼 일.",
+  "say": "십일월 삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "616bc51b"
  },
  "23583f6cb1": {
   "text": "설 잘 보내세요",
@@ -125,6 +461,62 @@
   "src": "tts",
   "h": "991dd425"
  },
+ "23e991c363": {
+  "text": "일월 삼십일 일.",
+  "say": "일월 삼십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3117395a"
+ },
+ "243f657218": {
+  "text": "저는 소띠예요.",
+  "say": "저는 소띠예요.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ef5eff37"
+ },
+ "255b255674": {
+  "text": "유월 이십이 일.",
+  "say": "유월 이십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "6069285b"
+ },
+ "2589e06f07": {
+  "text": "시월 이십칠 일.",
+  "say": "시월 이십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "25d95a52"
+ },
+ "259cd98c47": {
+  "text": "구월 이십 일.",
+  "say": "구월 이십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "41006afe"
+ },
+ "25f2afcd6a": {
+  "text": "구월 십이 일.",
+  "say": "구월 십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "6e53cf13"
+ },
+ "26b8d7cfd7": {
+  "text": "구월 십칠 일.",
+  "say": "구월 십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "bbc51c73"
+ },
+ "26dfb636dd": {
+  "text": "사월 구 일.",
+  "say": "사월 구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "63c3a4c7"
+ },
  "27192d441d": {
   "text": "고마워.",
   "say": "고마워.",
@@ -132,12 +524,68 @@
   "src": "tts",
   "h": "96ba67b5"
  },
+ "272aeb0cca": {
+  "text": "이월 십이 일.",
+  "say": "이월 십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e191ea0b"
+ },
  "27f8e12b46": {
   "text": "내일 무슨 요일이에요?",
   "say": "내일 무슨 요일이에요?",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "b3ac0ca7"
+ },
+ "289fa9909b": {
+  "text": "구월 십일 일.",
+  "say": "구월 십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "a1394b00"
+ },
+ "295b721d09": {
+  "text": "이월 십일 일.",
+  "say": "이월 십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "86ca43f8"
+ },
+ "295ea593ab": {
+  "text": "십이월 오 일.",
+  "say": "십이월 오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "71affac1"
+ },
+ "2a0afb28f4": {
+  "text": "사월 육 일.",
+  "say": "사월 육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e085d927"
+ },
+ "2a1a342c73": {
+  "text": "삼월 십삼 일.",
+  "say": "삼월 십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "17dc08bb"
+ },
+ "2aae5aafab": {
+  "text": "팔월 사 일.",
+  "say": "팔월 사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "5799141d"
+ },
+ "2b03f35ef0": {
+  "text": "사월 칠 일.",
+  "say": "사월 칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3eb102f3"
  },
  "2b80b01433": {
   "text": "누나는 저보다 세 살 많아요.",
@@ -153,12 +601,40 @@
   "src": "tts",
   "h": "f7ff2dd1"
  },
+ "2ba46ede88": {
+  "text": "이월 이십구 일.",
+  "say": "이월 이십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "752a1baa"
+ },
  "2bfebe86f5": {
   "text": "구팔 년생이에요.",
   "say": "구팔 년생이에요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "8d586667"
+ },
+ "2c59d92d76": {
+  "text": "유월 이십일 일.",
+  "say": "유월 이십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ad877241"
+ },
+ "2c8d939c75": {
+  "text": "팔월 팔 일.",
+  "say": "팔월 팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c312cb86"
+ },
+ "2ca3e205ed": {
+  "text": "오월 팔 일.",
+  "say": "오월 팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1996ce07"
  },
  "2ca97685e6": {
   "text": "어디 가세요?",
@@ -167,12 +643,82 @@
   "src": "tts",
   "h": "074809ac"
  },
+ "2cf97edf70": {
+  "text": "십일월 십구 일.",
+  "say": "십일월 십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2010247b"
+ },
+ "2d6d82f825": {
+  "text": "시월 십삼 일.",
+  "say": "시월 십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3fc6efcc"
+ },
+ "2e2e1aef3d": {
+  "text": "십이월 이 일.",
+  "say": "십이월 이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "48e904bb"
+ },
+ "2e53be027d": {
+  "text": "삼월 이십삼 일.",
+  "say": "삼월 이십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ddbcf093"
+ },
+ "2e56c03c7d": {
+  "text": "삼월 일 일.",
+  "say": "삼월 일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "6b8fa35e"
+ },
+ "2f3851dfe9": {
+  "text": "구월 이십사 일.",
+  "say": "구월 이십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9e0e391d"
+ },
+ "2f3f8964f8": {
+  "text": "팔월 십육 일.",
+  "say": "팔월 십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b1a85fb9"
+ },
  "304f9b0346": {
   "text": "가족들과 즐거운 크리스마스 보내세요.",
   "say": "가족들과 즐거운 크리스마스 보내세요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "58e52fa4"
+ },
+ "30676d8b08": {
+  "text": "삼월 이십일 일.",
+  "say": "삼월 이십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4fdb8647"
+ },
+ "30a582066e": {
+  "text": "유월 십칠 일.",
+  "say": "유월 십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b26a8ba9"
+ },
+ "31da9101be": {
+  "text": "이월 십 일.",
+  "say": "이월 십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "fe757da2"
  },
  "32078de3df": {
   "text": "동생이 두 명 있어요.",
@@ -202,6 +748,34 @@
   "src": "tts",
   "h": "8618c7ce"
  },
+ "33f3163851": {
+  "text": "저는 토끼띠예요.",
+  "say": "저는 토끼띠예요.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4e66d736"
+ },
+ "341dae03ab": {
+  "text": "팔월 이십일 일.",
+  "say": "팔월 이십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "88144424"
+ },
+ "359164849c": {
+  "text": "오월 십칠 일.",
+  "say": "오월 십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e41fad03"
+ },
+ "35b684f28b": {
+  "text": "구월 삼 일.",
+  "say": "구월 삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "7d7aac8a"
+ },
  "35f4c10163": {
   "text": "즐거운 크리스마스 보내세요",
   "say": "즐거운 크리스마스 보내세요",
@@ -209,12 +783,61 @@
   "src": "tts",
   "h": "c96c9f1d"
  },
+ "36db8da83e": {
+  "text": "구월 이십구 일.",
+  "say": "구월 이십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "7f78f378"
+ },
+ "3775bd2d3d": {
+  "text": "시월 이십구 일.",
+  "say": "시월 이십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "498c4194"
+ },
  "378a4dee21": {
   "text": "금요일이에요.",
   "say": "금요일이에요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "4734a0a4"
+ },
+ "3841fae95d": {
+  "text": "십일월 이십이 일.",
+  "say": "십일월 이십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "732d26e9"
+ },
+ "391e3ce3fc": {
+  "text": "삼월 이 일.",
+  "say": "삼월 이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "89d2fa71"
+ },
+ "3953a8d570": {
+  "text": "칠월 이십팔 일.",
+  "say": "칠월 이십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4117bab9"
+ },
+ "396d92f729": {
+  "text": "십일월 이십오 일.",
+  "say": "십일월 이십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d52b0179"
+ },
+ "3971618b39": {
+  "text": "일월 이십삼 일.",
+  "say": "일월 이십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "10d25270"
  },
  "39f5133592": {
   "text": "이천 년생이에요.",
@@ -230,12 +853,173 @@
   "src": "tts",
   "h": "34ce555c"
  },
+ "3b4becd84d": {
+  "text": "십일월 십이 일.",
+  "say": "십일월 십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "7b9dce26"
+ },
+ "3bdea0b402": {
+  "text": "유월 육 일.",
+  "say": "유월 육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3ec56821"
+ },
+ "3caf423fbd": {
+  "text": "이월 이십오 일.",
+  "say": "이월 이십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "54522fd2"
+ },
+ "3cd7731b9b": {
+  "text": "일월 오 일.",
+  "say": "일월 오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f10bd075"
+ },
+ "3dc28bc790": {
+  "text": "일월 육 일.",
+  "say": "일월 육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "23d10fc3"
+ },
+ "3de318a20f": {
+  "text": "팔월 삼십일 일.",
+  "say": "팔월 삼십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "31f8fcae"
+ },
+ "3e55559c88": {
+  "text": "사월 이십칠 일.",
+  "say": "사월 이십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ae490643"
+ },
+ "3f0b288643": {
+  "text": "이월 이십사 일.",
+  "say": "이월 이십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c7c2bd03"
+ },
+ "3f0df79473": {
+  "text": "오월 삼십 일.",
+  "say": "오월 삼십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4912f246"
+ },
+ "3f18748847": {
+  "text": "칠월 십칠 일.",
+  "say": "칠월 십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c509d4ee"
+ },
+ "3fa91a79d4": {
+  "text": "십일월 육 일.",
+  "say": "십일월 육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "cdfba57f"
+ },
+ "3ff8f4c705": {
+  "text": "삼월 십 일.",
+  "say": "삼월 십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "cd681939"
+ },
+ "406eae0252": {
+  "text": "시월 육 일.",
+  "say": "시월 육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "723e376c"
+ },
+ "408072e7bc": {
+  "text": "칠월 이십육 일.",
+  "say": "칠월 이십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "184e9b98"
+ },
  "409d770d50": {
   "text": "크리스마스에 뭐 해요?",
   "say": "크리스마스에 뭐 해요?",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "1b07f648"
+ },
+ "40b3951bea": {
+  "text": "일월 이십육 일.",
+  "say": "일월 이십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "dc736271"
+ },
+ "40c3642985": {
+  "text": "팔월 이십육 일.",
+  "say": "팔월 이십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "714dacac"
+ },
+ "40dd77fd52": {
+  "text": "십일월 이십칠 일.",
+  "say": "십일월 이십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "25dd21f5"
+ },
+ "413acc6c06": {
+  "text": "사월 십칠 일.",
+  "say": "사월 십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "6c0f36c0"
+ },
+ "41ec2b68cd": {
+  "text": "시월 십이 일.",
+  "say": "시월 십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b67cbd6b"
+ },
+ "431d51dac0": {
+  "text": "사월 십오 일.",
+  "say": "사월 십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "428c5c07"
+ },
+ "43afa315e3": {
+  "text": "팔월 십구 일.",
+  "say": "팔월 십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1c0ebeea"
+ },
+ "43dad3e4e9": {
+  "text": "이월 이십육 일.",
+  "say": "이월 이십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1f2f4b31"
+ },
+ "4429517167": {
+  "text": "구월 이십삼 일.",
+  "say": "구월 이십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e31933d0"
  },
  "444a33b121": {
   "text": "수능 대박!",
@@ -244,12 +1028,61 @@
   "src": "tts",
   "h": "0087c06b"
  },
+ "4647199b83": {
+  "text": "팔월 육 일.",
+  "say": "팔월 육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d337217f"
+ },
+ "470b30d698": {
+  "text": "사월 오 일.",
+  "say": "사월 오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "960cc3af"
+ },
  "491f78a64b": {
   "text": "고마워요. 민수 씨도요!",
   "say": "고마워요. 민수 씨도요!",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "44809e0e"
+ },
+ "4988b034b4": {
+  "text": "삼월 삼 일.",
+  "say": "삼월 삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2502862d"
+ },
+ "49a55c366f": {
+  "text": "칠월 이 일.",
+  "say": "칠월 이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2997182e"
+ },
+ "49ebab55fc": {
+  "text": "유월 구 일.",
+  "say": "유월 구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1b4df7dc"
+ },
+ "4a78046701": {
+  "text": "십이월 이십삼 일.",
+  "say": "십이월 이십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ea27e32f"
+ },
+ "4aa281596f": {
+  "text": "팔월 이십칠 일.",
+  "say": "팔월 이십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "5f861941"
  },
  "4b1bfb2e15": {
   "text": "네, 잘 보냈어요. 가족들이랑 떡국 먹었어요.",
@@ -258,12 +1091,26 @@
   "src": "tts",
   "h": "10246704"
  },
+ "4b671055d0": {
+  "text": "일월 이십일 일.",
+  "say": "일월 이십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "bf9c8955"
+ },
  "4b6f7269ad": {
   "text": "떡국 두 그릇 먹으면 두 살 먹어요?",
   "say": "떡국 두 그릇 먹으면 두 살 먹어요?",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "83327036"
+ },
+ "4c312822c2": {
+  "text": "일월 이십오 일.",
+  "say": "일월 이십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ebcd6e68"
  },
  "4c5523cd67": {
   "text": "새해 복 많이 받아!",
@@ -272,12 +1119,47 @@
   "src": "tts",
   "h": "44d7bd61"
  },
+ "4ca04c8449": {
+  "text": "십일월 십칠 일.",
+  "say": "십일월 십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1304a528"
+ },
+ "4d458df0a2": {
+  "text": "팔월 일 일.",
+  "say": "팔월 일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9848640f"
+ },
+ "4d8a1ed418": {
+  "text": "칠월 이십오 일.",
+  "say": "칠월 이십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3d493252"
+ },
  "4dc1780897": {
   "text": "영어 듣기 시간에는 비행기가 안 떠요.",
   "say": "영어 듣기 시간에는 비행기가 안 떠요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "9e3371ff"
+ },
+ "4de567fbad": {
+  "text": "구월 이 일.",
+  "say": "구월 이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "77848ee0"
+ },
+ "4e09cc188c": {
+  "text": "구월 이십일 일.",
+  "say": "구월 이십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "39d88fa0"
  },
  "4e6261e6bd": {
   "text": "밥 먹었어?",
@@ -286,6 +1168,13 @@
   "src": "tts",
   "h": "e380dc13"
  },
+ "4ec0d9a73f": {
+  "text": "십이월 십 일.",
+  "say": "십이월 십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9ad695b8"
+ },
  "4ec67f0607": {
   "text": "너도! 새해 복 많이 받아.",
   "say": "너도! 새해 복 많이 받아.",
@@ -293,12 +1182,47 @@
   "src": "tts",
   "h": "c95c1a6b"
  },
+ "4ecb575d97": {
+  "text": "삼월 이십이 일.",
+  "say": "삼월 이십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1b79aca5"
+ },
+ "4ee87e5c64": {
+  "text": "오월 십팔 일.",
+  "say": "오월 십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "346fef08"
+ },
  "4f5248dcdc": {
   "text": "올해 운세 봤어요?",
   "say": "올해 운세 봤어요?",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "9839223b"
+ },
+ "4fba6a61f6": {
+  "text": "시월 십구 일.",
+  "say": "시월 십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "65486209"
+ },
+ "4ff87a1e32": {
+  "text": "유월 일 일.",
+  "say": "유월 일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2214f864"
+ },
+ "501cdb0375": {
+  "text": "삼월 이십칠 일.",
+  "say": "삼월 이십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "a38771f3"
  },
  "50aec0c798": {
   "text": "즐거운 하루 되세요!",
@@ -314,12 +1238,40 @@
   "src": "tts",
   "h": "59265f8d"
  },
+ "50f1d233bc": {
+  "text": "오월 이십 일.",
+  "say": "오월 이십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e15c0b3c"
+ },
  "5118ad1513": {
   "text": "언니, 이거 얼마예요?",
   "say": "언니, 이거 얼마예요?",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "fe4ac6ab"
+ },
+ "51df2f9bfe": {
+  "text": "십이월 이십이 일.",
+  "say": "십이월 이십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c5cb0db3"
+ },
+ "522820a17f": {
+  "text": "사월 십사 일.",
+  "say": "사월 십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "7a01d302"
+ },
+ "5244f489aa": {
+  "text": "사월 이십삼 일.",
+  "say": "사월 이십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "15b1ee10"
  },
  "52e449aedb": {
   "text": "네, 즐거운 크리스마스 보내세요!",
@@ -342,12 +1294,145 @@
   "src": "tts",
   "h": "9c67ebe5"
  },
+ "54aa06a17c": {
+  "text": "오월 이십이 일.",
+  "say": "오월 이십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e5b87ac8"
+ },
+ "55e90fc7ba": {
+  "text": "시월 이십팔 일.",
+  "say": "시월 이십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c76d8228"
+ },
+ "565180df6c": {
+  "text": "구월 사 일.",
+  "say": "구월 사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2c7567ad"
+ },
+ "565dec2443": {
+  "text": "구월 이십칠 일.",
+  "say": "구월 이십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d06f4d54"
+ },
+ "567db4235d": {
+  "text": "시월 일 일.",
+  "say": "시월 일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "fee0cae9"
+ },
+ "56920629f5": {
+  "text": "팔월 이 일.",
+  "say": "팔월 이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "26d3a39d"
+ },
+ "56fe3a7692": {
+  "text": "구월 이십팔 일.",
+  "say": "구월 이십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "8486b5ce"
+ },
  "57220beff7": {
   "text": "수험표 보여 주시면 할인돼요.",
   "say": "수험표 보여 주시면 할인돼요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "9cfefd61"
+ },
+ "57c7973898": {
+  "text": "저는 개띠예요.",
+  "say": "저는 개띠예요.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "393f162f"
+ },
+ "58eca4a7fe": {
+  "text": "삼월 사 일.",
+  "say": "삼월 사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f7176be1"
+ },
+ "5912d58742": {
+  "text": "삼월 칠 일.",
+  "say": "삼월 칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "68c8ef84"
+ },
+ "5a22578009": {
+  "text": "오월 이십팔 일.",
+  "say": "오월 이십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "cbc7abe1"
+ },
+ "5a3e5513d7": {
+  "text": "오월 이십구 일.",
+  "say": "오월 이십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9fdb90cd"
+ },
+ "5b1620e9d7": {
+  "text": "유월 십오 일.",
+  "say": "유월 십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c8029a3f"
+ },
+ "5bfef9010a": {
+  "text": "십일월 이십삼 일.",
+  "say": "십일월 이십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4193fc75"
+ },
+ "5c055f8b6d": {
+  "text": "구월 이십이 일.",
+  "say": "구월 이십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9eaea268"
+ },
+ "5ce58aa30c": {
+  "text": "칠월 이십삼 일.",
+  "say": "칠월 이십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d622830d"
+ },
+ "5d6328fd90": {
+  "text": "삼월 팔 일.",
+  "say": "삼월 팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "344e0557"
+ },
+ "5d9cdef742": {
+  "text": "시월 삼 일.",
+  "say": "시월 삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "11863f23"
+ },
+ "5e3604e16f": {
+  "text": "팔월 오 일.",
+  "say": "팔월 오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "49f75a6b"
  },
  "5e69db162e": {
   "text": "즐거운 크리스마스 보내세요.",
@@ -363,6 +1448,27 @@
   "src": "tts",
   "h": "82727694"
  },
+ "5fea970634": {
+  "text": "십일월 이십 일.",
+  "say": "십일월 이십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3d6aeae8"
+ },
+ "6005300e3e": {
+  "text": "십이월 사 일.",
+  "say": "십이월 사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e70de59c"
+ },
+ "60b55ee6dd": {
+  "text": "칠월 십육 일.",
+  "say": "칠월 십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "fc6a52ea"
+ },
  "63777b3966": {
   "text": "친한 언니예요.",
   "say": "친한 언니예요.",
@@ -376,6 +1482,20 @@
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "bcc4b283"
+ },
+ "63b56dd71a": {
+  "text": "삼월 십오 일.",
+  "say": "삼월 십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "174674b8"
+ },
+ "6633238ba9": {
+  "text": "칠월 사 일.",
+  "say": "칠월 사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "83528a94"
  },
  "66b2216f91": {
   "text": "대학생도 세뱃돈 받아요?",
@@ -391,6 +1511,41 @@
   "src": "tts",
   "h": "e2a9cc38"
  },
+ "67a82b05a7": {
+  "text": "구월 십 일.",
+  "say": "구월 십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f6032c79"
+ },
+ "67fcd58f6a": {
+  "text": "팔월 십사 일.",
+  "say": "팔월 십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "10ab1291"
+ },
+ "6876d041d8": {
+  "text": "팔월 삼십 일.",
+  "say": "팔월 삼십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "0e1411c2"
+ },
+ "68e3da7a3f": {
+  "text": "팔월 십칠 일.",
+  "say": "팔월 십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "02e202db"
+ },
+ "69a652271f": {
+  "text": "십일월 십육 일.",
+  "say": "십일월 십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e159d355"
+ },
  "69e02639d2": {
   "text": "즐거운 크리스마스 되세요.",
   "say": "즐거운 크리스마스 되세요.",
@@ -405,12 +1560,54 @@
   "src": "tts",
   "h": "a15ba0e5"
  },
+ "6b4442513c": {
+  "text": "사월 이 일.",
+  "say": "사월 이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "dae1d114"
+ },
+ "6b51bb30c0": {
+  "text": "일월 일 일.",
+  "say": "일월 일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "465c3546"
+ },
+ "6b8c79b15c": {
+  "text": "사월 팔 일.",
+  "say": "사월 팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f5b62045"
+ },
  "6ca6cec4f6": {
   "text": "밥 먹었어요?",
   "say": "밥 먹었어요?",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "50b8ffce"
+ },
+ "6f1ac36d55": {
+  "text": "삼월 이십 일.",
+  "say": "삼월 이십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "0a3d5fe6"
+ },
+ "6fb2dd7763": {
+  "text": "칠월 육 일.",
+  "say": "칠월 육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e40ba25a"
+ },
+ "6ff891df04": {
+  "text": "사월 삼십 일.",
+  "say": "사월 삼십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "eed899e0"
  },
  "704f7900b1": {
   "text": "1월 1일은 신정이에요.",
@@ -419,12 +1616,54 @@
   "src": "tts",
   "h": "e4cc26b5"
  },
+ "706e49191e": {
+  "text": "삼월 십이 일.",
+  "say": "삼월 십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "549f8ea6"
+ },
+ "70857bd6e3": {
+  "text": "칠월 이십일 일.",
+  "say": "칠월 이십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "5bee7445"
+ },
+ "70f2075943": {
+  "text": "십일월 이십육 일.",
+  "say": "십일월 이십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b6d6b062"
+ },
  "70f9979283": {
   "text": "십이월 이십오 일이에요.",
   "say": "십이월 이십오 일이에요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "6888a112"
+ },
+ "711f8ff4c9": {
+  "text": "일월 사 일.",
+  "say": "일월 사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "35134aa8"
+ },
+ "7157de1916": {
+  "text": "일월 십팔 일.",
+  "say": "일월 십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "89d0aa19"
+ },
+ "72a298205e": {
+  "text": "십이월 십구 일.",
+  "say": "십이월 십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4b66cabe"
  },
  "72bc965845": {
   "text": "즐거운 크리스마스 보내!",
@@ -433,12 +1672,33 @@
   "src": "tts",
   "h": "d0900cb4"
  },
+ "73fb94b21b": {
+  "text": "칠월 삼십일 일.",
+  "say": "칠월 삼십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "54dcca47"
+ },
+ "7405905768": {
+  "text": "일월 삼 일.",
+  "say": "일월 삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "747b8791"
+ },
  "740b5a264d": {
   "text": "잔소리 많이 들었어요…",
   "say": "잔소리 많이 들었어요…",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "0656c7c1"
+ },
+ "747e1d4c8e": {
+  "text": "일월 이 일.",
+  "say": "일월 이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "786599c1"
  },
  "755064ebae": {
   "text": "형, 같이 가요.",
@@ -453,6 +1713,13 @@
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "6e79518b"
+ },
+ "7651cb9a58": {
+  "text": "삼월 십사 일.",
+  "say": "삼월 십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9943811e"
  },
  "7731c88c60": {
   "text": "오늘 수능 날이에요.",
@@ -475,12 +1742,26 @@
   "src": "tts",
   "h": "5bbdb7ec"
  },
+ "779ad65c92": {
+  "text": "사월 십구 일.",
+  "say": "사월 십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "6d0a0c72"
+ },
  "797dc3476f": {
   "text": "저는 민수랑 친구예요.",
   "say": "저는 민수랑 친구예요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "123debeb"
+ },
+ "79b7e9c873": {
+  "text": "일월 십사 일.",
+  "say": "일월 십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ce9c06f1"
  },
  "7a78ee11ed": {
   "text": "크리스마스",
@@ -489,12 +1770,68 @@
   "src": "tts",
   "h": "3f7c93b2"
  },
+ "7aa2d6ef45": {
+  "text": "팔월 십 일.",
+  "say": "팔월 십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f4fc7dbc"
+ },
+ "7acfcb4033": {
+  "text": "시월 십육 일.",
+  "say": "시월 십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "69f5b3c6"
+ },
+ "7b5277ea3d": {
+  "text": "일월 이십 일.",
+  "say": "일월 이십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d9520b2a"
+ },
+ "7b6a489e27": {
+  "text": "삼월 십구 일.",
+  "say": "삼월 십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "80e53b44"
+ },
+ "7bdd45751e": {
+  "text": "십이월 삼십일 일.",
+  "say": "십이월 삼십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "207b1ffa"
+ },
  "7c7138a6c6": {
   "text": "즐거운 주말 보내세요",
   "say": "즐거운 주말 보내세요",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "6d396c44"
+ },
+ "7d04fa7cb8": {
+  "text": "오월 삼십일 일.",
+  "say": "오월 삼십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "bc5c054e"
+ },
+ "7d486e87a7": {
+  "text": "유월 이 일.",
+  "say": "유월 이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3d0d4d8c"
+ },
+ "7e7919b68d": {
+  "text": "삼월 십육 일.",
+  "say": "삼월 십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "790007b3"
  },
  "7f5e878a71": {
   "text": "떡국 몇 그릇 먹었어요?",
@@ -510,6 +1847,13 @@
   "src": "tts",
   "h": "c30156f4"
  },
+ "7fe0818780": {
+  "text": "이월 십칠 일.",
+  "say": "이월 십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "94ee01f0"
+ },
  "7ff70f006b": {
   "text": "올해는 양띠 해예요.",
   "say": "올해는 양띠 해예요.",
@@ -524,6 +1868,55 @@
   "src": "tts",
   "h": "15f6b264"
  },
+ "8070de58a0": {
+  "text": "오월 육 일.",
+  "say": "오월 육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d79f0ccf"
+ },
+ "8075f69dd2": {
+  "text": "사월 이십사 일.",
+  "say": "사월 이십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "cdd09b07"
+ },
+ "809af57f65": {
+  "text": "이월 십육 일.",
+  "say": "이월 십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "bb9cd5c2"
+ },
+ "812a2722f0": {
+  "text": "사월 사 일.",
+  "say": "사월 사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9ac9cd1b"
+ },
+ "82e23babb9": {
+  "text": "저는 닭띠예요.",
+  "say": "저는 닭띠예요.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "fec8f815"
+ },
+ "838fb26de2": {
+  "text": "구월 구 일.",
+  "say": "구월 구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "fb43f453"
+ },
+ "83cd100b10": {
+  "text": "칠월 구 일.",
+  "say": "칠월 구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b423937e"
+ },
  "843729df18": {
   "text": "성탄절은 공휴일이에요.",
   "say": "성탄절은 공휴일이에요.",
@@ -531,12 +1924,47 @@
   "src": "tts",
   "h": "1199b2ec"
  },
+ "846b8044a2": {
+  "text": "일월 십육 일.",
+  "say": "일월 십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "678a9a85"
+ },
+ "84b9bfa6f4": {
+  "text": "십일월 팔 일.",
+  "say": "십일월 팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "214a4621"
+ },
  "8549fe5179": {
   "text": "남동생은 고등학생이에요.",
   "say": "남동생은 고등학생이에요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "9c0ce2c1"
+ },
+ "85a3a72f10": {
+  "text": "구월 이십육 일.",
+  "say": "구월 이십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3f3a264c"
+ },
+ "8608bd5852": {
+  "text": "십이월 구 일.",
+  "say": "십이월 구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "7a220d34"
+ },
+ "863c02e3c7": {
+  "text": "사월 이십육 일.",
+  "say": "사월 이십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "87990086"
  },
  "864adb7bdc": {
   "text": "설날에 고향에 가요.",
@@ -559,12 +1987,75 @@
   "src": "tts",
   "h": "e6a42971"
  },
+ "886645d922": {
+  "text": "사월 십이 일.",
+  "say": "사월 십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "22b864ce"
+ },
+ "8894c79048": {
+  "text": "칠월 삼 일.",
+  "say": "칠월 삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "6eaafeda"
+ },
  "88aa2b52b9": {
   "text": "어디 가?",
   "say": "어디 가?",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "d48cda61"
+ },
+ "89666bd7c1": {
+  "text": "유월 십사 일.",
+  "say": "유월 십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b94a5814"
+ },
+ "8a2b987ec9": {
+  "text": "시월 이십이 일.",
+  "say": "시월 이십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "caa55490"
+ },
+ "8b148e4452": {
+  "text": "십이월 이십 일.",
+  "say": "십이월 이십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2802fd9a"
+ },
+ "8be1c805c1": {
+  "text": "칠월 십구 일.",
+  "say": "칠월 십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "81a7eff9"
+ },
+ "8c47f0b467": {
+  "text": "칠월 이십이 일.",
+  "say": "칠월 이십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "6ee139e5"
+ },
+ "8c765ac330": {
+  "text": "구월 육 일.",
+  "say": "구월 육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "fd6e499f"
+ },
+ "8c9b4bbe4d": {
+  "text": "칠월 십사 일.",
+  "say": "칠월 십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "361937cb"
  },
  "8d24813a5b": {
   "text": "우리 동갑이에요.",
@@ -573,12 +2064,40 @@
   "src": "tts",
   "h": "884aea72"
  },
+ "8dc0903241": {
+  "text": "일월 칠 일.",
+  "say": "일월 칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "86c220c2"
+ },
  "8dc7ecd970": {
   "text": "세뱃돈 얼마 받았어?",
   "say": "세뱃돈 얼마 받았어?",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "a6d7dcd1"
+ },
+ "8e57a72280": {
+  "text": "삼월 오 일.",
+  "say": "삼월 오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "edb4c3d1"
+ },
+ "8eaef68101": {
+  "text": "오월 십사 일.",
+  "say": "오월 십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2775cf72"
+ },
+ "8fbc9827aa": {
+  "text": "일월 십칠 일.",
+  "say": "일월 십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "5b31f5c4"
  },
  "9207416090": {
   "text": "서른 살이에요.",
@@ -587,12 +2106,33 @@
   "src": "tts",
   "h": "5d580873"
  },
+ "92a087df0e": {
+  "text": "일월 이십구 일.",
+  "say": "일월 이십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ac0c8ced"
+ },
  "92e64241c4": {
   "text": "그동안 수고했어요.",
   "say": "그동안 수고했어요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "eaaff5fb"
+ },
+ "936c0a5fe2": {
+  "text": "십이월 이십사 일.",
+  "say": "십이월 이십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2adeff21"
+ },
+ "93ae13ee29": {
+  "text": "이월 이십칠 일.",
+  "say": "이월 이십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "af4c041c"
  },
  "93b6fbb7b5": {
   "text": "왜 반말하세요?",
@@ -601,12 +2141,68 @@
   "src": "tts",
   "h": "1632118c"
  },
+ "94c8c69ee3": {
+  "text": "칠월 이십구 일.",
+  "say": "칠월 이십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "6ef0838e"
+ },
+ "952278f81d": {
+  "text": "저는 뱀띠예요.",
+  "say": "저는 뱀띠예요.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b87ab3d7"
+ },
+ "95e01aadc2": {
+  "text": "유월 이십 일.",
+  "say": "유월 이십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e266dc45"
+ },
+ "961988694b": {
+  "text": "오월 십 일.",
+  "say": "오월 십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "777a0a0a"
+ },
+ "968c081521": {
+  "text": "일월 팔 일.",
+  "say": "일월 팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "57e5908b"
+ },
+ "969e80f983": {
+  "text": "사월 삼 일.",
+  "say": "사월 삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "371e6f2c"
+ },
+ "96c978f6d5": {
+  "text": "칠월 삼십 일.",
+  "say": "칠월 삼십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1b119e53"
+ },
  "98e860faa2": {
   "text": "세뱃돈은 몇 살까지 받아요?",
   "say": "세뱃돈은 몇 살까지 받아요?",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "57efc68c"
+ },
+ "98ed38daf2": {
+  "text": "시월 십칠 일.",
+  "say": "시월 십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b075cf5f"
  },
  "99a812ae78": {
   "text": "지금 몇 시예요?",
@@ -622,12 +2218,40 @@
   "src": "tts",
   "h": "638f6e9a"
  },
+ "99d890caab": {
+  "text": "이월 이십팔 일.",
+  "say": "이월 이십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f4a29cef"
+ },
+ "9a8ff3bb2f": {
+  "text": "유월 팔 일.",
+  "say": "유월 팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "97004c09"
+ },
  "9b4d4fb585": {
   "text": "화이트 크리스마스였으면 좋겠어요.",
   "say": "화이트 크리스마스였으면 좋겠어요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "d17741d7"
+ },
+ "9c154ebcad": {
+  "text": "칠월 십삼 일.",
+  "say": "칠월 십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "647a835c"
+ },
+ "9c18b6de69": {
+  "text": "이월 십팔 일.",
+  "say": "이월 십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "01322249"
  },
  "9c58eae312": {
   "text": "메리 크리스마스!",
@@ -636,12 +2260,26 @@
   "src": "tts",
   "h": "86611be6"
  },
+ "9cd2cdf29f": {
+  "text": "사월 이십구 일.",
+  "say": "사월 이십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "532b8fd7"
+ },
  "9e939bcb38": {
   "text": "저 양띠예요!",
   "say": "저 양띠예요!",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "cd187774"
+ },
+ "9ea1189610": {
+  "text": "저는 용띠예요.",
+  "say": "저는 용띠예요.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "99ade866"
  },
  "9ec4e54b50": {
   "text": "세 시예요.",
@@ -657,12 +2295,33 @@
   "src": "tts",
   "h": "44b3f213"
  },
+ "9f0f77f6ab": {
+  "text": "십이월 이십팔 일.",
+  "say": "십이월 이십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "44542cc7"
+ },
+ "9f97d038d4": {
+  "text": "십일월 사 일.",
+  "say": "십일월 사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d7c0a7ca"
+ },
  "9fe38b0183": {
   "text": "몇 년생이에요?",
   "say": "몇 년생이에요?",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "f4951dcf"
+ },
+ "a05565e144": {
+  "text": "십이월 십이 일.",
+  "say": "십이월 십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "8f2770e9"
  },
  "a070d9456b": {
   "text": "스물다섯 살이에요.",
@@ -678,12 +2337,96 @@
   "src": "tts",
   "h": "f5c32580"
  },
+ "a321838016": {
+  "text": "십이월 이십오 일.",
+  "say": "십이월 이십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "934fd1f6"
+ },
+ "a339149c82": {
+  "text": "시월 이십 일.",
+  "say": "시월 이십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "8d2a78a9"
+ },
+ "a3dcaa626a": {
+  "text": "오월 구 일.",
+  "say": "오월 구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b9dd6ecf"
+ },
+ "a4686c4ace": {
+  "text": "십이월 이십육 일.",
+  "say": "십이월 이십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "240fe60b"
+ },
+ "a4bda96d4d": {
+  "text": "오월 이십육 일.",
+  "say": "오월 이십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4ba178fb"
+ },
+ "a4de485324": {
+  "text": "구월 오 일.",
+  "say": "구월 오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "378bc40a"
+ },
+ "a50ddae38a": {
+  "text": "삼월 삼십 일.",
+  "say": "삼월 삼십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b4dc4ab7"
+ },
  "a51c9c19e3": {
   "text": "집에서 「나 홀로 집에」 볼 거예요.",
   "say": "집에서 「나 홀로 집에」 볼 거예요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "caa9da8b"
+ },
+ "a598dafaea": {
+  "text": "삼월 육 일.",
+  "say": "삼월 육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "45fdf676"
+ },
+ "a5a74552fd": {
+  "text": "일월 십일 일.",
+  "say": "일월 십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "bd1da2cd"
+ },
+ "a610d26519": {
+  "text": "팔월 십오 일.",
+  "say": "팔월 십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e8b20dfb"
+ },
+ "a703fd23ca": {
+  "text": "팔월 이십사 일.",
+  "say": "팔월 이십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "8d07ab7f"
+ },
+ "a797754352": {
+  "text": "십일월 십삼 일.",
+  "say": "십일월 십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "62269fc8"
  },
  "a840a83573": {
   "text": "오월 오 일이에요.",
@@ -699,12 +2442,54 @@
   "src": "tts",
   "h": "c77065d1"
  },
+ "a941b6f3a4": {
+  "text": "칠월 이십사 일.",
+  "say": "칠월 이십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "423413cc"
+ },
+ "aa3c8bf9f2": {
+  "text": "사월 이십오 일.",
+  "say": "사월 이십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "59f65ea1"
+ },
+ "abbd3c8c45": {
+  "text": "십일월 오 일.",
+  "say": "십일월 오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "851fc03b"
+ },
+ "ac4bc8f13e": {
+  "text": "구월 십삼 일.",
+  "say": "구월 십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "8ac56492"
+ },
  "acabf3ebfb": {
   "text": "저는 말띠예요.",
   "say": "저는 말띠예요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "ce4f1cd4"
+ },
+ "ace1678fa1": {
+  "text": "이월 사 일.",
+  "say": "이월 사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "fb970767"
+ },
+ "acf216171b": {
+  "text": "일월 이십이 일.",
+  "say": "일월 이십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b6eb6490"
  },
  "ad437301d3": {
   "text": "취직했으니까 이제 네가 줘야지!",
@@ -713,12 +2498,40 @@
   "src": "tts",
   "h": "15400d65"
  },
+ "ad898eaff2": {
+  "text": "시월 이십삼 일.",
+  "say": "시월 이십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c29758b5"
+ },
+ "ae0d0b2981": {
+  "text": "일월 이십팔 일.",
+  "say": "일월 이십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2623dc5e"
+ },
+ "ae2482b2e2": {
+  "text": "유월 이십육 일.",
+  "say": "유월 이십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "5f882140"
+ },
  "ae8879ea90": {
   "text": "시월 십 일이에요.",
   "say": "시월 십 일이에요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "ef235776"
+ },
+ "af11b325f8": {
+  "text": "십이월 십육 일.",
+  "say": "십이월 십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "0638793b"
  },
  "af61fb7c48": {
   "text": "즐거운 연말 보내세요.",
@@ -727,12 +2540,40 @@
   "src": "tts",
   "h": "784030ae"
  },
+ "afa0f01a9e": {
+  "text": "십일월 이십사 일.",
+  "say": "십일월 이십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "a47c2f65"
+ },
+ "afd51e6edb": {
+  "text": "칠월 칠 일.",
+  "say": "칠월 칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3cd04a29"
+ },
+ "b03bd0838d": {
+  "text": "십일월 일 일.",
+  "say": "십일월 일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ea144d12"
+ },
  "b15d6cecb3": {
   "text": "네 시 사십오 분이에요.",
   "say": "네 시 사십오 분이에요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "b74dfd15"
+ },
+ "b2724fe57a": {
+  "text": "일월 십삼 일.",
+  "say": "일월 십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9c18b7bd"
  },
  "b30bd1bb16": {
   "text": "저녁 일곱 시에 만나요.",
@@ -755,12 +2596,61 @@
   "src": "tts",
   "h": "a3bbebc5"
  },
+ "b495e47ed0": {
+  "text": "오월 이십삼 일.",
+  "say": "오월 이십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b31a1726"
+ },
+ "b6109fa1d8": {
+  "text": "시월 이십사 일.",
+  "say": "시월 이십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "0488ab7e"
+ },
  "b671e7b158": {
   "text": "저는 호랑이띠예요.",
   "say": "저는 호랑이띠예요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "5443bc89"
+ },
+ "b68b03578f": {
+  "text": "구월 십오 일.",
+  "say": "구월 십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "91e34edb"
+ },
+ "b69c6b349f": {
+  "text": "삼월 이십오 일.",
+  "say": "삼월 이십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "81636125"
+ },
+ "b734c260e2": {
+  "text": "사월 십삼 일.",
+  "say": "사월 십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2db60587"
+ },
+ "b7b7005da5": {
+  "text": "십이월 십사 일.",
+  "say": "십이월 십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "21f1988d"
+ },
+ "b9aa5afa1e": {
+  "text": "이월 십구 일.",
+  "say": "이월 십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "fbff2082"
  },
  "ba9a473fbe": {
   "text": "열두 시 정각이에요.",
@@ -783,6 +2673,55 @@
   "src": "tts",
   "h": "5f3c50cc"
  },
+ "bc5d762ea2": {
+  "text": "유월 십육 일.",
+  "say": "유월 십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "11537735"
+ },
+ "bc820cde5e": {
+  "text": "이월 십사 일.",
+  "say": "이월 십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c351e9ea"
+ },
+ "bcc580082f": {
+  "text": "시월 이 일.",
+  "say": "시월 이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "37a85935"
+ },
+ "bce421f6c8": {
+  "text": "구월 삼십 일.",
+  "say": "구월 삼십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "73bf8bcc"
+ },
+ "bd532ca489": {
+  "text": "오월 사 일.",
+  "say": "오월 사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d6bb2709"
+ },
+ "bd849a2dfe": {
+  "text": "십이월 삼 일.",
+  "say": "십이월 삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "648750e8"
+ },
+ "bde6f8394d": {
+  "text": "이월 십삼 일.",
+  "say": "이월 십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "aa416476"
+ },
  "be62f2539d": {
   "text": "새해에는 좋은 일만 가득하길 바라요.",
   "say": "새해에는 좋은 일만 가득하길 바라요.",
@@ -796,6 +2735,48 @@
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "ad838744"
+ },
+ "beeb10aaaf": {
+  "text": "칠월 십일 일.",
+  "say": "칠월 십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "8b73dbcb"
+ },
+ "bf2d6b14d1": {
+  "text": "유월 십이 일.",
+  "say": "유월 십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "09f19895"
+ },
+ "bf33a2b398": {
+  "text": "일월 구 일.",
+  "say": "일월 구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4b31420b"
+ },
+ "bfb114d7ff": {
+  "text": "이월 이십 일.",
+  "say": "이월 이십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "997ccb87"
+ },
+ "bff265524d": {
+  "text": "이월 십오 일.",
+  "say": "이월 십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f709f0f7"
+ },
+ "c066c9b3e1": {
+  "text": "삼월 이십사 일.",
+  "say": "삼월 이십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "598dfab7"
  },
  "c0e19c717b": {
   "text": "올해도 솔크예요.",
@@ -811,6 +2792,55 @@
   "src": "tts",
   "h": "81dab8f8"
  },
+ "c1882c3f1b": {
+  "text": "시월 십 일.",
+  "say": "시월 십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "5be20631"
+ },
+ "c1ba5ad522": {
+  "text": "유월 십구 일.",
+  "say": "유월 십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b0f2a816"
+ },
+ "c2320690b3": {
+  "text": "사월 이십팔 일.",
+  "say": "사월 이십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "41a2d41f"
+ },
+ "c24ae1053a": {
+  "text": "유월 이십팔 일.",
+  "say": "유월 이십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b06b4924"
+ },
+ "c26a0b81da": {
+  "text": "칠월 팔 일.",
+  "say": "칠월 팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "37250ce7"
+ },
+ "c2e985c38f": {
+  "text": "팔월 이십구 일.",
+  "say": "팔월 이십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c2723fa8"
+ },
+ "c32e0aef45": {
+  "text": "십이월 삼십 일.",
+  "say": "십이월 삼십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "5bfba11e"
+ },
  "c62053b50c": {
   "text": "무슨 띠예요?",
   "say": "무슨 띠예요?",
@@ -818,12 +2848,89 @@
   "src": "tts",
   "h": "1cdd3451"
  },
+ "c6af7fa4dd": {
+  "text": "구월 십구 일.",
+  "say": "구월 십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3a4f948d"
+ },
  "c71607765b": {
   "text": "오늘 몇 월 며칠이에요?",
   "say": "오늘 몇 월 며칠이에요?",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "5da66da2"
+ },
+ "c71c26f3f4": {
+  "text": "구월 십사 일.",
+  "say": "구월 십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c7a8daef"
+ },
+ "c731fc3d5f": {
+  "text": "이월 오 일.",
+  "say": "이월 오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c64070ed"
+ },
+ "c767b7f8c1": {
+  "text": "칠월 오 일.",
+  "say": "칠월 오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "628ef0b5"
+ },
+ "c7a139cf5d": {
+  "text": "팔월 삼 일.",
+  "say": "팔월 삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "40ad6d5d"
+ },
+ "c8622f765f": {
+  "text": "저는 쥐띠예요.",
+  "say": "저는 쥐띠예요.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "30d4b169"
+ },
+ "c8fd6e7d51": {
+  "text": "일월 십구 일.",
+  "say": "일월 십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d7d57c4f"
+ },
+ "c98a83255a": {
+  "text": "십일월 이십팔 일.",
+  "say": "십일월 이십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3510b1e7"
+ },
+ "c9e967f009": {
+  "text": "삼월 십칠 일.",
+  "say": "삼월 십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ecb4699b"
+ },
+ "ca4df88454": {
+  "text": "삼월 십팔 일.",
+  "say": "삼월 십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c8f020cb"
+ },
+ "cad07691b2": {
+  "text": "칠월 이십칠 일.",
+  "say": "칠월 이십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "820084ca"
  },
  "cade8f2bc5": {
   "text": "오빠가 운전해 줬어요.",
@@ -839,12 +2946,26 @@
   "src": "tts",
   "h": "0dc5560f"
  },
+ "cc4820030e": {
+  "text": "시월 사 일.",
+  "say": "시월 사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c68d8081"
+ },
  "cca97a97ee": {
   "text": "우리 말 놓을까요?",
   "say": "우리 말 놓을까요?",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "b8795837"
+ },
+ "cd05ca2e82": {
+  "text": "오월 이십오 일.",
+  "say": "오월 이십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4f999aee"
  },
  "cd1b381816": {
   "text": "오늘 무슨 요일이에요?",
@@ -853,12 +2974,68 @@
   "src": "tts",
   "h": "a391d1ef"
  },
+ "cdce6d8031": {
+  "text": "삼월 이십육 일.",
+  "say": "삼월 이십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4f90f328"
+ },
+ "ce3c7851c5": {
+  "text": "십이월 십팔 일.",
+  "say": "십이월 십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f2fa1c92"
+ },
+ "ce76b998bb": {
+  "text": "시월 십오 일.",
+  "say": "시월 십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "edbc31a3"
+ },
+ "ce895d8a68": {
+  "text": "일월 이십사 일.",
+  "say": "일월 이십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2b8bc76e"
+ },
+ "cef5978986": {
+  "text": "이월 이십이 일.",
+  "say": "이월 이십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "43c80667"
+ },
+ "cf6e81b838": {
+  "text": "삼월 십일 일.",
+  "say": "삼월 십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "5d1a8bbb"
+ },
+ "cfa0b91a6f": {
+  "text": "오월 칠 일.",
+  "say": "오월 칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "eb434f88"
+ },
  "cfd58c635b": {
   "text": "이번 설에는 가족끼리 여행 가요.",
   "say": "이번 설에는 가족끼리 여행 가요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "9115f9bc"
+ },
+ "d0b81ccc2b": {
+  "text": "구월 일 일.",
+  "say": "구월 일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "77ba2cb3"
  },
  "d110146a35": {
   "text": "설 잘 보냈어요?",
@@ -867,6 +3044,27 @@
   "src": "tts",
   "h": "ecaa5b7c"
  },
+ "d14bc9d491": {
+  "text": "팔월 십이 일.",
+  "say": "팔월 십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "10c8e3fe"
+ },
+ "d236516919": {
+  "text": "십일월 구 일.",
+  "say": "십일월 구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2e29689f"
+ },
+ "d24cc649cb": {
+  "text": "팔월 십일 일.",
+  "say": "팔월 십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e1d3b6b6"
+ },
  "d2512c58fe": {
   "text": "삼월 일 일이에요.",
   "say": "삼월 일 일이에요.",
@@ -874,12 +3072,40 @@
   "src": "tts",
   "h": "fccd32af"
  },
+ "d260d2de86": {
+  "text": "사월 십팔 일.",
+  "say": "사월 십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "268c7387"
+ },
+ "d3d83cc8ac": {
+  "text": "이월 이십일 일.",
+  "say": "이월 이십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f290be7f"
+ },
  "d4153b077a": {
   "text": "올해 설날은 2월 7일이에요.",
   "say": "올해 설날은 2월 7일이에요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "30ae8b9f"
+ },
+ "d41fddbcfd": {
+  "text": "오월 이십칠 일.",
+  "say": "오월 이십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1806740a"
+ },
+ "d4872916af": {
+  "text": "십이월 이십구 일.",
+  "say": "십이월 이십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c2d8e904"
  },
  "d52774e76e": {
   "text": "지은 언니, 이거 봐요!",
@@ -895,12 +3121,54 @@
   "src": "tts",
   "h": "cb2c53ff"
  },
+ "d5a6986f61": {
+  "text": "십일월 십일 일.",
+  "say": "십일월 십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f08869f2"
+ },
  "d60513f863": {
   "text": "산타 할아버지가 선물을 주셨어요.",
   "say": "산타 할아버지가 선물을 주셨어요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "2872b525"
+ },
+ "d62cd7f443": {
+  "text": "삼월 삼십일 일.",
+  "say": "삼월 삼십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "27526470"
+ },
+ "d687ced4f7": {
+  "text": "팔월 이십이 일.",
+  "say": "팔월 이십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d7778a1a"
+ },
+ "d693eac152": {
+  "text": "시월 십사 일.",
+  "say": "시월 십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "09219187"
+ },
+ "d6a62ec5fe": {
+  "text": "이월 팔 일.",
+  "say": "이월 팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c9624571"
+ },
+ "d7218f5b65": {
+  "text": "십이월 십일 일.",
+  "say": "십이월 십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2d2b3e07"
  },
  "d7cd4dfc17": {
   "text": "크리스마스이브",
@@ -909,12 +3177,54 @@
   "src": "tts",
   "h": "b00ea747"
  },
+ "d981c7f87b": {
+  "text": "유월 칠 일.",
+  "say": "유월 칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "69466f30"
+ },
+ "d9eb1da3c7": {
+  "text": "십일월 이 일.",
+  "say": "십일월 이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "21778266"
+ },
+ "db39c1f18f": {
+  "text": "십일월 이십일 일.",
+  "say": "십일월 이십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b80fca08"
+ },
+ "dbb2a9092d": {
+  "text": "구월 팔 일.",
+  "say": "구월 팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "612bf91e"
+ },
  "dbd66e7adf": {
   "text": "그냥 언니라고 불러요.",
   "say": "그냥 언니라고 불러요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "3dab1d70"
+ },
+ "dca37a5ab2": {
+  "text": "일월 십이 일.",
+  "say": "일월 십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "cc9e6445"
+ },
+ "dcd61f0f87": {
+  "text": "칠월 십이 일.",
+  "say": "칠월 십이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "733c9dd9"
  },
  "dd148fce49": {
   "text": "윷놀이 해 본 적 있어요?",
@@ -937,6 +3247,41 @@
   "src": "tts",
   "h": "b9081bbc"
  },
+ "de8ef2fb5d": {
+  "text": "시월 팔 일.",
+  "say": "시월 팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ea8a899b"
+ },
+ "deb5e50f16": {
+  "text": "십이월 십오 일.",
+  "say": "십이월 십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1f220b08"
+ },
+ "df2d6da92f": {
+  "text": "칠월 십오 일.",
+  "say": "칠월 십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "555e1c75"
+ },
+ "df387ab99b": {
+  "text": "구월 이십오 일.",
+  "say": "구월 이십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "776422d0"
+ },
+ "df6642ab3c": {
+  "text": "유월 이십칠 일.",
+  "say": "유월 이십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "32acc453"
+ },
  "dfd4f92720": {
   "text": "저는 집에서 쉬어요.",
   "say": "저는 집에서 쉬어요.",
@@ -951,12 +3296,40 @@
   "src": "tts",
   "h": "773fbf46"
  },
+ "e056c8f4de": {
+  "text": "유월 삼 일.",
+  "say": "유월 삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "5d6d1ef0"
+ },
  "e10da32eee": {
   "text": "유월 십 일이에요.",
   "say": "유월 십 일이에요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "9c34e6b2"
+ },
+ "e298a15c30": {
+  "text": "팔월 십삼 일.",
+  "say": "팔월 십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "5d74c1bf"
+ },
+ "e2db952823": {
+  "text": "칠월 십팔 일.",
+  "say": "칠월 십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "003b2a44"
+ },
+ "e426b67c6d": {
+  "text": "유월 오 일.",
+  "say": "유월 오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "de013344"
  },
  "e48841ffb7": {
   "text": "너도!",
@@ -965,12 +3338,47 @@
   "src": "tts",
   "h": "35fe5c64"
  },
+ "e4a7aac700": {
+  "text": "오월 일 일.",
+  "say": "오월 일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1a395f42"
+ },
  "e57a6b5af5": {
   "text": "감사합니다.",
   "say": "감사합니다.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "27d23dec"
+ },
+ "e58bc73ab7": {
+  "text": "이월 이 일.",
+  "say": "이월 이 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3bf38cbf"
+ },
+ "e5f1290e75": {
+  "text": "오월 이십일 일.",
+  "say": "오월 이십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "06395708"
+ },
+ "e5fba26980": {
+  "text": "구월 칠 일.",
+  "say": "구월 칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "46e76673"
+ },
+ "e641167d26": {
+  "text": "칠월 이십 일.",
+  "say": "칠월 이십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b4d210b1"
  },
  "e65711a810": {
   "text": "고마워요. 민수 씨도 즐거운 크리스마스 보내세요.",
@@ -979,12 +3387,40 @@
   "src": "tts",
   "h": "166c5d66"
  },
+ "e6661fa23a": {
+  "text": "저는 원숭이띠예요.",
+  "say": "저는 원숭이띠예요.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "852e5f39"
+ },
+ "e6a60ca609": {
+  "text": "이월 구 일.",
+  "say": "이월 구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "dbf0a137"
+ },
+ "e6c7734615": {
+  "text": "칠월 일 일.",
+  "say": "칠월 일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3b9393ca"
+ },
  "e6cacdcbde": {
   "text": "크리스마스이브에 데이트해요.",
   "say": "크리스마스이브에 데이트해요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "7993592f"
+ },
+ "e70bd82b46": {
+  "text": "유월 십 일.",
+  "say": "유월 십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1ad96397"
  },
  "e7e97083cc": {
   "text": "연휴에 그냥 집에서 쉬어요.",
@@ -993,12 +3429,40 @@
   "src": "tts",
   "h": "52e373b7"
  },
+ "e8dafe5630": {
+  "text": "오월 오 일.",
+  "say": "오월 오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1dba405c"
+ },
+ "e9637c820a": {
+  "text": "유월 이십사 일.",
+  "say": "유월 이십사 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "dbdec31c"
+ },
+ "ec6beedb14": {
+  "text": "유월 십팔 일.",
+  "say": "유월 십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "5d7e2e00"
+ },
  "ec8aa0ce0b": {
   "text": "그냥 재미로 봐요.",
   "say": "그냥 재미로 봐요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "4292fd28"
+ },
+ "ecf717fd2e": {
+  "text": "오월 십오 일.",
+  "say": "오월 십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "23610297"
  },
  "ed155c3162": {
   "text": "새해 복 많이 받으세요. 올해도 잘 부탁드려요.",
@@ -1007,12 +3471,26 @@
   "src": "tts",
   "h": "6d3cd943"
  },
+ "edb602f94d": {
+  "text": "이월 삼 일.",
+  "say": "이월 삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "20d4557e"
+ },
  "ee918174ae": {
   "text": "친구들이랑 크리스마스 파티해요.",
   "say": "친구들이랑 크리스마스 파티해요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "d84d0f79"
+ },
+ "eeb89bd61f": {
+  "text": "오월 십육 일.",
+  "say": "오월 십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2f1c2d79"
  },
  "eeee98327c": {
   "text": "새해에도 건강하세요.",
@@ -1035,12 +3513,33 @@
   "src": "tts",
   "h": "78046ccc"
  },
+ "ef87b383c2": {
+  "text": "오월 십삼 일.",
+  "say": "오월 십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d571df6c"
+ },
+ "f0692ea037": {
+  "text": "저는 양띠예요.",
+  "say": "저는 양띠예요.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "36ca06d3"
+ },
  "f0febdc6b3": {
   "text": "팔월 십오 일이에요.",
   "say": "팔월 십오 일이에요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "b83537c2"
+ },
+ "f132ddad1d": {
+  "text": "팔월 이십팔 일.",
+  "say": "팔월 이십팔 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "95a876ef"
  },
  "f196e38a28": {
   "text": "오후 두 시 반이에요.",
@@ -1049,12 +3548,26 @@
   "src": "tts",
   "h": "c874bc19"
  },
+ "f19ee12ed1": {
+  "text": "사월 십육 일.",
+  "say": "사월 십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "a4692df1"
+ },
  "f34e78d539": {
   "text": "꼭 붙을 거예요.",
   "say": "꼭 붙을 거예요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "26bdb107"
+ },
+ "f3527bab0e": {
+  "text": "사월 십일 일.",
+  "say": "사월 십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "00827411"
  },
  "f35440ede8": {
   "text": "크리스마스는 케빈과 함께!",
@@ -1063,12 +3576,33 @@
   "src": "tts",
   "h": "b72c4c0e"
  },
+ "f3cf7159db": {
+  "text": "시월 십일 일.",
+  "say": "시월 십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "aed3fd65"
+ },
  "f5d824cc19": {
   "text": "네, 새해 복 많이 받으세요!",
   "say": "네, 새해 복 많이 받으세요!",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "43bcd23c"
+ },
+ "f5f6fd37c4": {
+  "text": "십일월 십오 일.",
+  "say": "십일월 십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1356a329"
+ },
+ "f62f9a740e": {
+  "text": "십일월 이십구 일.",
+  "say": "십일월 이십구 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "30bab0de"
  },
  "f67db198d7": {
   "text": "연세가 어떻게 되세요?",
@@ -1091,6 +3625,20 @@
   "src": "tts",
   "h": "01d334ee"
  },
+ "f82af9a042": {
+  "text": "팔월 이십오 일.",
+  "say": "팔월 이십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e9f3c98b"
+ },
+ "f8e89f2fe0": {
+  "text": "일월 이십칠 일.",
+  "say": "일월 이십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4741184a"
+ },
  "fa057d77dd": {
   "text": "몇 살이에요?",
   "say": "몇 살이에요?",
@@ -1098,11 +3646,95 @@
   "src": "tts",
   "h": "4f00eff4"
  },
+ "fb09b8a0a5": {
+  "text": "일월 십 일.",
+  "say": "일월 십 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "557ff30d"
+ },
+ "fba66888a3": {
+  "text": "유월 십삼 일.",
+  "say": "유월 십삼 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "63413962"
+ },
+ "fc50f9e364": {
+  "text": "십이월 십칠 일.",
+  "say": "십이월 십칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "0b90afe6"
+ },
  "fcd8f00177": {
   "text": "설 연휴 잘 보내세요.",
   "say": "설 연휴 잘 보내세요.",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "51f50796"
+ },
+ "fd2f46340a": {
+  "text": "유월 이십오 일.",
+  "say": "유월 이십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2ee7b990"
+ },
+ "fd31248966": {
+  "text": "시월 이십오 일.",
+  "say": "시월 이십오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "67b98a90"
+ },
+ "fdfebd0d8b": {
+  "text": "십일월 칠 일.",
+  "say": "십일월 칠 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f43dbf64"
+ },
+ "fef9a2adf3": {
+  "text": "사월 이십일 일.",
+  "say": "사월 이십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "98c9958d"
+ },
+ "ff10c08808": {
+  "text": "십이월 일 일.",
+  "say": "십이월 일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4c95e72b"
+ },
+ "ffc294c942": {
+  "text": "십이월 이십일 일.",
+  "say": "십이월 이십일 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f889c923"
+ },
+ "ffc9decfdc": {
+  "text": "이월 육 일.",
+  "say": "이월 육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "8b0e93ca"
+ },
+ "ffce5f5e8f": {
+  "text": "시월 오 일.",
+  "say": "시월 오 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1834a424"
+ },
+ "ffd36dc08d": {
+  "text": "시월 이십육 일.",
+  "say": "시월 이십육 일.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "5c240ef1"
  }
 }

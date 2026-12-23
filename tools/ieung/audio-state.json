@@ -1,0 +1,317 @@
+{
+ "05a40b3a46": {
+  "text": "역",
+  "say": "역",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e892d1b0"
+ },
+ "08906e2255": {
+  "text": "으",
+  "say": "으",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "23fff6aa"
+ },
+ "142a302815": {
+  "text": "가방",
+  "say": "가방",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "744bca6d"
+ },
+ "153ff43ea0": {
+  "text": "우유",
+  "say": "우유",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "128df90c"
+ },
+ "160b19e801": {
+  "text": "강아지",
+  "say": "강아지",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3f2cb01b"
+ },
+ "18129ead1b": {
+  "text": "공. 곡. 공. 곡.",
+  "say": "공. 곡. 공. 곡.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "85a8047f"
+ },
+ "196c53c8f9": {
+  "text": "어",
+  "say": "어",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "873046c8"
+ },
+ "1b3c0cdbc8": {
+  "text": "상. 삭. 상. 삭.",
+  "say": "상. 삭. 상. 삭.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d6e8b16b"
+ },
+ "241ded72b3": {
+  "text": "공",
+  "say": "공",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f15d89a0"
+ },
+ "2bc634a4dd": {
+  "text": "영",
+  "say": "영",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4d96370c"
+ },
+ "30c7307a42": {
+  "text": "앙",
+  "say": "앙",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "83c60206"
+ },
+ "3299d0c5f4": {
+  "text": "상",
+  "say": "상",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "af46f216"
+ },
+ "36100e3dea": {
+  "text": "잉",
+  "say": "잉",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "54f3925f"
+ },
+ "3b8613e392": {
+  "text": "사랑",
+  "say": "사랑",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3b4a702e"
+ },
+ "4118d67c96": {
+  "text": "우",
+  "say": "우",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "0242686a"
+ },
+ "4672972ea1": {
+  "text": "오이",
+  "say": "오이",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "161ccc33"
+ },
+ "4a3ea882ac": {
+  "text": "오",
+  "say": "오",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2090e761"
+ },
+ "4e71ce81ea": {
+  "text": "음악",
+  "say": "음악",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1412e146"
+ },
+ "52c30271da": {
+  "text": "형. 혁. 형. 혁.",
+  "say": "형. 혁. 형. 혁.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "cca5ca02"
+ },
+ "55913fc51e": {
+  "text": "영어",
+  "say": "영어",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e6b39118"
+ },
+ "65fdc69512": {
+  "text": "옹",
+  "say": "옹",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d5deb3ab"
+ },
+ "6c0cd2af1e": {
+  "text": "이",
+  "say": "이",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "dc8c4859"
+ },
+ "6c1bcd74d0": {
+  "text": "방. 박. 방. 박.",
+  "say": "방. 박. 방. 박.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "cd916a13"
+ },
+ "6e081b5948": {
+  "text": "한국어",
+  "say": "한국어",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ee50f8aa"
+ },
+ "7606fd7609": {
+  "text": "악",
+  "say": "악",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "65b0ee5c"
+ },
+ "7639b25e62": {
+  "text": "각",
+  "say": "각",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9a51cc37"
+ },
+ "779c9c57ba": {
+  "text": "박",
+  "say": "박",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9fb5d98d"
+ },
+ "7a25fb785c": {
+  "text": "고양기",
+  "say": "고양기",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "dd540a00"
+ },
+ "7ae1a5a07d": {
+  "text": "방",
+  "say": "방",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c30ed4f3"
+ },
+ "89ee069631": {
+  "text": "강",
+  "say": "강",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "8ab745ae"
+ },
+ "92d7763314": {
+  "text": "아이",
+  "say": "아이",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "672d7ba0"
+ },
+ "99dcfded24": {
+  "text": "응",
+  "say": "응",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "6d6b0939"
+ },
+ "a0e93e0fab": {
+  "text": "곡",
+  "say": "곡",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4f86d728"
+ },
+ "a132a94fad": {
+  "text": "고양이",
+  "say": "고양이",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c650ef9d"
+ },
+ "b83bc457c4": {
+  "text": "강가지",
+  "say": "강가지",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "17ded0e4"
+ },
+ "b9d925e885": {
+  "text": "엉",
+  "say": "엉",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "4cf5ede8"
+ },
+ "bcf1ce7b55": {
+  "text": "영거",
+  "say": "영거",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b6bd8f55"
+ },
+ "be6b235a02": {
+  "text": "아",
+  "say": "아",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "bbce5de8"
+ },
+ "c2d5c04452": {
+  "text": "아우",
+  "say": "아우",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "7d45096b"
+ },
+ "cc97cbebbb": {
+  "text": "영. 역. 영. 역.",
+  "say": "영. 역. 영. 역.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "abb972cd"
+ },
+ "d62eef4fe4": {
+  "text": "강. 각. 강. 각.",
+  "say": "강. 각. 강. 각.",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b373747d"
+ },
+ "e46ebed2d1": {
+  "text": "형",
+  "say": "형",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "75c141dd"
+ },
+ "e74b69c958": {
+  "text": "웅",
+  "say": "웅",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "76baef1b"
+ },
+ "eff396c465": {
+  "text": "혁",
+  "say": "혁",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "30a0f25b"
+ },
+ "f17c048d06": {
+  "text": "삭",
+  "say": "삭",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d6423a18"
+ }
+}

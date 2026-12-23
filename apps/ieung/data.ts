@@ -8,6 +8,7 @@
    단어는 배운 글자 위주, 동사 줄기는 넣지 않는다 (#89 · hangul-blocks words.ts 와 같은 방침).
    ============================================================ */
 import { canBeJong, compose, decompose } from "@yj/korean/hangul";
+import type { MouthMode } from "./Mouth";
 
 export type Word = { ko: string; en: string };
 
@@ -44,6 +45,16 @@ export const PAIRS: Pair[] = [
   { ng: { ko: "상", en: "prize", rom: "sang" }, g: { ko: "삭", en: "", rom: "sak" } },
   { ng: { ko: "형", en: "older brother", rom: "hyeong" }, g: { ko: "혁", en: "", rom: "hyeok" } },
   { ng: { ko: "영", en: "zero", rom: "yeong" }, g: { ko: "역", en: "station", rom: "yeok" } },
+];
+
+/** ⇄ 짝을 번갈아 두 번 — 방. 박. 방. 박. */
+export const pairLoop = (p: Pair) => `${p.ng.ko}. ${p.g.ko}. ${p.ng.ko}. ${p.g.ko}.`;
+
+/** 입 모양 비교 — 아 · 앙 · 악. say 는 설명(영어) */
+export const MOUTH_MODES: { k: MouthMode; syl: string; tone: string; en: string; say: string }[] = [
+  { k: "a", syl: "아", tone: "ie-vowel", en: "vowel a", say: "Tongue down, mouth open — the air goes out through your mouth." },
+  { k: "ng", syl: "앙", tone: "ie-ng", en: "ng", say: "The back of your tongue closes the mouth, but the air keeps flowing out your nose." },
+  { k: "k", syl: "악", tone: "ie-g", en: "k", say: "Mouth and nose both close — the air stops dead." },
 ];
 
 /** 받침 ㅇ 이 다음 글자로 넘어가지 않는 예 — 뒤 글자가 ㅇ 으로 시작한다 */

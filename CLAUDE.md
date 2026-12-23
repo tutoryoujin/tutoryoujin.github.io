@@ -78,12 +78,13 @@ public/              그대로 복사되는 파일. 앱 그림은 public/<slug>/
 | `mount(<App/>)`                     | 그리기 + 이응 그림 정의                                                                             |
 | `<Page app="slug" legal={…}>`       | 헤더 · 메뉴 · 꼬리말. 이름·꼬리말은 `apps.ts` 에서                                                  |
 | `Tabs` · `TabPanel` · `useHashTab`  | 탭. 주소 `#key` 로 바로 열린다. 패널은 전부 그리고 안 열린 것은 hidden (#101). 탭 이름은 `apps.ts` 의 `tabs` → `tabsOf()` |
-| `Box` · `Btn` · `ListenBtn`         | 상자, 큰 버튼, 🔊 들어 보기                                                                         |
+| `Box` · `Btn` · `ListenBtn`         | 상자, 큰 버튼, 🔊 들어 보기 (말하는 동안 「Playing」)                                                |
+| `SayBtn` · `ListenIcon` · `SpeakMark` | 누르면 소리 나는 칸 · 둥근 🔊 · 모서리 🔊. 말하는 동안 눌린 채 + 모서리 🔊 (#163) — 소리 버튼은 이걸로 |
 | `Seg` · `Segments`                  | 문장을 뜻마다 색 알약으로 쪼개기                                                                    |
 | `Note`                              | ✨ 알아 두기 — 설명이라 `en` 만 (+ `ex` 예시 한 줄, #102)                                          |
 | `Quiz`                              | 보기 넷 퀴즈 — 채점 · 오답 이유 · 결과 · 다시 보기                                                  |
 | `Ieung`                             | 움직이는 이응이 — `mood` 표정 12종, `scene` 장면 9종(노트북 · 여행 · 춤 · 노래 · 커피 · 공부 · 게임 · 붕어빵 · 세배, 자리는 `ieung-data.ts`) |
-| `speak()`                           | 한국어 TTS                                                                                          |
+| `speak()`                           | 소리 — 앱이 건 mp3(`setAudioSource` · `setTextAudio`)가 먼저, 없으면 브라우저 TTS (#126)           |
 | `Subscribe`                         | 이메일 구독 폼 (Kit). `site.ts` 에 폼 id 가 없으면 안 그린다                                        |
 | `Products`                          | 상품 목록. `site.ts` 의 `products` 가 비면 안 그린다                                                |
 | `track()`                           | 분석 이벤트 (`deck-complete` · `subscribe` · `product-click`). 분석이 꺼져 있으면 아무 일도 안 한다 |
@@ -166,6 +167,13 @@ Artifact 툴 `read` 로 `project/README.md` 를 먼저. 토큰은 `project/token
   도장: 표준(overrides) · 흔한 표기 · 규칙 표기(발음 사전 + 표기법) · 추측(철자) · 직접 고침.
   추측 안내 「double-check with Youjin」은 주인이 정한 예외 — 아래 「수업 안내 금지」로 되돌리지 않는다.
   고친 표기는 `hn:fixes`, 다른 기기로는 링크 `?name=Anne&ko=안`. 저장 열쇠는 `hn:*` 만.
+
+## 소리 (AI 음성 mp3, #39 · #160 · #163)
+
+- 미리 정해진 낱말 · 문장만 AI 음성(Chirp 3 HD Kore) mp3. 그때그때 바뀌는 것(이름 · 시계 전체 시각 · 달력 날짜 전체)과 가나다표(#162 보류)는 브라우저 TTS.
+- 목록은 앱의 `audio-list.ts` 가 데이터에서 뽑는다 — 손으로 적지 않는다. 앱이 `speak()` 하는 글과 한 글자라도 다르면 파일을 못 찾는다.
+- **소리 내는 글을 더하거나 바꾸면** `npm run audio:<묶음>` (hangul · notes · ieung · clock · calendar). 안 돌리면 `shared/audio-text.test.ts` 가 실패해 배포가 막힌다 (의도한 것).
+  키는 `.env.local` 의 `GOOGLE_TTS_API_KEY` 만, ffmpeg 필요. CI 는 커밋한 mp3 만 쓴다. 들어 보기 묶음은 `npm run audio:review`.
 
 ## 사이트 설정 · SEO
 

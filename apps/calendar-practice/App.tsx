@@ -1,7 +1,8 @@
 import { useEffect, useId, useState } from "react";
-import { Box, Btn, cn, ListenBtn, Note, Page, Quiz, Seg, Segments, shuffle, TabPanel, Tabs, speak, useHashTab, type Question } from "@yj/ui";
+import { Box, Btn, cn, ListenBtn, Note, Page, Quiz, SayBtn, Seg, Segments, shuffle, TabPanel, Tabs, useHashTab, type Question } from "@yj/ui";
 import { tabsOf } from "@yj/apps";
-import { MONTH_EN, holiday, RELATIVE, SPECIAL_NOTE, WEEK, readDay, readMonth, readYear, wrongChoices } from "./reading";
+import { MONTH_EN, holiday, quizAnswer, quizDays, RELATIVE, SPECIAL_NOTE, WEEK, readDay, readMonth, readYear, wrongChoices } from "./reading";
+import "./audio";
 import "./calendar.css";
 
 /* 탭 이름은 shared/apps.ts — 정적 본문 h2 와 같은 원본 (#101) */
@@ -297,14 +298,13 @@ function YearTab({ today, open }: { today: Date; open: (y: number, m: number) =>
             }),
           ];
           return (
-            <button
+            <SayBtn
               key={mm}
+              text={readMonth(mm)}
               className={cn("rounded-[18px] border-2 border-ink bg-surface px-2 pt-2.5 pb-2 text-center", mm === picked && "border-primary shadow-[0_4px_0_var(--primary)]")}
-              type="button"
-              aria-label={`${mm}월, ${readMonth(mm)}`}
+              label={(on) => `${on ? "Playing / 재생 중: " : ""}${mm}월, ${readMonth(mm)}`}
               onClick={() => {
                 setPicked(mm);
-                speak(readMonth(mm));
                 document.getElementById("yearPick")?.scrollIntoView({ behavior: "smooth", block: "center" });
               }}
             >
@@ -321,7 +321,7 @@ function YearTab({ today, open }: { today: Date; open: (y: number, m: number) =>
               <div className="grid grid-cols-7 gap-px text-[0.6rem] leading-[1.7] font-bold" aria-hidden="true">
                 {mini}
               </div>
-            </button>
+            </SayBtn>
           );
         })}
       </div>
@@ -343,8 +343,7 @@ function makeQuestion(index: number): Question {
     plan = shuffle(months);
   }
   const m = plan[index];
-  // 평년(2023) 기준이라 2월은 28일까지만 나와요 (2/29 제외)
-  const d = rand(new Date(2023, m, 0).getDate()) + 1;
+  const d = rand(quizDays(m)) + 1;
   return {
     id: `${m}-${d}`,
     prompt: (
@@ -352,7 +351,7 @@ function makeQuestion(index: number): Question {
         {m}월 {d}일
       </div>
     ),
-    answer: `${readMonth(m)} ${readDay(d)}`,
+    answer: quizAnswer(m, d),
     wrong: wrongChoices(m, d),
     review: `${m}월 ${d}일`,
   };

@@ -6,6 +6,7 @@
    tools/audio/.review/ 에 쓴다 (gitignore — 저장소에 넣지 않는다).
      01-<글>.mp3 …   블로그 글마다 🔊 문장 (0.9초 쉼)
      20-블록낱말N.mp3  한국어 블록 낱말 26개씩 (0.6초 쉼)
+     30-…            이응 · 시계 · 달력 · 블로그 위젯 (#163) — 40개씩
      순서.txt          파일마다 몇 번째가 무슨 글인지 — 이상한 건 「07번 5번째」처럼 적는다
    ffmpeg 가 있어야 한다 (mac: brew install ffmpeg · Windows: winget install Gyan.FFmpeg).
    소리 길이 검사로는 「다른 글자로 읽기」를 못 잡는다 → 사람이 듣는 게 마지막 검사.
@@ -13,9 +14,14 @@
 import { spawnSync } from "node:child_process";
 import { mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
+import { calendarAudioList } from "../../apps/calendar-practice/audio-list";
 import { hangulAiList } from "../../apps/hangul-blocks/audio-list";
+import { ieungAudioList } from "../../apps/ieung/audio-list";
+import { clockAudioList } from "../../apps/korean-clock/audio-list";
+import { textAudioItems, type TextAudioItem } from "../../shared/audio-text";
 import { NOTES } from "../../shared/notes";
 import { listenTexts, noteAudioKey } from "../../shared/notes/audio-list";
+import { widgetTexts } from "../../shared/notes/widget-say";
 
 /** ffmpeg 목록 파일 안의 경로는 / 로 (Windows 의 \ 는 이스케이프로 읽힌다) */
 const fwd = (p: string) => p.replace(/\\/g, "/");
@@ -65,6 +71,23 @@ for (let k = 0; k * 26 < words.length; k++) {
   const name = `${20 + k}-블록낱말${k + 1}`;
   join(name, part.map((i) => `${root}public/hangul-blocks/audio/${i.key}.mp3`), g6);
   txt += `${name} (${part.length})\n  ${part.map((i, n) => `${n + 1}.${i.text}`).join("  ")}\n\n`;
+}
+
+// 이응 · 시계 · 달력 · 블로그 위젯 — 40개씩 (#163)
+const sets: [string, string, TextAudioItem[]][] = [
+  ["이응", "ieung", ieungAudioList()],
+  ["시계", "korean-clock", clockAudioList()],
+  ["달력", "calendar-practice", calendarAudioList()],
+  ["블로그위젯", "notes", textAudioItems(widgetTexts())],
+];
+let no = 30;
+for (const [label, dir, items] of sets) {
+  for (let k = 0; k * 40 < items.length; k++) {
+    const part = items.slice(k * 40, k * 40 + 40);
+    const name = `${no++}-${label}${k + 1}`;
+    join(name, part.map((i) => `${root}public/${dir}/audio/${i.key}.mp3`), g6);
+    txt += `${name} (${part.length})\n${part.map((i, n) => `  ${n + 1}. ${i.text}`).join("\n")}\n\n`;
+  }
 }
 
 for (const f of [`${OUT}list.txt`, g9, g6]) rmSync(f);

@@ -4,6 +4,7 @@ import {
   ListenBtn,
   Note,
   Page,
+  SayBtn,
   TabPanel,
   Tabs,
   boxClass,
@@ -115,16 +116,6 @@ const chip = "inline-flex items-baseline gap-1.5 rounded-full px-3 py-1";
 /** 말하는 동안 살짝 커진다 — 소리를 꺼도 보이게 (#126). 움직임 줄이기면 바로 바뀐다 */
 const grow = "transition-transform duration-200 ease-out motion-reduce:transition-none";
 const grown = "scale-[1.08]";
-/** 버튼의 소리가 나는 동안 모서리에 🔊 — 색이 아니라 모양으로 (#126) */
-function SpeakMark({ text }: { text: string }) {
-  const now = useSpeaking();
-  if (now?.text !== text) return null;
-  return (
-    <span className="absolute top-1 right-1.5 text-[0.9rem] leading-none" aria-hidden="true">
-      🔊
-    </span>
-  );
-}
 /** 패널 안 소제목 — 탭 h2 아래라 h3 */
 const Title = ({ k, e }: { k: ReactNode; e: ReactNode }) => (
   <h3 className={title}>
@@ -703,24 +694,22 @@ function AirTab() {
       <Title k="소리 비교" e="Say the difference" />
       <div className={sayRow}>
         {p.syl.map((s, n) => (
-          <button key={s} type="button" className={cn(sayBtn, TONE_CLASS[n ? "blk-add" : baseTone])} onClick={() => speak(s)}>
-            <SpeakMark text={s} />
+          <SayBtn key={s} text={s} className={cn(sayBtn, TONE_CLASS[n ? "blk-add" : baseTone])}>
             <b className={sayChar}>{s}</b>
             <span className={big}>{(n ? sound.on : sound.off)[1]}</span>
             <span className={smallOnTone} lang="ko">
               {(n ? sound.on : sound.off)[0]}
             </span>
-          </button>
+          </SayBtn>
         ))}
       </div>
       {p.words && (
         <div className={sayRow}>
           {p.words.map(([w, en], n) => (
-            <button key={w} type="button" className={cn(sayBtn, TONE_CLASS[n ? "blk-add" : baseTone])} onClick={() => speak(w)}>
-              <SpeakMark text={w} />
+            <SayBtn key={w} text={w} className={cn(sayBtn, TONE_CLASS[n ? "blk-add" : baseTone])}>
               <b className={sayChar}>{w}</b>
               <span className={smallOnTone}>{en}</span>
-            </button>
+            </SayBtn>
           ))}
         </div>
       )}
@@ -775,22 +764,20 @@ function ChartTile({ ch }: { ch: string }) {
   const tone = ch in CONSONANTS ? "blk-cho" : "blk-jung";
   const parts = MIXED_PARTS[ch];
   return (
-    <button
-      type="button"
+    <SayBtn
+      text={info.ko}
       className={cn(
         "relative flex flex-col items-center gap-0.5 rounded-lg border border-line bg-surface px-1.5 pt-3 pb-2.5 leading-[1.2] text-ink",
         press,
       )}
-      aria-label={`${ch} ${info.ko}`}
-      onClick={() => speak(info.ko)}
+      label={(on) => `${on ? "Playing / 재생 중: " : ""}${ch} ${info.ko}`}
     >
-      <SpeakMark text={info.ko} />
       {/* 자모표는 블록 대신 읽기 글꼴로 크게. 책에서 보는 모양 그대로 */}
       <span className={cn("mb-1.5 w-full rounded-md pt-3 pb-3.5 font-reading text-[3rem] leading-none font-medium", TONE_CLASS[tone])}>
         {ch}
       </span>
       <span className={cn(big, "text-[1rem]")}>{info.ko}</span>
       <span className={small}>{parts ? `${parts[0]} + ${parts[1]} · ${info.en}` : info.en}</span>
-    </button>
+    </SayBtn>
   );
 }

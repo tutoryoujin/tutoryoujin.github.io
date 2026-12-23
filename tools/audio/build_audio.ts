@@ -2,7 +2,8 @@
    소리 파일 만들기 — AI 음성 (Google Cloud TTS · Chirp 3 HD Kore).
 
      npm run audio:hangul                         한국어 블록 (#39) — 진짜 낱말만 (148개)
-     npm run audio:notes                          블로그 예문 (#160) — 글의 🔊 문장
+     npm run audio:notes                          블로그 예문 (#160) — 글의 🔊 문장 + 위젯 문장 (#163)
+     npm run audio:ieung · audio:clock · audio:calendar   이응 · 시계 · 달력 (#163) — 앱의 audio-list.ts
      npm run audio:notes -- --only "세 시예요."    이 글만 다시
      npm run audio:hangul -- --force              전부 다시
    바뀐 것 · 없는 것만 만든다.
@@ -11,6 +12,7 @@
       한국어 블록의 가나다표는 AI 가 다른 글자로 읽어서(깨 → [꺠]) 만들지 않는다 — 유진 녹음만.
    2. WAV 로 받아 실제 소리 길이를 잰다. 한 글자만 주면 가끔 빈 소리가 온다 → 짧으면 다시 부른다 (MAX_TRY 번).
       한 글자가 그래도 안 되면 「아, 아」처럼 두 번 읽혀서 뒤의 것만 자른다.
+      그래도 안 되면 「아.」처럼 마침표를 붙여 읽힌다 — 「아」는 그냥 주면 늘 빈 소리였다 (#163).
       끝내 안 되면 파일을 만들지 않는다 → 페이지는 브라우저 TTS 로 읽는다.
    3. 앞뒤 무음을 자르고 크기를 맞춰 mp3 로 (ffmpeg — brew install ffmpeg).
         public/<set>/audio/<key>.mp3
@@ -27,6 +29,9 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFile
 import { dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { hangulAiList, type AudioItem } from "../../apps/hangul-blocks/audio-list";
+import { calendarAudioList } from "../../apps/calendar-practice/audio-list";
+import { ieungAudioList } from "../../apps/ieung/audio-list";
+import { clockAudioList } from "../../apps/korean-clock/audio-list";
 import { notesAudioList } from "../../shared/notes/audio-list";
 
 /** 목소리 — 유진이 8개를 비교해 고름 (2026-12-21) */
@@ -57,6 +62,17 @@ const root = fileURLToPath(new URL("../../", import.meta.url));
 /** say · voice 가 같으면 다시 만들지 않는다. src: tts = AI 음성, rec = 유진 녹음(나중에) */
 type Entry = { text: string; say: string; voice: string; src: "tts" | "rec"; h: string };
 
+/** { 문장: [key, h] } — 문장은 길어서 key 는 해시 (shared/audio-text.ts). 페이지는 문장으로 찾는다 (shared/ui/textAudio.ts) */
+function textSet(slug: string, list: () => AudioItem[]) {
+  return {
+    list,
+    out: `public/${slug}/audio/`,
+    manifest: `apps/${slug}/audio-manifest.json`,
+    state: `tools/${slug}/audio-state.json`,
+    line: (key: string, e: Entry): [string, unknown] => [e.text, [key, e.h]],
+  };
+}
+
 /** 소리 묶음 — 어디서 목록을 뽑아 어디에 쓰는지. manifest 한 줄의 모양은 페이지가 읽는 모양 */
 const SETS: Record<string, { list: () => AudioItem[]; out: string; manifest: string; state: string; line: (key: string, e: Entry) => [string, unknown] }> = {
   // { key: h } — key 가 글에서 바로 나온다 (audioKey)
@@ -67,14 +83,10 @@ const SETS: Record<string, { list: () => AudioItem[]; out: string; manifest: str
     state: "tools/hangul-blocks/audio-state.json",
     line: (key, e) => [key, e.h],
   },
-  // { 문장: [key, h] } — 문장은 길어서 key 는 해시. 페이지는 문장으로 찾는다
-  notes: {
-    list: notesAudioList,
-    out: "public/notes/audio/",
-    manifest: "apps/notes/audio-manifest.json",
-    state: "tools/notes/audio-state.json",
-    line: (key, e) => [e.text, [key, e.h]],
-  },
+  notes: textSet("notes", notesAudioList),
+  ieung: textSet("ieung", ieungAudioList),
+  "korean-clock": textSet("korean-clock", clockAudioList),
+  "calendar-practice": textSet("calendar-practice", calendarAudioList),
 };
 
 type State = Record<string, Entry>;
@@ -283,7 +295,14 @@ async function main() {
           pcm = two && clean(two, one);
           twice = !!pcm;
         }
-        if (twice) twiced.push(item.text);
+        // 그래도 빈 소리면 마침표를 붙여서 — 「아」처럼 그냥은 늘 빈 소리인 글자가 있다
+        let dotted = false;
+        for (let t = 0; one && !pcm && t < MAX_TRY; t++) {
+          pcm = clean(await synth(key!, `${item.say}.`), one);
+          dotted = !!pcm;
+        }
+        if (dotted) twiced.push(`${item.text}(.)`);
+        else if (twice) twiced.push(item.text);
         else if (tries > 1) retried.push(`${item.text}(${tries})`);
         const file = `${OUT}${item.key}.mp3`;
         if (pcm) {
@@ -307,7 +326,7 @@ async function main() {
     console.log(`\n새로 만듦 ${made.length}개 — 들어 보세요:`);
     console.log(made.map((i) => (i.say === i.text ? i.text : `${i.text}[${i.say}]`)).join(" "));
     if (retried.length) console.log(`\n빈 소리라 다시 부름 (횟수): ${retried.join(" ")}`);
-    if (twiced.length) console.log(`\n두 번 읽혀서 뒤의 것만 씀 — 특히 들어 보세요: ${twiced.join(" ")}`);
+    if (twiced.length) console.log(`\n두 번 읽혀서 뒤의 것만 · (.) 는 마침표를 붙여서 — 특히 들어 보세요: ${twiced.join(" ")}`);
     if (failed.length) console.log(`\n⚠️ 못 만듦 ${failed.length}개 (모두 빈 소리 → 브라우저 TTS): ${failed.map((i) => i.text).join(" ")}`);
   } else {
     console.log("바뀐 것 없음");

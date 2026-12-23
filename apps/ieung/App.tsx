@@ -1,10 +1,11 @@
 import { useId, useState, type ReactNode } from "react";
-import { Box, Btn, cn, Ieung, Note, Page, Quiz, TabPanel, Tabs, canSpeak, speak, useHashTab, type Choice, type Question } from "@yj/ui";
+import { Box, canSay, cn, Ieung, ListenBtn, Note, Page, Quiz, SayBtn, TabPanel, Tabs, speak, useHashTab, type Choice, type Question } from "@yj/ui";
 import { tabsOf } from "@yj/apps";
 import { compose, decompose, shapeOf } from "@yj/korean/hangul";
-import { ieungSeats, linked, MOVES, NG_WORDS, PAIRS, SILENT_WORDS, STAYS, SWITCH_VOWELS, type Seat } from "./data";
+import { ieungSeats, linked, MOUTH_MODES, MOVES, NG_WORDS, PAIRS, pairLoop, SILENT_WORDS, STAYS, SWITCH_VOWELS, type Seat } from "./data";
 import { Mouth, type MouthMode } from "./Mouth";
 import { Stage } from "./Stage";
+import "./audio";
 import "./ieung.css";
 
 /* ============================================================
@@ -241,7 +242,7 @@ function SwitchTab() {
             </>
           )}
         </p>
-        {canSpeak && <Btn en="🔊 Listen" onClick={() => speak(syl)} />}
+        <ListenBtn text={syl} enOnly />
       </Box>
 
       <TitledBox en="Hear it in words">
@@ -276,9 +277,8 @@ function WordList({ en, words, tone, className }: { en: string; words: { ko: str
       <ul className="grid grid-cols-2 gap-1.5 min-[440px]:grid-cols-3">
         {words.map((w) => (
           <li key={w.ko}>
-            <button
-              type="button"
-              onClick={() => speak(w.ko)}
+            <SayBtn
+              text={w.ko}
               className="flex min-h-13 w-full flex-col items-center justify-center rounded-md border-2 px-2 py-1.5 leading-[1.15]"
               style={{ borderColor: `var(--${tone}-bg)` }}
             >
@@ -286,7 +286,7 @@ function WordList({ en, words, tone, className }: { en: string; words: { ko: str
                 <Marked word={w.ko} tone={tone} />
               </span>
               <span className="text-[0.72rem] font-bold text-muted">{w.en}</span>
-            </button>
+            </SayBtn>
           </li>
         ))}
       </ul>
@@ -314,12 +314,6 @@ function Marked({ word, tone }: { word: string; tone: string }) {
 
 /* ---------- ng ≠ g ---------- */
 
-const MOUTH_MODES: { k: MouthMode; syl: string; tone: string; en: string; say: string }[] = [
-  { k: "a", syl: "아", tone: "ie-vowel", en: "vowel a", say: "Tongue down, mouth open — the air goes out through your mouth." },
-  { k: "ng", syl: "앙", tone: "ie-ng", en: "ng", say: "The back of your tongue closes the mouth, but the air keeps flowing out your nose." },
-  { k: "k", syl: "악", tone: "ie-g", en: "k", say: "Mouth and nose both close — the air stops dead." },
-];
-
 function CompareTab() {
   const [mode, setMode] = useState<MouthMode>("ng");
   const cur = MOUTH_MODES.find((x) => x.k === mode)!;
@@ -328,15 +322,12 @@ function CompareTab() {
       <TitledBox en="ㅇ at the bottom is a hum through your nose, never a hard g. Stopping with a click is ㄱ.">
         <div className="mb-2 grid grid-cols-3 gap-1.5" role="radiogroup" aria-label="Pick a sound">
           {MOUTH_MODES.map((x) => (
-            <button
+            <SayBtn
               key={x.k}
-              type="button"
+              text={x.syl}
               role="radio"
               aria-checked={mode === x.k}
-              onClick={() => {
-                setMode(x.k);
-                speak(x.syl);
-              }}
+              onClick={() => setMode(x.k)}
               className="flex min-h-14 flex-col items-center justify-center rounded-md border-2 border-line bg-bg leading-[1.15] aria-checked:border-current"
               style={mode === x.k ? { background: `var(--${x.tone}-bg)`, color: `var(--${x.tone}-ink)` } : undefined}
             >
@@ -344,7 +335,7 @@ function CompareTab() {
               <span className="text-[0.68rem] font-extrabold">
                 {x.en}
               </span>
-            </button>
+            </SayBtn>
           ))}
         </div>
         <Mouth mode={mode} />
@@ -359,14 +350,14 @@ function CompareTab() {
           {PAIRS.map((p) => (
             <li key={p.ng.ko} className="grid grid-cols-[1fr_auto_1fr] items-stretch gap-1.5">
               <PairSide w={p.ng} kind="ng" onPlay={() => setMode("ng")} />
-              <button
-                type="button"
+              <SayBtn
+                text={pairLoop(p)}
+                mark={false}
                 className="grid min-w-11 place-items-center rounded-md border border-line bg-bg px-1 text-[1.1rem] font-extrabold"
-                onClick={() => speak(`${p.ng.ko}. ${p.g.ko}. ${p.ng.ko}. ${p.g.ko}.`)}
-                aria-label={`Listen to both: ${p.ng.ko}, ${p.g.ko}`}
+                label={(on) => `${on ? "Playing: " : "Listen to both: "}${p.ng.ko}, ${p.g.ko}`}
               >
                 <span aria-hidden="true">⇄</span>
-              </button>
+              </SayBtn>
               <PairSide w={p.g} kind="g" onPlay={() => setMode("k")} />
             </li>
           ))}
@@ -384,12 +375,9 @@ function CompareTab() {
 function PairSide({ w, kind, onPlay }: { w: { ko: string; en: string; rom: string }; kind: "ng" | "g"; onPlay: () => void }) {
   const tone = kind === "ng" ? "ie-ng" : "ie-g";
   return (
-    <button
-      type="button"
-      onClick={() => {
-        speak(w.ko);
-        onPlay();
-      }}
+    <SayBtn
+      text={w.ko}
+      onClick={onPlay}
       className="flex min-h-22 flex-col items-center justify-center gap-0.5 rounded-md px-2 py-1.5 leading-[1.15]"
       style={{ background: `var(--${tone}-bg)`, color: `var(--${tone}-ink)` }}
     >
@@ -399,7 +387,7 @@ function PairSide({ w, kind, onPlay }: { w: { ko: string; en: string; rom: strin
       </span>
       {kind === "ng" ? <Wave className="w-16" /> : <Wall />}
       {w.en && <span className="text-[0.68rem] font-extrabold">{w.en}</span>}
-    </button>
+    </SayBtn>
   );
 }
 
@@ -413,12 +401,12 @@ function LinkTab() {
         <ul className="grid grid-cols-2 gap-2">
           {MOVES.map((w) => (
             <li key={w.ko}>
-              <button type="button" onClick={() => speak(w.ko)} className="flex min-h-14 w-full flex-col items-center justify-center rounded-md border border-line bg-bg px-2 py-1.5 leading-[1.2]">
+              <SayBtn text={w.ko} className="flex min-h-14 w-full flex-col items-center justify-center rounded-md border border-line bg-bg px-2 py-1.5 leading-[1.2]">
                 <span className="font-display text-[1.2rem]">
                   {w.ko} → [{linked(w.ko)}]
                 </span>
                 <span className="text-[0.72rem] font-bold text-muted">{w.en} · 🔊</span>
-              </button>
+              </SayBtn>
             </li>
           ))}
         </ul>
@@ -453,9 +441,8 @@ function StayBox({ w }: { w: { ko: string; en: string } }) {
 
 function ReadBtn({ ok, text }: { ok: boolean; text: string }) {
   return (
-    <button
-      type="button"
-      onClick={() => speak(text)}
+    <SayBtn
+      text={text}
       className={cn(
         "flex min-h-16 flex-col items-center justify-center rounded-md border-2 px-2 py-1.5 leading-[1.2]",
         ok ? "border-ok-ink bg-ok-bg text-ok-ink" : "border-bad-ink bg-bad-bg text-bad-ink",
@@ -467,7 +454,7 @@ function ReadBtn({ ok, text }: { ok: boolean; text: string }) {
       <span className="text-[0.72rem] font-extrabold">
         {ok ? "Right 🔊" : "A g crept in 🔊"}
       </span>
-    </button>
+    </SayBtn>
   );
 }
 
@@ -500,7 +487,7 @@ function QuizTab() {
       </div>
       {mode === "seat" ? (
         <Quiz key="seat" make={makeSeatQuestion} listen={false} label={{ en: "Does this ㅇ make a sound?" }} />
-      ) : canSpeak ? (
+      ) : PAIRS.every((p) => canSay(p.ng.ko) && canSay(p.g.ko)) ? (
         <Quiz key="listen" make={makeListenQuestion} label={{ en: "Do you hear ㅇ (ng) or ㄱ (k) at the end?" }} />
       ) : (
         <Box>
@@ -563,7 +550,7 @@ function makeListenQuestion(index: number): Question {
     id: `${p.ng.ko}-${isNg ? "ng" : "g"}`,
     prompt: (
       <div className="mt-1 mb-3">
-        <Btn en="🔊 Play the sound" onClick={() => speak(ans.ko)} />
+        <ListenBtn text={ans.ko} label={{ en: "Play the sound" }} enOnly />
       </div>
     ),
     answer: ans.ko,

@@ -9,6 +9,11 @@ import type { Choice } from "@yj/ui";
 
 export { readDay, readMonth, readYear, RELATIVE, WEEK };
 
+/** 퀴즈 답 — 십이월 이십삼 일 */
+export const quizAnswer = (m: number, d: number) => `${readMonth(m)} ${readDay(d)}`;
+/** 퀴즈의 날짜 수 — 평년(2023) 기준이라 2월은 28일까지만 나와요 (2/29 제외) */
+export const quizDays = (m: number) => new Date(2023, m, 0).getDate();
+
 export const MONTH_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
 /* 양력 고정 공휴일 (설날·추석처럼 음력인 날은 해마다 달라서 뺐어요) */

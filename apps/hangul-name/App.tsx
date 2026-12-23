@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { Box, Btn, canSpeak, hasKoreanVoice, Ieung, Note, onVoicesChanged, Page, speak, track, type Mood } from "@yj/ui";
+import { Box, Btn, canSpeak, hasKoreanVoice, Ieung, ListenBtn, Note, onVoicesChanged, Page, SpeakMark, speak, track, type Mood } from "@yj/ui";
 import { clean, convert, loadNames, MAX_LENGTH, type Names, type Option } from "./convert";
 import { introduce, STAMP } from "./model";
 import { Receipt, stepPlan, type Issued } from "./Receipt";
@@ -369,13 +369,14 @@ function After({ issued, options, onPick, onEdit }: { issued: Issued; options: O
                 type="button"
                 role="radio"
                 aria-checked={o.text === text}
-                className="flex min-h-14 min-w-28 flex-col items-center justify-center rounded-md border-2 border-dashed border-line px-4 py-1.5 leading-[1.2] aria-checked:border-solid aria-checked:border-primary aria-checked:bg-primary aria-checked:text-primary-ink"
+                className="relative flex min-h-14 min-w-28 flex-col items-center justify-center rounded-md border-2 border-dashed border-line px-4 py-1.5 leading-[1.2] aria-checked:border-solid aria-checked:border-primary aria-checked:bg-primary aria-checked:text-primary-ink"
                 onClick={() => onPick(o)}
               >
                 <span className="font-display text-[1.6rem]">
                   {canSpeak && <span aria-hidden="true">🔊 </span>}
                   {o.text}
                 </span>
+                <SpeakMark text={o.text} />
                 <span className="text-[0.7rem] font-bold">
                   {STAMP[o.status].en} · <span lang="ko">{STAMP[o.status].ko}</span>
                 </span>
@@ -389,8 +390,8 @@ function After({ issued, options, onPick, onEdit }: { issued: Issued; options: O
         <div className="grid grid-cols-2 gap-2">
           {canSpeak && (
             <>
-              <Btn className="mt-0" ko="이름 듣기" en="🔊 Hear your name" onClick={() => speak(text)} />
-              <Btn className="mt-0" variant="ghost" ko="문장 듣기" en="🔊 Hear the sentence" onClick={() => speak(intro.sentence)} />
+              <ListenBtn className="mt-0" text={text} label={{ en: "Hear your name", ko: "이름 듣기" }} />
+              <ListenBtn className="mt-0" variant="ghost" text={intro.sentence} label={{ en: "Hear the sentence", ko: "문장 듣기" }} />
             </>
           )}
           <Btn className="mt-0" variant="ghost" ko={copied ? "복사했어요" : "복사"} en={copied ? "Copied!" : "📋 Copy name"} onClick={() => void copy()} />
