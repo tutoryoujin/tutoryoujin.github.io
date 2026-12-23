@@ -1,0 +1,5 @@
+{
+  // 이 저장소는 Prettier 를 쓰지 않는다 — 저장할 때 자동 정렬하면 줄바꿈만 수백 줄 바뀐다
+  "editor.formatOnSave": false,
+  "editor.formatOnPaste": false
+}
