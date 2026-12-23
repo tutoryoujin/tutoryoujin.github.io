@@ -1,0 +1,1038 @@
+{
+ "ac04": {
+  "text": "간",
+  "say": "간",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3026562b"
+ },
+ "ac10": {
+  "text": "감",
+  "say": "감",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "590d37de"
+ },
+ "ac12": {
+  "text": "값",
+  "say": "값",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "7d08e2c2"
+ },
+ "ac15": {
+  "text": "강",
+  "say": "강",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f26a4ddc"
+ },
+ "acf0": {
+  "text": "곰",
+  "say": "곰",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "423e9978"
+ },
+ "acf3": {
+  "text": "곳",
+  "say": "곳",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ccf2c883"
+ },
+ "acf5": {
+  "text": "공",
+  "say": "공",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "26bf6d64"
+ },
+ "ad74": {
+  "text": "굴",
+  "say": "굴",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "679478af"
+ },
+ "ade4": {
+  "text": "귤",
+  "say": "귤",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "87b0d6b1"
+ },
+ "ae00": {
+  "text": "글",
+  "say": "글",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b43a7064"
+ },
+ "ae08": {
+  "text": "금",
+  "say": "금",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "adde1ce7"
+ },
+ "ae38": {
+  "text": "길",
+  "say": "길",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "0efb18cf"
+ },
+ "ae40": {
+  "text": "김",
+  "say": "김",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "50ba6f8c"
+ },
+ "aecc": {
+  "text": "껌",
+  "say": "껌",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "80827b6e"
+ },
+ "af43": {
+  "text": "꽃",
+  "say": "꽃",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "7cdae671"
+ },
+ "afc0": {
+  "text": "꿀",
+  "say": "꿀",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "66241f78"
+ },
+ "afc8": {
+  "text": "꿈",
+  "say": "꿈",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "af48dec2"
+ },
+ "b048": {
+  "text": "끈",
+  "say": "끈",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1393fa68"
+ },
+ "b05d": {
+  "text": "끝",
+  "say": "끝",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "abd3dd25"
+ },
+ "b0a0": {
+  "text": "날",
+  "say": "날",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "54953751"
+ },
+ "b0ae": {
+  "text": "낮",
+  "say": "낮",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "251e20b1"
+ },
+ "b10b": {
+  "text": "넋",
+  "say": "넋",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "a04eca97"
+ },
+ "b137": {
+  "text": "넷",
+  "say": "넷",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1884dc74"
+ },
+ "b17c": {
+  "text": "논",
+  "say": "논",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "df79091b"
+ },
+ "b208": {
+  "text": "눈",
+  "say": "눈",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e428e4c5"
+ },
+ "b2ec": {
+  "text": "달",
+  "say": "달",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "65229016"
+ },
+ "b2ed": {
+  "text": "닭",
+  "say": "닭",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "19f03ff6"
+ },
+ "b2f5": {
+  "text": "답",
+  "say": "답",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c4b7a181"
+ },
+ "b3c8": {
+  "text": "돈",
+  "say": "돈",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "100d3866"
+ },
+ "b3cc": {
+  "text": "돌",
+  "say": "돌",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "a438575a"
+ },
+ "b3d9": {
+  "text": "동",
+  "say": "동",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "bab58a06"
+ },
+ "b458": {
+  "text": "둘",
+  "say": "둘",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "a38f5f90"
+ },
+ "b4f1": {
+  "text": "등",
+  "say": "등",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "8ebaf038"
+ },
+ "b540": {
+  "text": "땀",
+  "say": "땀",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "51b37b63"
+ },
+ "b545": {
+  "text": "땅",
+  "say": "땅",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "24ded3cd"
+ },
+ "b5a1": {
+  "text": "떡",
+  "say": "떡",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e41d0231"
+ },
+ "b625": {
+  "text": "똥",
+  "say": "똥",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c8e440b8"
+ },
+ "b73b": {
+  "text": "뜻",
+  "say": "뜻",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "7f639530"
+ },
+ "b9cc": {
+  "text": "만",
+  "say": "만",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "23f2ed3b"
+ },
+ "b9d0": {
+  "text": "말",
+  "say": "말",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "88efcfac"
+ },
+ "b9db": {
+  "text": "맛",
+  "say": "맛",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e595203d"
+ },
+ "ba4b": {
+  "text": "멋",
+  "say": "멋",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ee070c63"
+ },
+ "baa9": {
+  "text": "목",
+  "say": "목",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c55854ed"
+ },
+ "baab": {
+  "text": "몫",
+  "say": "몫",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c1693c3a"
+ },
+ "bab8": {
+  "text": "몸",
+  "say": "몸",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "a1a11dd9"
+ },
+ "babb": {
+  "text": "못",
+  "say": "못",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3864dd12"
+ },
+ "bb38": {
+  "text": "문",
+  "say": "문",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ede1b12b"
+ },
+ "bb3c": {
+  "text": "물",
+  "say": "물",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ff4e7d4a"
+ },
+ "bc00": {
+  "text": "밀",
+  "say": "밀",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "cf3f6a2e"
+ },
+ "bc18": {
+  "text": "반",
+  "say": "반",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "46d8364a"
+ },
+ "bc1c": {
+  "text": "발",
+  "say": "발",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "5e99ed7c"
+ },
+ "bc24": {
+  "text": "밤",
+  "say": "밤",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "828a16e2"
+ },
+ "bc25": {
+  "text": "밥",
+  "say": "밥",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "81aa7d7a"
+ },
+ "bc29": {
+  "text": "방",
+  "say": "방",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9441d66d"
+ },
+ "bc2d": {
+  "text": "밭",
+  "say": "밭",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "562e8af8"
+ },
+ "bc31": {
+  "text": "백",
+  "say": "백",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "dfc56a05"
+ },
+ "bc40": {
+  "text": "뱀",
+  "say": "뱀",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c96b6cc9"
+ },
+ "bc8c": {
+  "text": "벌",
+  "say": "벌",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "0e44baa5"
+ },
+ "bcbd": {
+  "text": "벽",
+  "say": "벽",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "36b31ffb"
+ },
+ "bcc4": {
+  "text": "별",
+  "say": "별",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "37265676"
+ },
+ "bcd1": {
+  "text": "병",
+  "say": "병",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "cae797c5"
+ },
+ "bcfc": {
+  "text": "볼",
+  "say": "볼",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9bca4d10"
+ },
+ "bd04": {
+  "text": "봄",
+  "say": "봄",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "aca0cb77"
+ },
+ "bd81": {
+  "text": "북",
+  "say": "북",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "18547ebb"
+ },
+ "bd88": {
+  "text": "불",
+  "say": "불",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9f2f7e1d"
+ },
+ "be44": {
+  "text": "비",
+  "say": "비",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f9f6d067"
+ },
+ "be57": {
+  "text": "빗",
+  "say": "빗",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "8feb88cc"
+ },
+ "be5b": {
+  "text": "빛",
+  "say": "빛",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f1223dec"
+ },
+ "be75": {
+  "text": "빵",
+  "say": "빵",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "dde225e7"
+ },
+ "bfd4": {
+  "text": "뿔",
+  "say": "뿔",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b6e2fdf6"
+ },
+ "c0b0": {
+  "text": "산",
+  "say": "산",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b84dba1d"
+ },
+ "c0b4": {
+  "text": "살",
+  "say": "살",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2d902e03"
+ },
+ "c0b6": {
+  "text": "삶",
+  "say": "삶",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "66543cb3"
+ },
+ "c0bc": {
+  "text": "삼",
+  "say": "삼",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "10a1f50c"
+ },
+ "c0c9": {
+  "text": "색",
+  "say": "색",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f3ad4410"
+ },
+ "c12c": {
+  "text": "섬",
+  "say": "섬",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "fdde3d14"
+ },
+ "c190": {
+  "text": "손",
+  "say": "손",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3d7fcef3"
+ },
+ "c19c": {
+  "text": "솜",
+  "say": "솜",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "6dceca90"
+ },
+ "c220": {
+  "text": "술",
+  "say": "술",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "48943976"
+ },
+ "c232": {
+  "text": "숲",
+  "say": "숲",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "48f95b3b"
+ },
+ "c2e0": {
+  "text": "신",
+  "say": "신",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "7f88eca5"
+ },
+ "c2e4": {
+  "text": "실",
+  "say": "실",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "832bebe0"
+ },
+ "c2ed": {
+  "text": "십",
+  "say": "십",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9b6f342d"
+ },
+ "c300": {
+  "text": "쌀",
+  "say": "쌀",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b589bdfc"
+ },
+ "c548": {
+  "text": "안",
+  "say": "안",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "7f32166d"
+ },
+ "c54c": {
+  "text": "알",
+  "say": "알",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "cccc84e5"
+ },
+ "c55e": {
+  "text": "앞",
+  "say": "앞",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1a7a6e68"
+ },
+ "c57d": {
+  "text": "약",
+  "say": "약",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "96f6407c"
+ },
+ "c591": {
+  "text": "양",
+  "say": "양",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3ea80e6a"
+ },
+ "c637": {
+  "text": "옷",
+  "say": "옷",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f764e8c4"
+ },
+ "c655": {
+  "text": "왕",
+  "say": "왕",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "0841c9d5"
+ },
+ "c6a9": {
+  "text": "용",
+  "say": "용",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "51a9f4a3"
+ },
+ "c6b4": {
+  "text": "운",
+  "say": "운",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "098d616e"
+ },
+ "c6d0": {
+  "text": "원",
+  "say": "원",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ed2a7bde"
+ },
+ "c721": {
+  "text": "육",
+  "say": "육",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "2c11ffa9"
+ },
+ "c740": {
+  "text": "은",
+  "say": "은",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9fe08ac9"
+ },
+ "c751": {
+  "text": "응",
+  "say": "응",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "cb7b01a0"
+ },
+ "c77c": {
+  "text": "일",
+  "say": "일",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "0084e52f"
+ },
+ "c785": {
+  "text": "입",
+  "say": "입",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9b251b14"
+ },
+ "c78e": {
+  "text": "잎",
+  "say": "잎",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "023b0bfc"
+ },
+ "c790-b2e4": {
+  "text": "자다",
+  "say": "자다",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "c26ec9ae"
+ },
+ "c794": {
+  "text": "잔",
+  "say": "잔",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3cf56421"
+ },
+ "c7a0": {
+  "text": "잠",
+  "say": "잠",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "7e5ba461"
+ },
+ "c7bc": {
+  "text": "잼",
+  "say": "잼",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e203487f"
+ },
+ "c808": {
+  "text": "절",
+  "say": "절",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f03e1b35"
+ },
+ "c810": {
+  "text": "점",
+  "say": "점",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "6cb3999d"
+ },
+ "c885": {
+  "text": "종",
+  "say": "종",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "69362cec"
+ },
+ "c8fd": {
+  "text": "죽",
+  "say": "죽",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "7d1c5d53"
+ },
+ "c904": {
+  "text": "줄",
+  "say": "줄",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f572023b"
+ },
+ "c911": {
+  "text": "중",
+  "say": "중",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "afd813ee"
+ },
+ "c9d0": {
+  "text": "짐",
+  "say": "짐",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "46d84584"
+ },
+ "c9d1": {
+  "text": "집",
+  "say": "집",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "73e4145e"
+ },
+ "c9dd": {
+  "text": "짝",
+  "say": "짝",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "fc1eb08b"
+ },
+ "cabd": {
+  "text": "쪽",
+  "say": "쪽",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "7cbbdb9f"
+ },
+ "cc28-b2e4": {
+  "text": "차다",
+  "say": "차다",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "49ef4ba4"
+ },
+ "cc3d": {
+  "text": "창",
+  "say": "창",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "89da636b"
+ },
+ "cc45": {
+  "text": "책",
+  "say": "책",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "531203c9"
+ },
+ "cc9c": {
+  "text": "천",
+  "say": "천",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "8a12ca11"
+ },
+ "cda4": {
+  "text": "춤",
+  "say": "춤",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "3a826be6"
+ },
+ "ce35": {
+  "text": "층",
+  "say": "층",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "141412ce"
+ },
+ "ce60": {
+  "text": "칠",
+  "say": "칠",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "dc8fcfe0"
+ },
+ "ce68": {
+  "text": "침",
+  "say": "침",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "29d3a297"
+ },
+ "ce78": {
+  "text": "칸",
+  "say": "칸",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b6a2f3fb"
+ },
+ "ce7c": {
+  "text": "칼",
+  "say": "칼",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f8da1908"
+ },
+ "ce94": {
+  "text": "캔",
+  "say": "캔",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b7ba0c8d"
+ },
+ "cef5": {
+  "text": "컵",
+  "say": "컵",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "e286edca"
+ },
+ "cf69": {
+  "text": "콩",
+  "say": "콩",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9d97d748"
+ },
+ "d0c8": {
+  "text": "탈",
+  "say": "탈",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "061dc25e"
+ },
+ "d0d1": {
+  "text": "탑",
+  "say": "탑",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "efceb569"
+ },
+ "d131": {
+  "text": "턱",
+  "say": "턱",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9a03187c"
+ },
+ "d138": {
+  "text": "털",
+  "say": "털",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "32608202"
+ },
+ "d1b1": {
+  "text": "톱",
+  "say": "톱",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "dc2259b5"
+ },
+ "d1b5": {
+  "text": "통",
+  "say": "통",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ef94dbf7"
+ },
+ "d2c8": {
+  "text": "틈",
+  "say": "틈",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "0c8f6876"
+ },
+ "d300": {
+  "text": "팀",
+  "say": "팀",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "73f16a84"
+ },
+ "d310": {
+  "text": "판",
+  "say": "판",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "dcad01eb"
+ },
+ "d314": {
+  "text": "팔",
+  "say": "팔",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "014d0eba"
+ },
+ "d325": {
+  "text": "팥",
+  "say": "팥",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "41276927"
+ },
+ "d32c": {
+  "text": "팬",
+  "say": "팬",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1470be23"
+ },
+ "d39c": {
+  "text": "펜",
+  "say": "펜",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "45a76b51"
+ },
+ "d3b8": {
+  "text": "편",
+  "say": "편",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "455de542"
+ },
+ "d480": {
+  "text": "풀",
+  "say": "풀",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "f9aebede"
+ },
+ "d53c": {
+  "text": "피",
+  "say": "피",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "23b7b43e"
+ },
+ "d540": {
+  "text": "핀",
+  "say": "핀",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ef48983f"
+ },
+ "d615": {
+  "text": "형",
+  "say": "형",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "aef51a77"
+ },
+ "d65c": {
+  "text": "활",
+  "say": "활",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "50230b3b"
+ },
+ "d759": {
+  "text": "흙",
+  "say": "흙",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "d024c5ca"
+ },
+ "d798": {
+  "text": "힘",
+  "say": "힘",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "8ee28cb5"
+ }
+}

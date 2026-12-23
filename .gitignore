@@ -8,3 +8,10 @@ tools/home/.cache/
 tools/hangul-name/.cache/
 tools/og/.cache/
 tools/notes/.cache/
+
+# 비밀 키 (Google TTS 등, #39) — 커밋하지 않는다
+.env.local
+.env.*.local
+
+# 들어 보기용 묶음 (npm run audio:review) — 다시 만들 수 있다
+tools/audio/.review/

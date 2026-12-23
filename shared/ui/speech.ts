@@ -1,5 +1,7 @@
 /* ============================================================
-   브라우저 TTS 로 한국어를 읽어 준다. 모든 🔊 가 speak() 하나를 지난다.
+   한국어를 읽어 준다. 모든 🔊 가 speak() 하나를 지난다.
+   앱이 setAudioSource() 로 소리 파일 목록을 걸면 파일(mp3)이 먼저,
+   없거나 실패하면 브라우저 TTS (#39 · #126).
 
    iOS Safari 에서 지킬 것 (#40):
    - 첫 speak 는 탭 핸들러 안에서 **동기로**. await · setTimeout 뒤면 조용히 버린다.
@@ -17,7 +19,44 @@ let current: SpeechSynthesisUtterance | null = null;
 let unlocked = false;
 let pendingTimer: ReturnType<typeof setTimeout> | undefined;
 let sessionTried = false;
-const listeners = new Set<() => void>();
+
+/* ---------- 말하는 상태 (#126) ---------- */
+/**
+ * request: speak() 가 불렸다 · start: 소리가 나기 시작 · end: 끝났거나 끊겼다
+ * silent: request 뒤 SILENT_MS 안에 start 가 안 왔다 (소리가 안 나는 기기 · 브라우저)
+ * via: file = 소리 파일, tts = 브라우저 TTS
+ */
+export type SpeechEvent = { type: "request" | "start" | "end" | "silent" } & Speaking;
+/** 소리 하나 — 무슨 글을, 어디서(file · tts), 천천히인지 */
+export type Speaking = { text: string; via: "file" | "tts"; slow: boolean };
+const listeners = new Set<(e: SpeechEvent) => void>();
+const emit = (e: SpeechEvent) => listeners.forEach((fn) => fn(e));
+/** 지금 소리가 나는 글. 없으면 null */
+let active: Speaking | null = null;
+const setActive = (next: Speaking | null) => {
+  // 상태를 먼저 바꾸고 알린다 — 듣는 쪽(useSyncExternalStore)이 알림 안에서 nowSpeaking() 을 다시 읽는다
+  const prev = active;
+  active = next;
+  if (prev) emit({ type: "end", ...prev });
+  if (next) emit({ type: "start", ...next });
+};
+/** 이만큼 기다려도 소리가 안 나면 안내 */
+export const SILENT_MS = 2000;
+let silentTimer: ReturnType<typeof setTimeout> | undefined;
+
+/* ---------- 소리 파일 ---------- */
+let source: ((text: string) => string | undefined) | null = null;
+/** 지금 재생 중인 파일. 재생 중에 GC 되지 않게 잡아 둔다 */
+let audio: HTMLAudioElement | null = null;
+
+/**
+ * 글 → 소리 파일 주소. 앱이 manifest 로 한 번 건다. 없는 글은 undefined → TTS.
+ * null 이면 다시 TTS 만.
+ */
+export function setAudioSource(fn: ((text: string) => string | undefined) | null) {
+  source = fn;
+}
+const fileFor = (text: string) => (typeof Audio === "undefined" ? undefined : source?.(text));
 
 const isKo = (v: SpeechSynthesisVoice) => (v.lang ?? "").replace("_", "-").toLowerCase().startsWith("ko");
 const loadVoices = () => {
@@ -30,10 +69,10 @@ if (canSpeak) {
   speechSynthesis.addEventListener?.("voiceschanged", loadVoices);
   // 백그라운드에서 멈춘 합성기 정리
   document.addEventListener("visibilitychange", () => {
-    if (document.hidden) speechSynthesis.cancel();
+    if (document.hidden) stopAll();
   });
   addEventListener("pageshow", (e) => {
-    if ((e as PageTransitionEvent).persisted) speechSynthesis.cancel();
+    if ((e as PageTransitionEvent).persisted) stopAll();
   });
 }
 
@@ -95,42 +134,131 @@ export function playThroughSilentSwitch() {
   }
 }
 
-function say(text: string) {
+/** 보통 · 천천히 빠르기. TTS 는 학습자용으로 보통도 조금 느리게, 파일은 원래 빠르기가 보통 */
+const RATE = { tts: { normal: 0.8, slow: 0.5 }, file: { normal: 1, slow: 0.8 } };
+
+function ttsSay(text: string, slow: boolean) {
   const u = new SpeechSynthesisUtterance(text);
   u.lang = "ko-KR";
-  u.rate = 0.8; // 학습자용 — 조금 천천히
+  u.rate = RATE.tts[slow ? "slow" : "normal"];
   const v = koVoice();
   if (v) u.voice = v;
   current = u;
   u.onstart = () => {
     unlocked = true;
+    if (current === u) started({ text, via: "tts", slow });
   };
   u.onend = u.onerror = () => {
-    if (current === u) current = null;
+    if (current !== u) return;
+    current = null;
+    if (active?.text === text) setActive(null);
   };
   speechSynthesis.speak(u);
 }
 
-export function speak(text: string) {
-  if (!canSpeak || !text) return;
-  playThroughSilentSwitch();
-  const s = speechSynthesis;
-  if (s.paused) s.resume();
+/** 숨을 때 — 합성기 · 파일 · 표시 · 안내 타이머를 모두 비운다 */
+function stopAll() {
   clearTimeout(pendingTimer);
-  listeners.forEach((fn) => fn());
-  // 말하는 중이 아니면 cancel 하지 않고 바로
-  if (!s.speaking && !s.pending) return say(text);
-  s.cancel();
-  // 제스처로 한 번 열린 페이지에서만 잠깐 미룬다 — 연타하면 마지막 것만. 처음이면 동기로 바로
-  if (unlocked) pendingTimer = setTimeout(() => say(text), 60);
-  else say(text);
+  clearTimeout(silentTimer);
+  stopFile();
+  current = null;
+  if (canSpeak) speechSynthesis.cancel();
+  setActive(null);
 }
 
-/** speak() 가 불릴 때마다 (SoundHint 가 듣는다). 되돌린 함수로 그만 듣는다 */
-export function onSpeak(fn: () => void): () => void {
+function started(next: Speaking) {
+  clearTimeout(silentTimer);
+  setActive(next);
+}
+
+/** 파일을 멈추고 이벤트를 뗀다 — 끊긴 파일의 늦은 onerror 가 TTS 로 넘어가지 않게 */
+function stopFile() {
+  if (!audio) return;
+  const a = audio;
+  audio = null;
+  a.onplaying = a.onended = a.onerror = null;
+  a.pause();
+}
+
+/**
+ * 파일 재생. play() 는 탭 핸들러 안에서 동기로 부른다 (iOS).
+ * 못 받거나 거절되면 같은 글을 TTS 로 — 한 번만.
+ */
+function playFile(url: string, text: string, slow: boolean) {
+  const a = new Audio(url);
+  a.preload = "auto";
+  a.playbackRate = RATE.file[slow ? "slow" : "normal"];
+  a.preservesPitch = true;
+  audio = a;
+  const fail = () => {
+    if (audio !== a) return;
+    stopFile();
+    if (active?.text === text) setActive(null);
+    if (canSpeak) ttsSay(text, slow);
+  };
+  a.onplaying = () => audio === a && started({ text, via: "file", slow });
+  a.onended = () => {
+    if (audio !== a) return;
+    audio = null;
+    if (active?.text === text) setActive(null);
+  };
+  a.onerror = fail;
+  try {
+    a.play()?.catch(fail);
+  } catch {
+    fail();
+  }
+}
+
+/** 이 글을 소리 낼 수 있는지 — 파일이 있거나 TTS 가 된다 (🔊 를 그릴지) */
+export const canSay = (text: string) => canSpeak || !!fileFor(text);
+
+/**
+ * 읽어 주기. slow 면 천천히 (🐢).
+ * 앞 소리는 끊고 마지막 것만 — 연타해도 쌓이지 않는다.
+ */
+export function speak(text: string, opts: { slow?: boolean } = {}) {
+  if (!text) return;
+  const url = fileFor(text);
+  if (!url && !canSpeak) return;
+  const slow = !!opts.slow;
+  playThroughSilentSwitch();
+  clearTimeout(pendingTimer);
+  clearTimeout(silentTimer);
+  stopFile();
+  setActive(null);
+  const via = url ? "file" : "tts";
+  emit({ type: "request", text, via, slow });
+  silentTimer = setTimeout(() => emit({ type: "silent", text, via, slow }), SILENT_MS);
+
+  const s = canSpeak ? speechSynthesis : null;
+  if (url) {
+    // TTS 가 말하는 중일 때만 끊는다 (위 주석: 말하지 않을 때 cancel 금지)
+    if (s && (s.speaking || s.pending)) {
+      current = null;
+      s.cancel();
+    }
+    return playFile(url, text, slow);
+  }
+  if (!s) return;
+  if (s.paused) s.resume();
+  // 말하는 중이 아니면 cancel 하지 않고 바로
+  if (!s.speaking && !s.pending) return ttsSay(text, slow);
+  current = null;
+  s.cancel();
+  // 제스처로 한 번 열린 페이지에서만 잠깐 미룬다 — 연타하면 마지막 것만. 처음이면 동기로 바로
+  if (unlocked) pendingTimer = setTimeout(() => ttsSay(text, slow), 60);
+  else ttsSay(text, slow);
+}
+
+/** 말하는 상태가 바뀔 때마다 (말하는 중 표시 · SoundHint). 되돌린 함수로 그만 듣는다 */
+export function onSpeech(fn: (e: SpeechEvent) => void): () => void {
   listeners.add(fn);
   return () => listeners.delete(fn);
 }
+
+/** 지금 나는 소리 (없으면 null). 바뀔 때만 새 객체라 useSyncExternalStore 에 그대로 쓴다 */
+export const nowSpeaking = (): Speaking | null => active;
 
 /**
  * 이 기기에 한국어 목소리가 있는지. 목록이 아직 안 왔으면 null.

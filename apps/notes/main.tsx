@@ -29,6 +29,7 @@ import {
   type NoteFilter,
 } from "@yj/notes";
 import { pageMeta } from "@yj/seo";
+import "./audio";
 import { cn, Doc, Ieung, mount, Share, siteLinks, SitePage, SiteTitle } from "@yj/ui";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { TodayCalendar } from "./TodayCalendar";

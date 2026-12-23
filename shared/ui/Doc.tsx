@@ -4,9 +4,9 @@ import { Bubble } from "./Bubble";
 import { ClockFace } from "./ClockFace";
 import { cn } from "./cn";
 import { Ieung } from "./Ieung";
-import { Seg } from "./parts";
+import { Seg, useSpeaking } from "./parts";
 import { Quiz } from "./Quiz";
-import { canSpeak, speak } from "./speech";
+import { canSay, speak } from "./speech";
 
 /* ============================================================
    글 블록을 화면에 그린다 (shared/doc.ts). 정적 본문(docHtml)과 같은 글이다.
@@ -34,12 +34,19 @@ function Two({ b, lead, className, smallClass }: { b: Prose; lead: Lead; classNa
 
 /** 🔊 들어 보기 — 예문 (이응이 말풍선에는 두지 않는다) */
 function Listen({ ko }: { ko: string }) {
-  if (!canSpeak) return null;
+  const now = useSpeaking();
+  // 소리 파일이 있으면 TTS 없는 기기에서도 (#160)
+  if (!canSay(ko)) return null;
+  // 말하는 동안은 눌린 채 + 굵은 테 — 둥근 버튼이라 「Playing」 글자 대신 모양으로 (#126 의 ListenBtn 과 같은 뜻)
+  const on = now?.text === ko;
   return (
     <button
       type="button"
-      className="grid size-11 flex-none place-items-center rounded-full border border-line bg-bg text-[1.1rem]"
-      aria-label={`Listen / 들어 보기: ${ko}`}
+      className={cn(
+        "grid size-11 flex-none place-items-center rounded-full border border-line bg-bg text-[1.1rem]",
+        on && "translate-y-0.5 border-2 border-ink bg-surface",
+      )}
+      aria-label={`${on ? "Playing / 재생 중" : "Listen / 들어 보기"}: ${ko}`}
       onClick={() => speak(ko)}
     >
       <span aria-hidden="true">🔊</span>

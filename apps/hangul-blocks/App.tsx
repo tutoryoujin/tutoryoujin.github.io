@@ -13,6 +13,7 @@ import {
   onVoicesChanged,
   speak,
   useHashTab,
+  useSpeaking,
 } from "@yj/ui";
 import { tabsOf } from "@yj/apps";
 import { DOUBLE_JONG, MIXED_PARTS, canBeJong, compose, isCommon, joinJong, joinJung, readJong, shapeOf, soundOf } from "@yj/korean/hangul";
@@ -21,6 +22,7 @@ import { AIR_PAIRS, CONSONANTS, MIXED, VOWELS, Y_PAIRS, cellsOf, type StrokePair
 import { layoutSyllable, longStroke, strokeDiff, type Role } from "./layout";
 import { WORDS } from "./words";
 import { Blocks, bevel, fitSize, type BlockCell } from "./Blocks";
+import "./audio";
 import "./hangul-blocks.css";
 
 /* 탭 이름은 shared/apps.ts — 정적 본문 h2 와 같은 원본 (#101) */
@@ -36,7 +38,7 @@ export function App() {
       legal={{
         en: (
           <>
-            The block letters are drawn by hand on a 5×5 grid. Sounds come from your device&apos;s voice, so they vary by device.
+            The block letters are drawn by hand on a 5×5 grid. Word sounds are an AI voice (Google Cloud Text-to-Speech). Single letters and letter names use your device&apos;s voice, so they vary by device.
           </>
         ),
       }}
@@ -106,10 +108,23 @@ const press =
   "transition-transform duration-80 ease-[ease] active:scale-[0.96] " +
   // 동작 줄이기: 움직임 대신 살짝 어두워지기만
   "motion-reduce:transition-none motion-reduce:active:scale-100 motion-reduce:active:brightness-95";
-const sayBtn = cn("flex min-h-24 flex-col items-center justify-center gap-0.5 rounded-lg px-1.5 py-px", press);
+const sayBtn = cn("relative flex min-h-24 flex-col items-center justify-center gap-0.5 rounded-lg px-1.5 py-px", press);
 const sayRow = "grid grid-cols-2 gap-2";
 const sayChar = "font-reading text-[2.2rem] leading-[1.1] font-medium";
 const chip = "inline-flex items-baseline gap-1.5 rounded-full px-3 py-1";
+/** 말하는 동안 살짝 커진다 — 소리를 꺼도 보이게 (#126). 움직임 줄이기면 바로 바뀐다 */
+const grow = "transition-transform duration-200 ease-out motion-reduce:transition-none";
+const grown = "scale-[1.08]";
+/** 버튼의 소리가 나는 동안 모서리에 🔊 — 색이 아니라 모양으로 (#126) */
+function SpeakMark({ text }: { text: string }) {
+  const now = useSpeaking();
+  if (now?.text !== text) return null;
+  return (
+    <span className="absolute top-1 right-1.5 text-[0.9rem] leading-none" aria-hidden="true">
+      🔊
+    </span>
+  );
+}
 /** 패널 안 소제목 — 탭 h2 아래라 h3 */
 const Title = ({ k, e }: { k: ReactNode; e: ReactNode }) => (
   <h3 className={title}>
@@ -138,6 +153,11 @@ const syllableOf = (p: Parts) => {
   const c = choOf(p);
   return c && p.jung ? compose(c, p.jung, p.jong ?? "") : null;
 };
+/**
+ * 들려줄 소리. 자음만 있으면 이름(기역)이 아니라 ㅡ 를 붙인 소리(그) — 학생은 "g" 를 기대한다 (#126).
+ * 이름은 화면 글자로만
+ */
+const soundTextOf = (p: Parts) => syllableOf(p) ?? (p.cho ? compose(p.cho, "ㅡ", "") : null);
 
 type Kb = "cons" | "vowel";
 /** 다음에 고를 것 — 첫 자음이 있고 모음이 없으면 모음, 나머지는 자음 (첫 자음 또는 받침) */
@@ -169,9 +189,8 @@ function BuildTab() {
     setParts(next);
     setMsg(null);
     setKb(nextKb(next));
-    const s = syllableOf(next);
+    const s = soundTextOf(next);
     if (s) speak(s);
-    else if (next.cho) speak(CONSONANTS[next.cho].ko);
   };
 
   const tapConsonant = (c: string) => {
@@ -196,6 +215,9 @@ function BuildTab() {
   const cho = choOf(parts);
   const ghost = !parts.cho && !!cho;
   const syl = syllableOf(parts);
+  const sound = soundTextOf(parts);
+  const now = useSpeaking();
+  const talking = !!now && now.text === sound;
   const jongTarget = !!(parts.cho && parts.jung);
   /** 지금 받침 뒤에 붙어 겹받침이 되는 자음 */
   const pairsWith = (c: string) => !!(parts.jong && joinJong(parts.jong, c));
@@ -213,11 +235,13 @@ function BuildTab() {
       <div className={stage}>
         {/* 블록 조각을 누르면 그 자모가 빠지고, 키보드가 그 자리에 맞게 넘어간다 (nextKb).
             빈자리 ㅇ 은 뺄 것이 없으니 자음 키보드로만 */}
-        <BuildBlock parts={parts} ghost={ghost} onPick={(r) => (parts[r] ? remove(r) : setKb("cons"))} />
+        <div className={cn(grow, talking && grown)}>
+          <BuildBlock parts={parts} ghost={ghost} onPick={(r) => (parts[r] ? remove(r) : setKb("cons"))} />
+        </div>
         <div className={glyph} aria-live="polite">
           {syl ? (
             <>
-              <span className={sylClass}>{syl}</span>
+              <span className={cn(sylClass, grow, talking && grown)}>{syl}</span>
               {/* 받침까지 넣은 글자가 진짜 단어면 뜻 */}
               {parts.jong && WORDS[syl] && (
                 <span className="text-[0.95rem] leading-[1.25] font-bold text-muted">{WORDS[syl]}</span>
@@ -356,8 +380,16 @@ function BuildTab() {
 
       {msg && <Note tone="bad" en={msg.en} />}
 
-      <div className="grid grid-cols-2 gap-2">
-        {syl ? <ListenBtn text={syl} className="mt-0" /> : <span />}
+      {/* [🔊 Listen | 🐢 Slow | New block] — 한 줄에 셋 (#126) */}
+      <div className="grid grid-cols-3 gap-2">
+        {sound ? (
+          <>
+            <ListenBtn text={sound} className="mt-0" />
+            <ListenBtn text={sound} slow variant="ghost" className="mt-0" />
+          </>
+        ) : (
+          <span className="col-span-2" />
+        )}
         <Btn variant="ghost" className="mt-0" ko="새 글자" en="New block" onClick={() => apply({ cho: null, jung: null, jong: null })} />
       </div>
 
@@ -672,6 +704,7 @@ function AirTab() {
       <div className={sayRow}>
         {p.syl.map((s, n) => (
           <button key={s} type="button" className={cn(sayBtn, TONE_CLASS[n ? "blk-add" : baseTone])} onClick={() => speak(s)}>
+            <SpeakMark text={s} />
             <b className={sayChar}>{s}</b>
             <span className={big}>{(n ? sound.on : sound.off)[1]}</span>
             <span className={smallOnTone} lang="ko">
@@ -684,6 +717,7 @@ function AirTab() {
         <div className={sayRow}>
           {p.words.map(([w, en], n) => (
             <button key={w} type="button" className={cn(sayBtn, TONE_CLASS[n ? "blk-add" : baseTone])} onClick={() => speak(w)}>
+              <SpeakMark text={w} />
               <b className={sayChar}>{w}</b>
               <span className={smallOnTone}>{en}</span>
             </button>
@@ -744,12 +778,13 @@ function ChartTile({ ch }: { ch: string }) {
     <button
       type="button"
       className={cn(
-        "flex flex-col items-center gap-0.5 rounded-lg border border-line bg-surface px-1.5 pt-3 pb-2.5 leading-[1.2] text-ink",
+        "relative flex flex-col items-center gap-0.5 rounded-lg border border-line bg-surface px-1.5 pt-3 pb-2.5 leading-[1.2] text-ink",
         press,
       )}
       aria-label={`${ch} ${info.ko}`}
       onClick={() => speak(info.ko)}
     >
+      <SpeakMark text={info.ko} />
       {/* 자모표는 블록 대신 읽기 글꼴로 크게. 책에서 보는 모양 그대로 */}
       <span className={cn("mb-1.5 w-full rounded-md pt-3 pb-3.5 font-reading text-[3rem] leading-none font-medium", TONE_CLASS[tone])}>
         {ch}
