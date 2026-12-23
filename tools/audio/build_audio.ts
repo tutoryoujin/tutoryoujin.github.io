@@ -1,7 +1,7 @@
 /* ============================================================
    소리 파일 만들기 — AI 음성 (Google Cloud TTS · Chirp 3 HD Kore).
 
-     npm run audio:hangul                         한국어 블록 (#39) — 진짜 낱말만 (156개)
+     npm run audio:hangul                         한국어 블록 (#39) — 진짜 낱말만 (167개)
      npm run audio:notes                          블로그 예문 (#160) — 글의 🔊 문장
      npm run audio:notes -- --only "세 시예요."    이 글만 다시
      npm run audio:hangul -- --force              전부 다시

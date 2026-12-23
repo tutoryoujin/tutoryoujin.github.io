@@ -11,9 +11,9 @@ describe("한국어 블록 소리 목록 (#39)", () => {
   const list = hangulAudioList();
   const keys = new Set(list.map((i) => i.key));
 
-  it("553개 — 자음 이름 19 · 받침 없는 글자 399 · 낱말 2 · 받침 단어 133", () => {
-    expect(list).toHaveLength(553);
-    expect(keys.size).toBe(553);
+  it("564개 — 자음 이름 19 · 받침 없는 글자 399 · 낱말 2 · 받침 단어 144", () => {
+    expect(list).toHaveLength(564);
+    expect(keys.size).toBe(564);
   });
 
   it("자음만 눌렀을 때의 「그」 줄 · 자모 이름이 들어 있다", () => {
@@ -35,7 +35,7 @@ describe("한국어 블록 소리 목록 (#39)", () => {
 
   it("AI 음성은 진짜 낱말만 — 가나다표 · 모음 이름은 없다 (#39)", () => {
     const ai = new Set(hangulAiList().map((i) => i.text));
-    expect(ai.size).toBe(156);
+    expect(ai.size).toBe(167);
     for (const t of ["기역", "닭", "자다", "비"]) expect(ai).toContain(t);
     for (const t of ["가", "깨", "꺠", "그", "아", "의"]) expect(ai).not.toContain(t);
     for (const k of Object.keys(files)) expect(ai, `AI 목록 밖 key ${k}`).toContain(hangulAudioList().find((i) => i.key === k)?.text);

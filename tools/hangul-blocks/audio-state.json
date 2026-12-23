@@ -902,6 +902,13 @@
   "src": "tts",
   "h": "49ef4ba4"
  },
+ "cc3d": {
+  "text": "창",
+  "say": "창",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "89da636b"
+ },
  "cc45": {
   "text": "책",
   "say": "책",
@@ -944,12 +951,33 @@
   "src": "tts",
   "h": "dc8fcfe0"
  },
+ "ce68": {
+  "text": "침",
+  "say": "침",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "29d3a297"
+ },
+ "ce78": {
+  "text": "칸",
+  "say": "칸",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b6a2f3fb"
+ },
  "ce7c": {
   "text": "칼",
   "say": "칼",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "f8da1908"
+ },
+ "ce94": {
+  "text": "캔",
+  "say": "캔",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "b7ba0c8d"
  },
  "cef5": {
   "text": "컵",
@@ -986,6 +1014,13 @@
   "src": "tts",
   "h": "efceb569"
  },
+ "d131": {
+  "text": "턱",
+  "say": "턱",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "9a03187c"
+ },
  "d138": {
   "text": "털",
   "say": "털",
@@ -1007,12 +1042,33 @@
   "src": "tts",
   "h": "ef94dbf7"
  },
+ "d2c8": {
+  "text": "틈",
+  "say": "틈",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "0c8f6876"
+ },
  "d2f0-c755": {
   "text": "티읕",
   "say": "티읕",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "2ccd18be"
+ },
+ "d300": {
+  "text": "팀",
+  "say": "팀",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "73f16a84"
+ },
+ "d310": {
+  "text": "판",
+  "say": "판",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "dcad01eb"
  },
  "d314": {
   "text": "팔",
@@ -1028,12 +1084,26 @@
   "src": "tts",
   "h": "41276927"
  },
+ "d32c": {
+  "text": "팬",
+  "say": "팬",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "1470be23"
+ },
  "d39c": {
   "text": "펜",
   "say": "펜",
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "45a76b51"
+ },
+ "d3b8": {
+  "text": "편",
+  "say": "편",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "455de542"
  },
  "d480": {
   "text": "풀",
@@ -1055,6 +1125,13 @@
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "edcb5309"
+ },
+ "d540": {
+  "text": "핀",
+  "say": "핀",
+  "voice": "ko-KR-Chirp3-HD-Kore",
+  "src": "tts",
+  "h": "ef48983f"
  },
  "d615": {
   "text": "형",

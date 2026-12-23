@@ -44,7 +44,7 @@ main
 3. **합치기** — `feat/126-audible-sound` 먼저 main 에 (커밋에 `Closes #126`), 그다음 `feat/160-notes-audio` (이 파일 지우고).
    main 에 올라가면 CI 가 검사 → 배포.
 4. 나중 (이슈에 적혀 있음):
-   - #39 한글 녹음 553개 — 녹음 대본 스크립트(`audio:hangul:script`)는 아직 없다. 녹음 파일이 생기면 state 의 `src: "rec"` 가 AI 를 이긴다 (덮어쓰지 않음).
+   - #39 한글 녹음 564개 — 녹음 대본 스크립트(`audio:hangul:script`)는 아직 없다. 녹음 파일이 생기면 state 의 `src: "rec"` 가 AI 를 이긴다 (덮어쓰지 않음).
    - #39 카드 단어 · 예문 AI 음성 — 같은 스크립트에 `SETS` 하나 더하면 된다.
 
 ## 주의
@@ -78,7 +78,7 @@ GOOGLE_TTS_API_KEY=AIza...
 | `shared/ui/speech.ts` | `speak(text, { slow })` · `setAudioSource` · `onSpeech` · `nowSpeaking` · `canSay` |
 | `shared/ui/parts.tsx` | `ListenBtn`(🔊/🐢, 말하는 중 「Playing」) · `useSpeaking()` |
 | `shared/ui/SoundHint.tsx` | 「No sound?」 안내 (2초) · iOS 무음 안내 (TTS 일 때만, `yj:soundhint`) |
-| `apps/hangul-blocks/audio-list.ts` | 녹음 대본 553개(`hangulAudioList`) · AI 음성 156개(`hangulAiList`) · `sayOf`(ㅢ) |
+| `apps/hangul-blocks/audio-list.ts` | 녹음 대본 564개(`hangulAudioList`) · AI 음성 167개(`hangulAiList`) · `sayOf`(ㅢ) |
 | `apps/hangul-blocks/audio.ts` · `audio-manifest.json` | 블록 앱 소리 목록 연결 (manifest 는 생성물) |
 | `shared/notes/audio-list.ts` | 블로그 🔊 문장 뽑기 (`listenTexts`) |
 | `apps/notes/audio.ts` · `audio-manifest.json` | 블로그 소리 목록 연결 (생성물) |
