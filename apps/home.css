@@ -1,8 +1,4 @@
 /* 홈 — 레트로 리브랜딩. 색은 모두 토큰, 여기는 모양 · 움직임만 */
-:root {
-  --shell-width: 1344px;
-}
-
 html,
 body {
   overflow-x: clip;

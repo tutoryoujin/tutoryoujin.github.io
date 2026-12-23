@@ -25,8 +25,8 @@ const LEGAL = {
 };
 
 /* <Page> 가 그리는 main — body 의 flex 안에서 남는 높이를 채운다.
-   폭 · 좌우 여백은 다른 앱과 같은 --shell-width · px-4 — 헤더 · 꼬리말과 같은 선 (#96) */
-const main = "mx-auto flex w-full max-w-(--shell-width) flex-[1_0_auto] flex-col px-4 pt-5 pb-3.5 sm:gap-4 sm:py-6";
+   폭 · 좌우 여백은 다른 앱과 같은 내용 폭 --content-width · px-4 — 가운데 (#165). 헤더 · 꼬리말은 바깥 틀 */
+const main = "mx-auto flex w-full max-w-(--content-width) flex-[1_0_auto] flex-col px-4 pt-5 pb-3.5 sm:gap-4 sm:py-6";
 
 function useRoute() {
   const read = () => location.hash.replace(/^#/, "") || "/";
