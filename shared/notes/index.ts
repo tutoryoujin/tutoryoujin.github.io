@@ -85,10 +85,11 @@ export const notesForApp = (app: string) => NOTES.filter((n) => n.apps.includes(
 export const NOTES_TITLE = { ko: "한국어 공부 블로그", en: "Korean Learning Blog" };
 /** 목록 제목 아래 소개 (#154) — 화면 · 정적 본문이 같은 말. 긴 설명이라 영어만 (#102).
  *  학습자가 영어로 검색하는 낱말을 넣되 글이 늘어도 맞는 말로 — 글 하나의 주제(설날 · 오빠 …)에 매지 않는다.
- *  글이 없는 분류(문법 · 한글)는 글이 생기면 그때 더한다 */
+ *  글이 없는 분류(문법 · 한글)는 글이 생기면 그때 더한다.
+ *  쓰는 사람은 다른 곳(seo.ts AUTHOR · 홈)과 같은 말 (#164) */
 export const NOTES_INTRO = {
   lead: "Short posts on the Korean you’ll actually run into.",
-  more: "Learn Korean words and phrases the way people really use them, and the culture behind them, explained in plain English. Every post has example sentences you can listen to and a TOPIK level, so you can find posts that match where you are.",
+  more: "Learn Korean words and phrases the way people really use them, and the culture behind them, explained in plain English. Every post has example sentences you can listen to and a TOPIK level, so you can find posts that match where you are. Every post is written by Youjin, a Korean teacher who lives in Seoul.",
 };
 /** 앱 아래 관련 글 묶음의 h2 — 화면(Page) · 정적 본문(seo.ts)이 같은 말 (#101) */
 export const RELATED_NOTES = { ko: "같이 읽어 보세요", en: "Read more" };
