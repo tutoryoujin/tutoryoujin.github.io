@@ -139,6 +139,7 @@ describe("글 페이지 — 검색 · 정적 본문", () => {
     const list = prerenderHtml("notes");
     expect(list).toContain("Short posts on the Korean you’ll actually run into.");
     expect(list).toContain(NOTES_INTRO.more);
+    expect(NOTES_INTRO.more).toContain("Youjin, a Korean teacher who lives in Seoul"); // 쓰는 사람 (#164)
     const intro = `${NOTES_INTRO.lead} ${NOTES_INTRO.more}`;
     for (const c of CATEGORIES) if (!liveCategories().includes(c)) expect(intro.toLowerCase()).not.toContain(c.en.split(" ")[0].toLowerCase());
   });
