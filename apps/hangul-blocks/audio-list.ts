@@ -43,11 +43,11 @@ export function hangulAudioList(): AudioItem[] {
 /**
  * AI 음성으로 만들 것 — 진짜 낱말만 (#39, 2026-12-21 결정).
  * 뜻 없는 한 글자(가나다표 · 모음 이름)는 AI 가 다른 글자로 읽어서(깨 → [꺠]) 유진 녹음만.
- * 자음 이름 · 받침 단어 · 획 하나 더의 낱말(비 · 피 · 자다 · 차다)
+ * 받침 단어 · 획 하나 더의 낱말(비 · 피 · 자다 · 차다).
+ * 자음 이름(기역 · 니은 …)도 빼 둔다 — 유진이 들어 보니 어색했다 (#39, 2026-12-23). 녹음 전까지 브라우저 TTS
  */
 export function hangulAiList(): AudioItem[] {
   const words = new Set([
-    ...Object.values(CONSONANTS).map((g) => g.ko),
     ...[...AIR_PAIRS, ...Y_PAIRS].flatMap((p) => (p.words ?? []).map(([w]) => w)),
     ...Object.keys(WORDS),
   ]);

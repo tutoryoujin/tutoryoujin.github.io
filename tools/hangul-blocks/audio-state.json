@@ -76,13 +76,6 @@
   "src": "tts",
   "h": "adde1ce7"
  },
- "ae30-c5ed": {
-  "text": "기역",
-  "say": "기역",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "355f26e2"
- },
  "ae38": {
   "text": "길",
   "say": "길",
@@ -181,13 +174,6 @@
   "src": "tts",
   "h": "e428e4c5"
  },
- "b2c8-c740": {
-  "text": "니은",
-  "say": "니은",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "e15dbb88"
- },
  "b2ec": {
   "text": "달",
   "say": "달",
@@ -244,13 +230,6 @@
   "src": "tts",
   "h": "8ebaf038"
  },
- "b514-adff": {
-  "text": "디귿",
-  "say": "디귿",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "3e6ed46a"
- },
  "b540": {
   "text": "땀",
   "say": "땀",
@@ -285,13 +264,6 @@
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "7f639530"
- },
- "b9ac-c744": {
-  "text": "리을",
-  "say": "리을",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "fb86167e"
  },
  "b9cc": {
   "text": "만",
@@ -362,13 +334,6 @@
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "ff4e7d4a"
- },
- "bbf8-c74c": {
-  "text": "미음",
-  "say": "미음",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "96f408c6"
  },
  "bc00": {
   "text": "밀",
@@ -496,13 +461,6 @@
   "src": "tts",
   "h": "f9f6d067"
  },
- "be44-c74d": {
-  "text": "비읍",
-  "say": "비읍",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "08be2211"
- },
  "be57": {
   "text": "빗",
   "say": "빗",
@@ -601,13 +559,6 @@
   "src": "tts",
   "h": "48f95b3b"
  },
- "c2dc-c637": {
-  "text": "시옷",
-  "say": "시옷",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "fde0791b"
- },
  "c2e0": {
   "text": "신",
   "say": "신",
@@ -635,41 +586,6 @@
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "b589bdfc"
- },
- "c30d-ae30-c5ed": {
-  "text": "쌍기역",
-  "say": "쌍기역",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "c06c259d"
- },
- "c30d-b514-adff": {
-  "text": "쌍디귿",
-  "say": "쌍디귿",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "5d5bd45e"
- },
- "c30d-be44-c74d": {
-  "text": "쌍비읍",
-  "say": "쌍비읍",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "848d578f"
- },
- "c30d-c2dc-c637": {
-  "text": "쌍시옷",
-  "say": "쌍시옷",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "0da6ba4a"
- },
- "c30d-c9c0-c752": {
-  "text": "쌍지읒",
-  "say": "쌍지읒",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "cbc08acc"
  },
  "c548": {
   "text": "안",
@@ -762,13 +678,6 @@
   "src": "tts",
   "h": "cb7b01a0"
  },
- "c774-c751": {
-  "text": "이응",
-  "say": "이응",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "9dd093fc"
- },
  "c77c": {
   "text": "일",
   "say": "일",
@@ -860,13 +769,6 @@
   "src": "tts",
   "h": "afd813ee"
  },
- "c9c0-c752": {
-  "text": "지읒",
-  "say": "지읒",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "26ffb71b"
- },
  "c9d0": {
   "text": "짐",
   "say": "짐",
@@ -937,13 +839,6 @@
   "src": "tts",
   "h": "141412ce"
  },
- "ce58-c753": {
-  "text": "치읓",
-  "say": "치읓",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "8011e93a"
- },
  "ce60": {
   "text": "칠",
   "say": "칠",
@@ -993,13 +888,6 @@
   "src": "tts",
   "h": "9d97d748"
  },
- "d0a4-c754": {
-  "text": "키읔",
-  "say": "키읔",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "73097b29"
- },
  "d0c8": {
   "text": "탈",
   "say": "탈",
@@ -1048,13 +936,6 @@
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "0c8f6876"
- },
- "d2f0-c755": {
-  "text": "티읕",
-  "say": "티읕",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "2ccd18be"
  },
  "d300": {
   "text": "팀",
@@ -1119,13 +1000,6 @@
   "src": "tts",
   "h": "23b7b43e"
  },
- "d53c-c756": {
-  "text": "피읖",
-  "say": "피읖",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "edcb5309"
- },
  "d540": {
   "text": "핀",
   "say": "핀",
@@ -1153,13 +1027,6 @@
   "voice": "ko-KR-Chirp3-HD-Kore",
   "src": "tts",
   "h": "d024c5ca"
- },
- "d788-c757": {
-  "text": "히읗",
-  "say": "히읗",
-  "voice": "ko-KR-Chirp3-HD-Kore",
-  "src": "tts",
-  "h": "20a3045f"
  },
  "d798": {
   "text": "힘",

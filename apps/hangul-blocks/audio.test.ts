@@ -33,11 +33,11 @@ describe("한국어 블록 소리 목록 (#39)", () => {
     expect(sayOf("닭")).toBe("닭");
   });
 
-  it("AI 음성은 진짜 낱말만 — 가나다표 · 모음 이름은 없다 (#39)", () => {
+  it("AI 음성은 진짜 낱말만 — 가나다표 · 모음 이름 · 자음 이름은 없다 (#39)", () => {
     const ai = new Set(hangulAiList().map((i) => i.text));
-    expect(ai.size).toBe(167);
-    for (const t of ["기역", "닭", "자다", "비"]) expect(ai).toContain(t);
-    for (const t of ["가", "깨", "꺠", "그", "아", "의"]) expect(ai).not.toContain(t);
+    expect(ai.size).toBe(148);
+    for (const t of ["닭", "칼", "자다", "비"]) expect(ai).toContain(t);
+    for (const t of ["가", "깨", "꺠", "그", "아", "의", "기역", "쌍기역"]) expect(ai).not.toContain(t);
     for (const k of Object.keys(files)) expect(ai, `AI 목록 밖 key ${k}`).toContain(hangulAudioList().find((i) => i.key === k)?.text);
   });
 
